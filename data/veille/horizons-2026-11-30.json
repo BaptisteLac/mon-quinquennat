@@ -1,0 +1,202 @@
+{
+  "oldCorpusId": "horizons-2026-11",
+  "newCorpusId": "horizons-2026-11-30",
+  "changed": true,
+  "documents": [
+    {
+      "url": "https://www.edouardphilippe.fr/programme",
+      "status": "modifie",
+      "added": [
+        "Mise à jour le 30 novembre 2026",
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": [
+        "Mise à jour le 20 novembre 2026"
+      ]
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/defense",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/ecole",
+      "status": "modifie",
+      "added": [
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/energie",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/entreprises",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/famille",
+      "status": "modifie",
+      "added": [
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/handicap",
+      "status": "modifie",
+      "added": [
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/immigration",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/justice",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/logement",
+      "status": "modifie",
+      "added": [
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+      "status": "modifie",
+      "added": [
+        "Santé",
+        "- Chaque médecin déployé une semaine par an partout en France",
+        "- Grande politique de prévention pour les femmes et les enfants",
+        "- De nouvelles obligations vaccinales (HPV pour éradiquer le cancer du col de l'utérus)",
+        "Lire plus"
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/retraites",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/sante",
+      "status": "ajoute",
+      "added": [
+        "→ Le programme",
+        "Santé",
+        "Dernière mise à jour le 30 novembre 2026",
+        "Nos propositions phares",
+        "Édouard Philippe veut faire de la France un pays où l'on vit non seulement plus longtemps, mais plus longtemps en bonne santé.",
+        "- Investir plus pour la santé, remettre à l'équilibre l'Assurance maladie sans nouvel impôt.",
+        "- Construire avec les médecins le nouveau modèle de leur répartition sur le territoire et ainsi diminuer les délais de RDV. Régulation de l'installation des médecins si la concertation échoue.",
+        "- D'ici là, une obligation de solidarité: chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones qui manquent de soignants, près de son lieu d'exercice.",
+        "- Une équipe de soins primaires pluriprofessionnelle pour chaque Français. La reconnaissance des compétences de chaque profession de santé.",
+        "- 14 000 médecins formés par an pendant le quinquennat, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée recrutés.",
+        "- De nouvelles vaccinations obligatoires: contre la grippe pour les soignants et les résidents d'Ehpad, contre les papillomavirus pour les filles comme pour les garçons pour éradiquer le cancer du col de l'utérus.",
+        "- Un bilan de santé mentale à l'école pour chaque enfant, à six et à douze ans.",
+        "- Un hôpital plus libre dans ses recrutements et son fonctionnement.",
+        "- Transparence totale sur les résultats et la qualité des soins de chaque hôpital et clinique.",
+        "- Un assistant médical personnel fondé sur l'intelligence artificielle pour chaque Français, gratuit, souverain et hébergé en France.",
+        "Questions-réponses",
+        "Que propose Édouard Philippe pour la santé?",
+        "Édouard Philippe veut réparer notre système de santé et le préparer aux grandes avancées médicales du XXIe siècle. Il propose une obligation de solidarité pour les médecins dans les zones qui manquent de soignants, de nouvelles vaccinations obligatoires et une grande politique de prévention pour les femmes et les enfants. Il veut aussi former 14 000 médecins par an, refonder l'hôpital, mettre l'intelligence artificielle au service des patients et rétablir l'équilibre de l'Assurance maladie sans nouvel impôt.",
+        "Qu'est-ce que l'obligation de solidarité des médecins?",
+        "Chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones les plus touchées par le manque de soignants, à proximité de son lieu d'exercice. Tous les médecins seront concernés, généralistes ou spécialistes, hospitaliers ou libéraux: près de 250 000 médecins déployés dans toute la France, outre-mer compris, dès la première année du quinquennat. Ils seront accueillis dans les hôpitaux locaux, les maisons de santé et les centres médicaux territoriaux, et le dispositif sera construit avec les élus de terrain, l'État et l'Assurance maladie. Édouard Philippe compte sur la responsabilité des médecins, mais une obligation non respectée devra être suivie d'une sanction.",
+        "Édouard Philippe va-t-il réguler l'installation des médecins?",
+        "Édouard Philippe donnera un an aux médecins pour construire, par la négociation, une méthode de meilleure répartition du temps médical sur le territoire. Cette négociation se fera territoire par territoire, avec leurs représentants, les élus locaux, l'État et l'Assurance maladie. En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère, comme dans d'autres professions de santé.",
+        "Combien de médecins Édouard Philippe veut-il former?",
+        "Édouard Philippe veut former 14 000 médecins par an pendant le quinquennat, notamment plus de généralistes, de psychiatres et de pédiatres. Il veut aussi recruter 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée. Les professionnels de santé seront formés là où l'on aura besoin qu'ils exercent demain, avec les doyens des facultés de santé, car les CHU ne peuvent pas accueillir seuls tous les étudiants supplémentaires.",
+        "Les infirmiers et les pharmaciens auront-ils plus de missions avec Édouard Philippe?",
+        "Oui. Édouard Philippe veut leur confier une partie du suivi des maladies chroniques, de la prévention et du renouvellement de certains traitements. Dès le début du quinquennat, un plan de dépistage de l'hypertension sera lancé dans les pharmacies, avec une orientation rapide vers un médecin.",
+        "Que prévoit Édouard Philippe pour les personnes âgées?",
+        "Édouard Philippe veut garantir à chaque personne âgée ou en situation de handicap une équipe de soins traitante, coordonnée par son médecin traitant, avec son infirmière et son pharmacien référent. Cette équipe partagera les informations et fera le lien avec l'hôpital, pour permettre le maintien à domicile le plus longtemps possible.",
+        "Quelles vaccinations Édouard Philippe veut-il rendre obligatoires?",
+        "Édouard Philippe veut rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d'Ehpad, et la vaccination contre les papillomavirus pour les filles comme pour les garçons, afin d'éradiquer le cancer du col de l'utérus. L'hiver dernier, la grippe a causé 12 700 décès de plus que la normale.",
+        "Les résidents d'Ehpad seront-ils vaccinés de force?",
+        "Non. Édouard Philippe ne remet pas en cause le consentement aux soins, qui reste un principe de notre droit. La vaccination deviendra la norme dans les établissements, et le médecin et l'équipe en parleront avec le résident et sa famille. Les soignants étant vaccinés, ils protégeront aussi les résidents.",
+        "Comment fonctionnera l'obligation de vaccination contre les papillomavirus?",
+        "La vaccination se fait entre 11 et 14 ans, et elle est déjà proposée gratuitement au collège, en classe de 5e. Les modalités précises de l'obligation seront fixées avec les autorités de santé. Le modèle a fait ses preuves: en 2018, lorsqu'Édouard Philippe était Premier ministre, onze vaccins sont devenus obligatoires pour les tout-petits, et la couverture vaccinale a progressé.",
+        "Que fera Édouard Philippe pour la santé des femmes?",
+        "Édouard Philippe veut faire de la santé des femmes une priorité nationale de prévention: des bilans de santé personnalisés aux grandes étapes de la vie, une meilleure prise en charge de l'endométriose et du syndrome métabolique ovarien polyendocrinien (SMOP), au moins un centre mobile de dépistage du cancer du sein par région et deux fois plus de maisons des femmes, pour en avoir une par département. La périnatalité sera une priorité des premiers mois du quinquennat, pour faire reculer la mortalité infantile.",
+        "Que deviendra la médecine scolaire avec Édouard Philippe?",
+        "Édouard Philippe veut faire de l'école le premier centre de prévention du pays. Les professionnels de santé scolaire seront rattachés au ministère de la Santé et travailleront en coopération étroite avec l'Éducation nationale. Il y aura davantage d'infirmiers scolaires, des infirmiers en pratique avancée seront formés à la santé scolaire, et les étudiants en médecine pourront effectuer leur service national obligatoire sous forme de service sanitaire dans les écoles.",
+        "Que propose Édouard Philippe pour la santé mentale des enfants?",
+        "Édouard Philippe en fait le premier combat pour nos enfants. Chaque enfant aura un bilan de santé mentale à l'école, à six et à douze ans. Chaque médecin traitant pourra s'appuyer sur une infirmière spécialisée en santé mentale et sur l'avis rapide d'un psychiatre grâce à la télé-expertise. Chaque région aura des centres d'intervention précoce pour les adolescents, et beaucoup plus de psychiatres et de pédopsychiatres seront formés."
+      ],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/securite",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://www.edouardphilippe.fr/programme/travail",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    }
+  ],
+  "measuresToReview": []
+}

@@ -1,0 +1,207 @@
+{
+  "oldCorpusId": "france-insoumise-2026-11",
+  "newCorpusId": "france-insoumise-2026-11-30",
+  "changed": true,
+  "documents": [
+    {
+      "url": "https://melenchon2027.fr/programme/livre/",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/introduction",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "status": "modifie",
+      "added": [],
+      "removed": [
+        "- Renforcer le réseau des Instituts français et Alliances françaises et le renforcement de la présence de l'ONU au Liban"
+      ]
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    },
+    {
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+      "status": "inchange",
+      "added": [],
+      "removed": []
+    }
+  ],
+  "measuresToReview": [
+    {
+      "measureId": "m-e1c3c93457f5",
+      "title": "Défendre le français dans les institutions internationales et créer un Erasmus francophone",
+      "missing": [
+        {
+          "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+          "quote": "Renforcer le réseau des Instituts français et Alliances françaises et le renforcement de la présence de l’ONU au Liban"
+        }
+      ]
+    }
+  ]
+}
