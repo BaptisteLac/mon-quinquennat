@@ -1,0 +1,5 @@
+# Archived campaign pages and design mockups are data, not source code:
+# keep them out of GitHub's language statistics.
+data/** linguist-vendored
+design/** linguist-documentation
+spikes/simulateurs/probe/** linguist-vendored
