@@ -7,7 +7,7 @@ Tu crées ton personnage (âge, famille, travail, logement…), tu choisis jusqu
 > Projet en construction. Lancement visé avant le 1er tour de l'élection présidentielle 2027.
 > Démo en cours : [mon-quinquennat.vercel.app](https://mon-quinquennat.vercel.app)
 
-**Stack** : Next.js 16 · React 19 · TypeScript · Zod · Python / OpenFisca (FastAPI) · LLM (Claude) · GitHub Actions · Vitest · Playwright · pytest
+**Stack** : Next.js 16 · React 19 · TypeScript · Zod · Python / OpenFisca · Pydantic · LLM (Claude) · GitHub Actions · Vitest · Playwright · pytest
 
 **Où en est le pipeline IA** (bilan sur le programme Nouvelle Énergie, 260 mesures, [détails](spikes/extraction/RESULTATS.md)) :
 
