@@ -16,6 +16,13 @@ async function noHorizontalScroll(page: Page) {
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 }
 
+/** Seuls les 4 premiers candidats (ordre tiré au sort) sont affichés : déplie la liste si besoin. */
+async function candidateButton(page: Page, name: RegExp) {
+  const more = page.getByRole("button", { name: /^Voir (l'autre candidat|les \d+ autres candidats)$/ });
+  if (await more.isVisible()) await more.click();
+  return page.getByRole("button", { name });
+}
+
 test("parcours complet : personnage, vie, choix, puis reprise", async ({ page, baseURL }) => {
   const seen = watchRequests(page, baseURL ?? "");
   await page.goto("/");
@@ -51,7 +58,7 @@ test("parcours complet : personnage, vie, choix, puis reprise", async ({ page, b
 
   // Choix des programmes
   await expect(page.getByRole("heading", { name: /Quels programmes/ })).toBeVisible();
-  await page.getByRole("button", { name: /David Lisnard/ }).click();
+  await (await candidateButton(page, /David Lisnard/)).click();
   await expect(page.getByText("1 / 3 choisis")).toBeVisible();
   await noHorizontalScroll(page);
 
@@ -64,7 +71,8 @@ test("parcours complet : personnage, vie, choix, puis reprise", async ({ page, b
   await expect(sheet.getByText("1 programme + 1 mystère · profil : 34 ans, mariée ou pacsée, 2 enfants, salariée")).toBeVisible();
   await sheet.getByRole("link", { name: "Reprendre où j'en étais" }).click();
   await expect(page).toHaveURL(/\/candidats$/);
-  await expect(page.getByRole("button", { name: /David Lisnard/ })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByRole("heading", { name: /Quels programmes/ })).toBeVisible();
+  await expect(await candidateButton(page, /David Lisnard/)).toHaveAttribute("aria-pressed", "true");
 
   expect(seen.foreign).toEqual([]);
   expect(seen.errors).toEqual([]);
