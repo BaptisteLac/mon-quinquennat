@@ -5,6 +5,15 @@
 Tu crées ton personnage (âge, famille, travail, logement…), tu choisis jusqu'à trois candidats, et tu traverses cinq années mois par mois. À la fin, un ticket de caisse « Ma vie en 2032 » montre ce qui change pour toi : ton portefeuille, ton temps, ta vie. Chaque ligne renvoie à la phrase exacte du programme qui la justifie.
 
 > Projet en construction. Lancement visé avant le 1er tour de l'élection présidentielle 2027.
+> Démo en cours : [mon-quinquennat.vercel.app](https://mon-quinquennat.vercel.app)
+
+**Stack** : Next.js 16 · React 19 · TypeScript · Zod · Python / OpenFisca (FastAPI) · LLM (Claude) · GitHub Actions · Vitest · Playwright · pytest
+
+**Où en est le pipeline IA** (bilan sur le programme Nouvelle Énergie, 260 mesures, [détails](spikes/extraction/RESULTATS.md)) :
+
+| Citations exactes | Précision | Rappel |
+|---|---|---|
+| 260 / 260 (100 %) | 97,5 % | 90,7 % |
 
 ## Ce qui le distingue
 - **Sourcé jusqu'à la phrase.** Une mesure n'apparaît que si elle cite mot pour mot un programme officiel, archivé et horodaté.
@@ -39,3 +48,19 @@ Une mesure mal comprise, un chiffre faux ? Ouvre une issue avec le lien de la fi
 
 ## Licence
 À définir.
+
+---
+
+## In English
+
+**Mon quinquennat** simulates how each 2027 French presidential programme would change *your* life (money, time, daily life) from 2027 to 2032. Work in progress, launch planned before the first round.
+
+**Why it is interesting technically**
+- **LLM extraction pipeline with guardrails.** Official programmes are crawled, archived and hashed; an LLM extracts structured measures (Zod schema), then six automatic checks run: schema, verbatim quote present in the archive, every number present in the quote, an independent meaning review bound to a content hash, and a confidence score that routes doubtful measures to a GitHub issue queue (`/approuver`, `/rejeter`, `/corriger`).
+- **Measured, not assumed.** On a 260-measure programme: 100% exact quotes, 97.5% precision, 90.7% recall, published on the Method page.
+- **The LLM never computes money.** Amounts come from [OpenFisca](https://openfisca.org) (French tax and benefit engine) behind a stateless Python service, or from whitelisted public formulas.
+- **Privacy by design.** The profile stays in the browser; the API computes every candidate on each call, so the server never knows which ones you picked.
+- **Monorepo**: Next.js app (`apps/web`), shared schema and formulas packages, Python calc service (`calc/`), scheduled GitHub Actions for monitoring programme changes. Unit tests (Vitest, pytest) and end-to-end tests (Playwright).
+
+Built by [Baptiste Lacoste](https://www.linkedin.com/in/lacostebaptiste), with Claude Code as a pair programmer.
+
