@@ -1,0 +1,149 @@
+{
+  "corpus": "france-humaniste-2026-12",
+  "manifestSha256": "537ec3d88914a616fd42f7b15076dbc64a5887a995599efb5752c37636036a78",
+  "seed": 2027,
+  "pages": [
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 2,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 3,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 4,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-1",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-2",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-4",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-8",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-9",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-10",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-12",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-13",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-15",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-17",
+      "page": 2,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-18",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-19",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-20",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-21",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-24",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html"
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-conclusion",
+      "page": 1,
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/conclusion.html"
+    }
+  ],
+  "mesures": [
+    "m-53f0c83105f2",
+    "m-d352cb639bd8",
+    "m-56a8f7b165f3",
+    "m-9a07cfe5f1eb",
+    "m-313bc31937e6",
+    "m-dde60b18f538",
+    "m-ddff98b418a4",
+    "m-c4941c8d941c",
+    "m-787b1d39a232",
+    "m-66debaafb731",
+    "m-190d73acd1b7",
+    "m-203c50772f22",
+    "m-876cd32fd0ad",
+    "m-b4d891fae00e",
+    "m-ca530464f560",
+    "m-6792b078d75c",
+    "m-1c04aac3a5d7",
+    "m-5229c29b0f6f",
+    "m-b9bd642836bc",
+    "m-dcfa9bf2761d",
+    "m-5b7dfeb8ce34",
+    "m-69b2cbd9c258",
+    "m-2ead6dbd9dfc",
+    "m-5e437dd36534",
+    "m-abd36c3dcc1d",
+    "m-ea22987a1bf7",
+    "m-afa2c08947a0",
+    "m-5498c8c4cbc0",
+    "m-256188f2c69c",
+    "m-1f53335f0e46",
+    "m-da748f5cb506",
+    "m-cfabe8f61b00",
+    "m-f5565aa9de00",
+    "m-8bd15d7b9c9e",
+    "m-ffd8e74f2866",
+    "m-f7f2129b38a5",
+    "m-89210d9c1425",
+    "m-6d37f0cf575d",
+    "m-dbf50bbad9ef",
+    "m-9e94e47da2cf"
+  ]
+}

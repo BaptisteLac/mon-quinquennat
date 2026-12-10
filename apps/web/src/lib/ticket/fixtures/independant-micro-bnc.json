@@ -180,6 +180,20 @@
           "salaire_net": 0.0
         },
         "nonCalcules": {}
+      },
+      "c-07": {
+        "hypotheses": [],
+        "mesures": {},
+        "montants": {
+          "aides_logement": 0.0,
+          "allocations_familiales": 0.0,
+          "impot_revenu": 87.17,
+          "minimum_vieillesse": 0.0,
+          "prime_activite": 83.94,
+          "rsa": 0.0,
+          "salaire_net": 0.0
+        },
+        "nonCalcules": {}
       }
     },
     "corpus": {
@@ -187,7 +201,8 @@
       "c-02": "france-insoumise-2026-11",
       "c-03": "les-republicains-2026-11",
       "c-04": "horizons-2026-11",
-      "c-05": "place-publique-2026-12"
+      "c-05": "place-publique-2026-12",
+      "c-07": "france-humaniste-2026-12"
     }
   }
 }

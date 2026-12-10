@@ -1,0 +1,755 @@
+===== m-53f0c83105f2 =====
+{
+ "title": "Passer sous les 3 % de déficit en 2031 (2,9 %)",
+ "summary": {
+  "simple": "Le déficit public passerait sous 3 % en 2031, à 2,9 %.",
+  "normal": "Trajectoire pour ramener le déficit public à 2,9 % en 2031, niveau qui stabiliserait la dette rapportée à la richesse nationale, avec une hypothèse de croissance de 0,8 % les premières années."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-1 p. 1) : Proposition 2. En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c’est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale. Nous avons su le faire en 2005-2007 et à l’époque la dette de la France était en dessous de ceux de l’Allemagne. À tous ceux qui présentent leur plan il faut demander : où sont vos ressources, baisses de dépenses, augmentations de recettes ; mais aussi quelles sont vos hypothèses de croissance.
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-1 p. 1) : La nôtre est de 0,8 % les premières années pour tenir compte de la contrainte temporaire d’une réduction des déficits.
+
+===== m-d352cb639bd8 =====
+{
+ "title": "Lancer cinq chantiers présidentiels pilotés par l'Élysée",
+ "summary": {
+  "simple": "Cinq chantiers pilotés par l'Élysée viseraient la grande pauvreté, l'école, les violences, les morts au travail et la biodiversité.",
+  "normal": "Cinq chantiers présidentiels avec objectifs de résultat et rapport annuel : grande pauvreté, savoirs fondamentaux à l'école, violences envers les femmes et les enfants, réduction drastique des morts au travail, préservation d'espaces naturels sanctuaires."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-2 p. 1) : Proposition 14. Installer cinq chantiers présidentiels avec un pilotage à l’Élysée et des équipes interministérielles dédiées, soumis à un objectif de résultat et un rapport annuel sur des défis précis de notre pays : la lutte contre la grande pauvreté ; le relèvement des savoirs fondamentaux à l’école ; la lutte contre les violences envers les femmes et les enfants ; la réduction drastique du nombre de morts au travail ; le chantier de la préservation d’espaces naturels sanctuaires de biodiversité.
+
+===== m-56a8f7b165f3 =====
+{
+ "title": "Réviser et simplifier le code de procédure pénale",
+ "summary": {
+  "simple": "Un comité de juristes simplifierait le code de procédure pénale.",
+  "normal": "Révision et simplification du code de procédure pénale par un comité de juristes de haut niveau, pour garantir impartialité, contradictoire et droits de la défense."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 19. Réviser et simplifier le code de procédure pénale par un comité de juristes de haut niveau pour qu’il redevienne une garantie d’impartialité, de procédure contradictoire et de respect des droits de la défense et non un labyrinthe ouvert seulement aux plus savants.
+
+===== m-9a07cfe5f1eb =====
+{
+ "title": "Élire un Procureur général de la Nation pour six ans, indépendant de l'exécutif",
+ "summary": {
+  "simple": "Un Procureur général de la Nation, élu pour six ans, conduirait la politique pénale sans dépendre du gouvernement.",
+  "normal": "Procureur général de la Nation élu au suffrage universel indirect pour six ans, indépendant de l'exécutif et chargé de la politique pénale ; nomination des procureurs alignée sur celle des juges."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 24. Faire un grand pas vers l’indépendance de la justice : élection d’un Procureur Général de la Nation au suffrage universel indirect pour un mandat de 6 ans, indépendant de l’exécutif et en charge de la conduite de la politique pénale, en alignant le mode de nomination des procureurs sur celui des juges.
+
+===== m-313bc31937e6 =====
+{
+ "title": "Politique pénale centrée sur quatre priorités et parquet national des violences faites aux femmes et aux enfants",
+ "summary": {
+  "simple": "La justice viserait en priorité les violences sexuelles, le narcotrafic, la délinquance des mineurs et la corruption.",
+  "normal": "Politique pénale concentrée sur la lutte contre les violences sexuelles, le narcotrafic, la délinquance des mineurs et la corruption, avec un parquet national spécialisé dans les violences faites aux femmes et aux enfants."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 25. Concentrer la politique pénale sur des priorités clairement définies, lutte contre les violences sexuelles, narcotrafic, délinquance des mineurs, corruption. Avec création d’un parquet national spécialisé dans la lutte contre les violences faites aux femmes et aux enfants.
+
+===== m-dde60b18f538 =====
+{
+ "title": "Créer un secrétariat d'État à la police judiciaire",
+ "summary": {
+  "simple": "Un secrétariat d'État s'occuperait de la police judiciaire et de ses personnels.",
+  "normal": "Secrétariat d'État à la police judiciaire pour améliorer le fonctionnement et la gestion de carrière de ses personnels."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 26. Créer un Secrétariat d’État à la Police Judiciaire pour améliorer le fonctionnement et la gestion de carrière des personnels de la police judiciaire indispensables à toute enquête.
+
+===== m-ddff98b418a4 =====
+{
+ "title": "Exécuter toutes les peines : incarcérations courtes, semi-liberté et bracelet électronique",
+ "summary": {
+  "simple": "Toutes les peines prononcées seraient exécutées, avec des courtes peines dans des centres moins sécurisés.",
+  "normal": "Exécution effective des peines : incarcérations courtes systématisées dans des centres d'accueil pénitentiaires à sécurité réduite, places en semi-liberté, bracelet électronique en complément."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 28. Assurer qu’il n’y ait plus de peine sans exécution, par une mise en œuvre effective des peines prononcées, en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté et en développant le bracelet électronique comme complément à l’incarcération de courte durée.
+
+===== m-c4941c8d941c =====
+{
+ "title": "Financer l'audiovisuel public par 4 % de l'impôt sur le revenu",
+ "summary": {
+  "simple": "4 % de l'impôt sur le revenu financeraient l'audiovisuel public.",
+  "normal": "Fraction constante de 4 % de l'impôt sur le revenu allouée à l'audiovisuel public, pour des budgets stabilisés."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-3 p. 1) : Proposition 33. Allouer une fraction constante de 4 % de l’impôt sur le revenu au financement de l’audiovisuel public pour permettre des budgets stabilisés, durables et suffisants pour l’exercice des missions d’intérêt général de l’audiovisuel public.
+
+===== m-787b1d39a232 =====
+{
+ "title": "Adopter l'IA dans l'administration et former tous les fonctionnaires",
+ "summary": {
+  "simple": "Tous les fonctionnaires seraient formés à l'IA.",
+  "normal": "Stratégie d'adoption de l'IA dans l'administration et formation de tous les fonctionnaires à son utilisation."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-4 p. 1) : Proposition 46. Définir une stratégie volontariste d’adoption de l’IA dans l’administration et démultiplier la formation de tous les fonctionnaires à l’utilisation de l’IA.
+
+===== m-66debaafb731 =====
+{
+ "title": "Supprimer toutes les niches fiscales et sociales en cinq ans (loi « Nuit du Quatre Août »)",
+ "summary": {
+  "simple": "Les niches fiscales et sociales disparaîtraient par étapes sur cinq ans.",
+  "normal": "Loi d'extinction « Nuit du Quatre Août » : suppression par paliers sur cinq ans de l'ensemble des niches sociales et fiscales, avec une conférence fiscale permanente ; paliers de l'ordre de 35 milliards d'euros par an, répartis par tiers entre compensation des effets, politiques publiques et réduction du déficit."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-66debaafb731-e1",
+   "ticketLine": "impot_revenu",
+   "section": "portefeuille",
+   "appliesTo": {
+    "all": []
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Les réductions et crédits d'impôt dont tu bénéficies pourraient disparaître en cinq ans, avec une compensation dont les règles ne sont pas publiées.",
+    "normal": "Suppression par paliers de toutes les niches fiscales et sociales sur cinq ans, un tiers des sommes servant à compenser leurs effets ; liste et compensation non publiées, effet non calculé."
+   }
+  }
+ ]
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-5 p. 1) : Proposition 47. Éteindre l’ensemble des privilèges fiscaux, des niches sociales et fiscales, par paliers et sur cinq ans dans le cadre d’une loi d’extinction de « Nuit du Quatre Août » qui prévoit une conférence fiscale permanente pour évaluer en temps réel l’impact des suppressions de niches. Cela représente des paliers de l’ordre de 35 milliards d’euros par an qui seront affectés par tiers à la compensation des effets de la fin des niches, à la mise en œuvre de politiques publiques plus effectives et au comblement du déficit public.
+
+===== m-190d73acd1b7 =====
+{
+ "title": "Consolider les filières de défense et financer l'innovation de rupture, dont les drones",
+ "summary": {
+  "simple": "L'industrie de défense serait soutenue, notamment pour créer une filière de drones.",
+  "normal": "Maîtrise des chaînes de valeur de la défense, repérage des innovations de rupture (IA, biotechnologies), sécurisation des données souveraines, financement de champions européens ; instrument de financement de l'innovation de rupture à la DGA, notamment pour une filière des drones."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-6 p. 1) : Proposition 51. Consolider les filières de défense françaises en fixant l’objectif de la maîtrise des chaînes de valeur, l’identification des innovations de rupture (IA, biotechnologies) et la sécurisation de la donnée souveraine, en adaptant le cadre normatif et en finançant de potentiels champions européens. Un instrument de financement discrétionnaire de l’innovation de rupture auprès de la Direction Générale à l’Armement doit soutenir entre autres l’émergence d’une filière des drones.
+
+===== m-203c50772f22 =====
+{
+ "title": "Créer une autorité indépendante des données sur l'immigration",
+ "summary": {
+  "simple": "Une autorité indépendante publierait des chiffres fiables sur l'immigration.",
+  "normal": "Autorité indépendante de l'information migratoire adossée à l'INSEE et à la DARES, chargée de données fiables sur les flux, les coûts, les bénéfices économiques et l'intégration."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-6 p. 1) : Proposition 57. Créer une Autorité indépendante de l’information migratoire adossée à l’INSEE et à la DARES, et en coopération avec la DSED (Intérieur) et le Haut-Commissariat au Plan, chargée de produire des données fiables sur les flux, les coûts, les bénéfices économiques et les résultats de l’intégration.
+
+===== m-876cd32fd0ad =====
+{
+ "title": "Créer 15 000 places en structures éducatives fermées pour les primo-délinquants",
+ "summary": {
+  "simple": "15 000 places en centres éducatifs fermés accueilleraient les jeunes primo-délinquants.",
+  "normal": "15 000 places dans des structures éducatives fermées nouvelle génération, sous tutelle conjointe Justice-Éducation nationale, pour les primo-délinquants."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-7 p. 1) : Proposition 72. Pour les primo-délinquants, créer 15 000 places dans des structures éducatives fermées nouvelle génération, placées sous tutelle conjointe Justice-Éducation nationale, pour offrir une réponse adaptée aux primo-délinquants que les réseaux de narcotrafic recrutent précisément parce qu’aucune alternative sérieuse à l’incarcération n’existe aujourd’hui.
+
+===== m-b4d891fae00e =====
+{
+ "title": "Confier l'aménagement du territoire et les permis d'installation d'activités aux régions",
+ "summary": {
+  "simple": "Les régions décideraient de l'aménagement du territoire et de l'installation des activités.",
+  "normal": "Aménagement du territoire, y compris les permis d'installation d'activités, confié aux régions, avec le Haut-Commissariat au Plan, l'Assemblée du futur et une DATAR régionale ; contractualisations pluriannuelles renforcées."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-8 p. 1) : Proposition 80. Confier l’aménagement du territoire, y compris la délivrance de permis d’installation d’activités, aux régions, en lien avec le Haut Commisariat au Plan et l’Assemblée du Futur, appuyées par une DATAR régionale pour assurer la transformation économique et écologique autour d’objectifs régionaux de réaménagement du territoire, de contractualisations pluriannuelles renforcées, de mobilisation de la formation professionnelle.
+
+===== m-ca530464f560 =====
+{
+ "title": "Une loi programme de 15 ans pour le développement des outre-mer, avec une large autonomie",
+ "summary": {
+  "simple": "Chaque territoire d'outre-mer définirait sa stratégie de développement sur 15 ans avec l'État.",
+  "normal": "Loi programme de développement économique, social et environnemental des outre-mer sur 15 ans : stratégies définies par chaque collectivité avec l'État (secteurs prioritaires, emploi, formation, infrastructures, fiscalité), taux de défiscalisation modulables par collectivité et par secteur."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-9 p. 1) : Proposition 82. Co-construire dans le cadre d’une nouvelle loi programme de développement économique, social et environnemental pour les outre-mer d’une durée de 15 ans des stratégies assurant une large autonomie de mise en œuvre, en partenariat avec les services de l’État.
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-9 p. 1) : Cette loi de méthode, de différenciation et de responsabilité permettra à chaque collectivité d’outre-mer de définir, en concertation avec l’État, les élus et les partenaires économiques et sociaux, d’identifier les secteurs prioritaires de développement, les filières créatrices d’emplois marchands, les besoins en compétence et en formation, les infrastructures nécessaires ainsi que les leviers fiscaux et sociaux adaptés. Elle permettra de moduler les taux de défiscalisation d’une collectivité à l’autre, d’un secteur à l’autre, en ouvrant les secteurs éligibles.
+
+===== m-6792b078d75c =====
+{
+ "title": "Inscrire un pilier de défense européen dans l'OTAN",
+ "summary": {
+  "simple": "L'OTAN aurait un pilier européen avec son propre état-major.",
+  "normal": "Réforme de l'OTAN pour y inscrire un pilier de défense européen avec un état-major européen, et interopérabilité de maîtrise européenne pour toute mission sur le sol européen."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-10 p. 1) : Proposition 88. Réformer l’Organisation du Traité de l’Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l’Alliance, au sein duquel les États membres assureraient leur coordination, dans le cadre d’un état-major européen et assurer une interopérabilité de maîtrise strictement européenne pour toute mission sur le sol européen pour casser les chaines de dépendance actuelles.
+
+===== m-1c04aac3a5d7 =====
+{
+ "title": "Proposer à l'ONU un traité de sécurité de l'IA et une agence internationale de l'IA",
+ "summary": {
+  "simple": "Une agence internationale surveillerait les IA les plus puissantes, comme l'AIEA pour le nucléaire.",
+  "normal": "Traité universel de sécurité de l'IA soumis aux Nations unies : Agence internationale de l'IA (surveillance, inspection, régulation), « téléphone rouge » pour les incidents graves, seuils de danger communs et évaluation indépendante avant déploiement ; objectif d'accord au sommet de Genève en juin 2027."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-11 p. 1) : Proposition 93. Soumettre aux Nations Unies un traité universel de sécurité de l’IA visant à créer une Agence Internationale de l’Intelligence Artificielle sur le modèle de l’Agence Internationale à l’Energie Atomique, disposant de pouvoirs de surveillance, d’inspection et de régulation. « Un téléphone rouge technologique » doit imposer une notification obligatoire des incidents graves, avec un vocabulaire commun, une alerte précoce et un mécanisme ouvert aux puissances moyennes doit permettre de diffuser les alertes obligatoires sur tout risque majeur des modèles frontières.
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-11 p. 1) : Sur le déploiement de modèles-frontière il est nécessaire de marquer des seuils de danger communs, publics et vérifiables, avec à l’approche d’un seuil, une notification préalable aux gouvernements, une évaluation indépendante par le réseau des instituts de sécurité de l’IA et une consultation des États avant tout déploiement, y compris interne. L’objectif est de l’acter au sommet de Genève en juin 2027.
+
+===== m-5229c29b0f6f =====
+{
+ "title": "Proposer une organisation internationale qui fixe des quotas de production d'énergies fossiles",
+ "summary": {
+  "simple": "Producteurs et consommateurs fixeraient ensemble la baisse de la production de pétrole, de gaz et de charbon.",
+  "normal": "Organisation internationale des exportations et importations d'énergies fossiles fixant des niveaux annuels de production en baisse, compatibles avec l'objectif de 1,5-2 °C, y compris avec des compensations financières."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-11 p. 1) : Proposition 95. Avancer de nouvelles solutions pour débloquer les négociations climatiques en soutenant un modèle d’organisation internationale d’exportation et d’importation d’énergies fossiles, associant producteurs et consommateurs et fixant les niveaux annuels individuels de production avec une réduction cohérente avec la trajectoire de réduction des émissions de gaz à effet de serre pour respecter l’objectif de 1,5-2 °C de réchauffement d’ici la fin du siècle, y compris par des mécanismes de compensations financières.
+
+===== m-b9bd642836bc =====
+{
+ "title": "Pérenniser le soutien à l'Ukraine et ouvrir une adhésion graduelle à l'UE",
+ "summary": {
+  "simple": "Le soutien financier et militaire à l'Ukraine serait maintenu, avec une entrée progressive dans l'UE.",
+  "normal": "Initiative, dans le conseil de sécurité européen, pour pérenniser le soutien financier et de défense à l'Ukraine, et cadre de rapprochement avec l'UE vers une adhésion à droits graduels."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-11 p. 1) : Proposition 98. Prendre l’initiative, dans le cadre du Conseil de sécurité européen, d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine et proposer un cadre durable de rapprochement entre l’Ukraine et l’Union Européenne créant des jalons et des seuils pour la mise en œuvre d’une adhésion à droits graduels.
+
+===== m-dcfa9bf2761d =====
+{
+ "title": "Basculer plus de 200 milliards d'euros de cotisations vers la CSG en dix ans",
+ "summary": {
+  "simple": "Une partie des cotisations sur les salaires passerait sur la CSG ; à terme, +200 € net par mois en moyenne et plus de 100 € au SMIC.",
+  "normal": "Bascule, sur dix ans, de plus de 200 milliards d'euros de cotisations sociales non contributives vers la CSG ; à terme, hausse de 200 € des salaires mensuels nets moyens et de plus de 100 € au salaire minimum ; gain de compétitivité de 3 % de la masse salariale."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-dcfa9bf2761d-e1",
+   "ticketLine": "salaire_net",
+   "section": "portefeuille",
+   "appliesTo": {
+    "field": "situationPro",
+    "op": "in",
+    "value": [
+     "salarie_prive",
+     "fonctionnaire"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "À terme (au bout de dix ans), le candidat annonce environ 200 € net de plus par mois en moyenne et plus de 100 € au SMIC.",
+    "normal": "Bascule de cotisations vers la CSG sur dix ans : +200 € net par mois en moyenne et plus de +100 € au salaire minimum « à terme » ; le rythme et la hausse de CSG ne sont pas publiés, effet sur le quinquennat non calculé."
+   }
+  }
+ ]
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-12 p. 1) : Proposition 106. Redistribuer des inactifs vers les actifs. Décider la bascule massive de plus de 200 milliards d’euros de cotisations sociales non contributives vers la CSG, sur une période de dix ans, avec pour effet d’augmenter à terme de 200 euros les salaires mensuels nets moyens et de plus de 100 euros les salaires mensuels au salaire minimum. Le gain de compétitivité des entreprises représentera en fin de compte 3 % de la masse salariale, avec un effet retour massif sur la croissance et l’emploi.
+
+===== m-5b7dfeb8ce34 =====
+{
+ "title": "Enseigner la prévention des risques de santé physique et psychique de l'école au lycée",
+ "summary": {
+  "simple": "La prévention en santé serait enseignée de l'école primaire au lycée.",
+  "normal": "Apprentissage de la prévention des risques de santé physique et psychique comme élément significatif de la scolarité, du primaire au secondaire."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-13 p. 1) : Proposition 125. Faire de l’apprentissage de la prévention des risques de santé physique et psychique un élément significatif de la scolarité, de l’enseignement primaire au secondaire, en mettant l’accent sur le soin de soi et le soin des autres.
+
+===== m-69b2cbd9c258 =====
+{
+ "title": "Plafonner le reste à charge annuel des soins selon les revenus",
+ "summary": {
+  "simple": "Ce que tu paies toi-même pour tes soins chaque année serait plafonné selon tes revenus.",
+  "normal": "Plafonnement du montant annuel du reste à charge des assurés selon leur niveau de revenu, et clarification des rôles de l'assurance maladie et des complémentaires ; plafonds non publiés."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-69b2cbd9c258-e1",
+   "ticketLine": "sante",
+   "section": "vie",
+   "appliesTo": {
+    "all": []
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Ce qui reste à ta charge pour tes soins serait plafonné chaque année selon tes revenus ; les plafonds ne sont pas publiés.",
+    "normal": "Reste à charge annuel plafonné selon le revenu ; plafonds non publiés, effet non calculé."
+   }
+  }
+ ]
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-13 p. 1) : Proposition 126. Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu et clarifier les rôles de l’assurance maladie et des complémentaires.
+
+===== m-2ead6dbd9dfc =====
+{
+ "title": "Construire 100 000 places d'EHPAD et de logements intermédiaires en dix ans",
+ "summary": {
+  "simple": "100 000 places en EHPAD ou en logements adaptés aux personnes âgées seraient construites en dix ans.",
+  "normal": "100 000 places d'EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans, et formation des professionnels des EHPAD à l'accompagnement de la fin de vie."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-15 p. 1) : Proposition 151. Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans et accompagner l’évolution des EHPAD par la formation de leurs professionnels à l’accompagnement de la fin de vie.
+
+===== m-5e437dd36534 =====
+{
+ "title": "Soumettre à la CSG les consommations de tokens d'IA des entreprises",
+ "summary": {
+  "simple": "Les entreprises paieraient la CSG sur leur usage de l'IA.",
+  "normal": "Assujettissement à la CSG des consommations de tokens d'IA des entreprises, pour financer la protection sociale."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-16 p. 1) : Proposition 159. Assujettir les consommations de tokens d’IA des entreprises à la CSG pour contribuer au financement de la protection sociale.
+
+===== m-abd36c3dcc1d =====
+{
+ "title": "Créer un Fonds France réunissant les actifs de l'État et mobilisant 100 milliards pour l'économie réelle",
+ "summary": {
+  "simple": "Les actifs de l'État seraient regroupés dans un Fonds France qui investirait 100 milliards de plus dans l'économie.",
+  "normal": "Fonds France, fonds national de souveraineté et de solidarité : réunion des actifs de l'État (de l'ordre de 1 200 à 1 600 milliards), fusion des gestionnaires d'actifs publics en un pôle unique responsable devant le Parlement, 100 milliards supplémentaires mobilisés pour l'investissement dans l'économie réelle."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-19 p. 1) : Proposition 186. Créer un Fonds France, fonds national de souveraineté et de solidarité visant à réunir les actifs de l’État, de l’ordre de 1 200 à 1 600 milliards et à mobiliser 100 milliards supplémentaires pour l’investissement dans l’économie réelle, en fusionnant l’ensemble des gestionnaires d’actifs publics, pour constituer un pôle de gestion unique, soumis à des exigences de performance financière et à une responsabilité devant le Parlement.
+
+===== m-ea22987a1bf7 =====
+{
+ "title": "Diversifier les situations d'apprentissage : deux enseignants par classe, petits groupes, tutorat",
+ "summary": {
+  "simple": "Les élèves auraient plus souvent deux enseignants, des petits groupes et du tutorat.",
+  "normal": "Situations d'apprentissage diversifiées : deux enseignants face à une même classe, remédiation en petits groupes, pair-aidance, tutorat individualisé."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-20 p. 1) : Proposition 190. Diversifier les situations d’apprentissage en favorisant l’aide et l’initiative personnelle. Des situations à deux enseignants face à une même classe, qui existent déjà ponctuellement et font leurs preuves, des remédiations en petits groupes, de la pair-aidance, du tutorat individualisé doivent constituer un continuum d’apprentissage.
+
+===== m-afa2c08947a0 =====
+{
+ "title": "Interdire effectivement les téléphones portables à l'école et graduer l'exposition des enfants à l'IA",
+ "summary": {
+  "simple": "Les téléphones portables seraient vraiment interdits dans les établissements scolaires.",
+  "normal": "Exposition maîtrisée et graduée des enfants à l'IA selon les âges et les usages, interdiction effective des téléphones portables dans l'enceinte des établissements, temps sans aucune technologie."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-afa2c08947a0-e1",
+   "ticketLine": "ecole",
+   "section": "vie",
+   "appliesTo": {
+    "field": "nbEnfants",
+    "op": "gte",
+    "value": 1
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Le téléphone portable de tes enfants serait interdit dans tout l'établissement scolaire.",
+    "normal": "Interdiction effective des téléphones portables dans les établissements et exposition graduée à l'IA selon l'âge."
+   }
+  }
+ ]
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-20 p. 1) : Proposition 193. Garantir l’exposition maîtrisée et graduée des enfants à l’IA. Graduée suivant les âges, graduée suivant les usages. Cela suppose l’interdiction effective des téléphones portables dans l’enceinte des établissements et la préservation de temps-sanctuaires sans aucune exposition aux nouvelles technologies, consacrés exclusivement au lien humain.
+
+===== m-5498c8c4cbc0 =====
+{
+ "title": "Créer un Parcours humaniste d'éducation aux émotions et à la coopération, de la crèche à la majorité",
+ "summary": {
+  "simple": "Les enfants apprendraient à gérer leurs émotions et à coopérer, de la crèche à la majorité.",
+  "normal": "Parcours humaniste reliant compétences psychosociales et savoirs, de la crèche à la majorité (émotions, corps, altérité, coopération, responsabilité), porté par tous les acteurs éducatifs dans une alliance éducative avec un référent local."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-20 p. 1) : Proposition 203. Créer un Parcours humaniste permettant de relier les compétences psychosociales et les savoirs afin de grandir en humanité de la crèche à la majorité. Il organisera une éducation globale aux émotions, à la compréhension du corps, à l’altérité, à la coopération, à la responsabilité, portée de façon coordonnée par tous les acteurs éducatifs à l’école et hors de l’école (parents, enseignants, éducateurs, associations, clubs sportifs, protection civile, collectivités territoriales) dans le cadre d’une alliance éducative et en prenant appui sur un référent local.
+
+===== m-256188f2c69c =====
+{
+ "title": "Créer un Centre national de la recherche appliquée aux côtés du CNRS",
+ "summary": {
+  "simple": "Un nouveau centre de recherche ferait le lien entre la recherche et l'industrie.",
+  "normal": "Centre national de la recherche appliquée, à côté du CNRS, pour multiplier les passerelles entre recherche fondamentale et industrie, gouvernance nommée par décret du Président."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-21 p. 1) : Proposition 210. Créer, aux côtés du CNRS un Centre National de la Recherche Appliquée visant à multiplier les passerelles entre recherche fondamentale et industrie, avec une gouvernance désignée par décret du Président sur proposition du gouvernement.
+
+===== m-1f53335f0e46 =====
+{
+ "title": "Cibler le crédit d'impôt recherche sur l'innovation de rupture, avec deux options au choix",
+ "summary": {
+  "simple": "Le crédit d'impôt recherche serait plus généreux pour l'innovation de rupture, plus faible ailleurs.",
+  "normal": "Crédit d'impôt recherche différencié et ciblé sur la deeptech : au choix de l'entreprise, un taux nettement plus élevé avec un contrôle approfondi, ou un abattement général plus faible et semi-automatique."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-21 p. 1) : Proposition 213. Piloter l’aide à l’innovation par une différenciation et un meilleur ciblage du Crédit Impôt Recherche permettant de mieux connaître les besoins et les préférences des entreprises, et de le cibler pleinement sur la recherche deeptech et l’innovation de rupture, avec un choix entre deux options, laissé librement aux entreprises entre un taux d’aide nettement plus élevé qu’aujourd’hui et un contrôle plus approfondi, pour les start-ups et l’innovation profonde, ou un abattement général, plus faible qu’aujourd’hui mais semi-automatique, pour le développement continu.
+
+===== m-da748f5cb506 =====
+{
+ "title": "Rémunérer les agriculteurs pour leurs services hydrologiques (haies, mares, zones humides)",
+ "summary": {
+  "simple": "Les agriculteurs seraient payés pour les haies, mares et zones humides qui retiennent l'eau.",
+  "normal": "Rémunération des agriculteurs, avec les agences de l'eau, pour leurs services hydrologiques : haies, mares, couverts permanents, agroforesterie, zones humides et terres inondables restaurées."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 216. Rémunérer l’eau qui entre dans la terre par le concours des agriculteurs. Avec les agences de l’eau, rémunérer les agriculteurs pour les services hydrologiques qu’ils rendent : haies, mares, couverts permanents, agroforesterie, zones humides et terres inondables restaurées.
+
+===== m-cfabe8f61b00 =====
+{
+ "title": "Créer un Institut de santé environnementale sur les effets des pollutions et des pesticides",
+ "summary": {
+  "simple": "Un institut étudierait les effets des pollutions et des pesticides sur la santé, avec des données ouvertes.",
+  "normal": "Institut de santé environnementale sur l'impact des pollutions et produits phytosanitaires sur la santé, données en libre accès, publication obligatoire des liens entre laboratoires et entreprises dès qu'il y a des fonds publics."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 218. Créer un Institut de Santé Environnementale consacré à la production d’études sur l’impact avéré des pollutions et produits phytosanitaires sur la santé humaine. Le principe de libre accès aux données assurera la liberté d’information des citoyens et des chercheurs. La publication des liens directs et indirects entre les laboratoires de recherche et les entreprises privées sera obligatoire dès lors que des fonds publics aident le travail de recherche.
+
+===== m-f5565aa9de00 =====
+{
+ "title": "Stratégie de transformation de l'agriculture dotée d'1,5 milliard d'euros de plus par an",
+ "summary": {
+  "simple": "L'agriculture recevrait 1,5 milliard d'euros de plus par an pour se transformer, terroir par terroir.",
+  "normal": "Stratégie nationale de transformation de l'agriculture co-construite avec les agriculteurs, dotée d'1,5 milliard d'euros supplémentaires par an, avec les chambres d'agriculture et des contrats d'objectifs terroir par terroir."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 222. Co-construire avec les agriculteurs une stratégie nationale de transformation de l’agriculture française dotée d’1,5 milliard d’euros supplémentaires annuels. Elle sera mise en œuvre en partenariat avec les chambres d’agriculture, sur des contrats d’objectifs terroir par terroir en cohérence avec la stratégie nationale de réduction des gaz à effet de serre.
+
+===== m-8bd15d7b9c9e =====
+{
+ "title": "Statut d'exploitation familiale pour maintenir 400 000 exploitations, avec revenu minimum",
+ "summary": {
+  "simple": "Un statut protégerait les fermes familiales pour en garder 400 000, avec un revenu minimum pour les agriculteurs.",
+  "normal": "Statut d'exploitation familiale visant 400 000 exploitations en fin de quinquennat : critères de taille, services environnementaux rémunérés, foncière publique et prêts, aides aux labels, avantages successoraux, commande publique en circuit court, plans de revenus individualisés visant un revenu minimum annuel."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 223. Créer un statut d’exploitations familiales visant à maintenir 400 000 exploitations agricoles familiales à la fin du quinquennat. Ce statut entrainera des critères de taille et une contractualisation des services environnementaux et collectifs rémunérés par la collectivité. Il sera appuyé par une foncière publique et des dispositifs de prêts.
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Il donnera accès à des labellisations et aides à la labellisation (bio, AOP) spécifiques, à des avantages successoraux et à des fléchages vers la commande publique en circuit court avec la mise en place de plans de revenus individualisés visant à assurer un revenu minimum annuel aux agriculteurs.
+
+===== m-ffd8e74f2866 =====
+{
+ "title": "Fonds de transition agricole pour atteindre 20 % d'exploitations en bio",
+ "summary": {
+  "simple": "Un fonds aiderait les fermes à passer en bio, pour atteindre 20 % des exploitations.",
+  "normal": "Fonds national de transition agricole, alimenté notamment par le Fonds France, pour financer la conversion au bio (20 % des exploitations en fin de quinquennat), dont les trois années critiques : avances remboursables, prêts à taux nul, garanties, guichet unique."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 225. Créer un fonds national de transition agricole, alimenté notamment par le Fonds France, visant à financer la conversion à l’agriculture biologique pour atteindre 20 % des exploitations agricoles en bio d’ici la fin du quinquennat, notamment pour financer les trois années critiques où les rendements baissent avant que les prix de vente ne progressent (avances remboursables, prêts à taux nul et garanties, accessibles par un guichet unique).
+
+===== m-f7f2129b38a5 =====
+{
+ "title": "Créer un comité stratégique de la filière de l'économie circulaire",
+ "summary": {
+  "simple": "L'économie circulaire aurait sa filière industrielle organisée.",
+  "normal": "Comité stratégique de filière pour l'économie circulaire au sein du Conseil national de l'industrie."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 228. Structurer et soutenir la filière de l’économie circulaire dans le cadre du Conseil National de l’Industrie en créant un comité stratégique de filière.
+
+===== m-89210d9c1425 =====
+{
+ "title": "Créer des dotations pour les acteurs locaux de la transition",
+ "summary": {
+  "simple": "Des aides financeraient les personnes et collectifs qui mènent des projets locaux de transition.",
+  "normal": "Dotations nationales et territoriales pour les acteurs de la transition : solutions concrètes, démonstrations, sensibilisation, animation de réseaux, accompagnement des habitants."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-22 p. 1) : Proposition 229. Créer des dotations nationales et territoriales destinées aux acteurs de la transition, permettant de soutenir les personnes ou les collectifs engagés dans le déploiement de solutions concrètes, actions de démonstration, de sensibilisation, d’animation de réseaux et d’accompagnement des habitants, répondant aux enjeux de transition identifiés localement.
+
+===== m-6d37f0cf575d =====
+{
+ "title": "Contrats territoriaux de réindustrialisation par les compétences dans 100 territoires pilotes",
+ "summary": {
+  "simple": "Dans 100 territoires, entreprises et écoles s'engageraient ensemble sur l'embauche et la formation.",
+  "normal": "Contrats territoriaux de réindustrialisation par les compétences dans 100 territoires pilotes : diagnostic des métiers en tension, engagement d'embauche des entreprises à 18 mois, engagement des lycées professionnels, CFA, IUT et universités, financement conditionné aux résultats, apprentissage recentré sur l'industrie."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-23 p. 1) : Proposition 234. Créer des contrats territoriaux de réindustrialisation par les compétences, mis en œuvre dans 100 territoires pilotes à travers un contrat par bassin industriel ou rural ; un diagnostic local des métiers en tension ; un engagement des entreprises sur l’embauche à 18 mois ; un engagement des lycées professionnels, CFA, IUT et universités sur les formations ; un financement régional et national conditionné aux résultats et le recentrage de l’apprentissage sur les métiers industriels et techniques.
+
+===== m-dbf50bbad9ef =====
+{
+ "title": "Statut des artistes avec un revenu garanti de 1 000 € par mois",
+ "summary": {
+  "simple": "Les artistes auraient un revenu garanti de 1 000 € par mois.",
+  "normal": "Statut des artistes : revenu garanti de 1 000 € par mois, droits et moyens de création, chambres des artistes élues à tous les niveaux, financées par cotisations et budgets pluriannuels, qui fixeraient les critères d'admission et géreraient les Maisons des Arts."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-24 p. 1) : Proposition 246. Créer un statut des artistes assurant aux créateurs un revenu garanti de 1 000 euros par mois, des droits et des moyens de poursuivre leur travail créatif dans le cadre de chambres des artistes départementales, régionales et nationales, toutes disciplines artistiques confondues, avec des instances démocratiquement élues. Elles auront vocation à structurer les relations des artistes avec les collectivités territoriales et le Ministère de la Culture et disposeront de moyens propres sous forme de cotisations et de budgets pluriannuels de fonctionnement.
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-24 p. 1) : Elles auront la tâche de fixer les critères objectifs d’admission et de gérer les Maisons des Arts, institutions à vocation à la fois éducatives et populaires.
+
+===== m-9e94e47da2cf =====
+{
+ "title": "Plans de résilience climatique État-grandes villes : végétalisation, réseaux de froid, écoles",
+ "summary": {
+  "simple": "Les grandes villes signeraient avec l'État des plans pour s'adapter à la chaleur.",
+  "normal": "Contrats État-grandes villes de résilience et d'adaptation au changement climatique : végétalisation, réseaux de froid, espaces de fraîcheur et de calme, amélioration des bâtiments recevant du public, d'abord scolaires."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-25 p. 1) : Proposition 251. Contractualisation entre l’État et les grandes villes d’un plan de résilience et d’adaptation au changement climatique intégrant des objectifs de végétalisation des surfaces et des sols, de réseaux de froid, d’espaces de fraîcheur et de calme et d’amélioration des bâtiments destinés à l’accueil du public, en priorité scolaire.

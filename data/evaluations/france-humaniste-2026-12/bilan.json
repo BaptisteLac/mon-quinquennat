@@ -1,0 +1,51 @@
+{
+  "corpusId": "france-humaniste-2026-12",
+  "candidateId": "c-07",
+  "manifestSha256": "537ec3d88914a616fd42f7b15076dbc64a5887a995599efb5752c37636036a78",
+  "seed": 2027,
+  "readOn": "2026-12-10",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement ; même modèle que l'extraction, lecture faite après l'extraction",
+    "precision": "Claude (session Claude Code, 2026-12-10), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction"
+  },
+  "checks": {
+    "citations": {
+      "k": 258,
+      "n": 258
+    },
+    "figures": {
+      "k": 258,
+      "n": 258
+    },
+    "autoValidated": {
+      "k": 258,
+      "n": 258
+    }
+  },
+  "recall": {
+    "k": 136,
+    "n": 137,
+    "low": 0.9598132493989078,
+    "high": 0.9987103686230405,
+    "pages": 20
+  },
+  "precision": {
+    "k": 40,
+    "n": 40,
+    "low": 0.9123754607496077,
+    "high": 1
+  },
+  "parameters": {
+    "k": 16,
+    "n": 16,
+    "low": 0.8063865817272802,
+    "high": 1
+  },
+  "errorFree": {
+    "k": 40,
+    "n": 40,
+    "low": 0.9123754607496077,
+    "high": 1
+  },
+  "discrepancies": []
+}
