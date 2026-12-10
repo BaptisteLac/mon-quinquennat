@@ -89,7 +89,7 @@
       "value": "fonctionnaire"
      },
      "sentence": {
-      "simple": "Si tu es fonctionnaire, un plan de départs volontaires avec prime te serait proposé ; aucun licenciement n'est prévu.",
+      "simple": "L'État et les collectivités supprimeraient 100 000 postes par départs volontaires avec prime et non-remplacement, sans licenciement.",
       "normal": "100 000 postes en moins dans l'État et les collectivités par départs volontaires avec prime et non-remplacement, sans licenciement ; Éducation nationale, Armées, Justice et Intérieur épargnés."
      }
     }
@@ -182,22 +182,7 @@
     "effectiveDate": "2027-05-14",
     "dateOrigin": "estimee",
     "estimationRule": "Annoncée « dès le début du mandat » : début du mandat retenu, le 14 mai 2027."
-   },
-   "effects": [
-    {
-     "ticketLine": "prime_activite",
-     "section": "portefeuille",
-     "appliesTo": {
-      "field": "situationPro",
-      "op": "eq",
-      "value": "demandeur_emploi"
-     },
-     "sentence": {
-      "simple": "Si tu es au chômage, les règles de ton indemnisation changeraient ; elles ne sont pas détaillées.",
-      "normal": "Réforme de l'assurance chômage visant 5 milliards d'euros d'économies ; les nouvelles règles d'indemnisation ne sont pas publiées."
-     }
-    }
-   ]
+   }
   },
   {
    "theme": "finances_publiques",

@@ -1,0 +1,149 @@
+{
+  "corpus": "renaissance-2026-12",
+  "manifestSha256": "938731ae2d6e2eeac8ca19a820a4bbf3f6527fa62c19eb1c38b937e0d195e151",
+  "seed": 2027,
+  "pages": [
+    {
+      "documentId": "renaissance-2026-12-programme-dette-ecologique",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/dette-ecologique"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-contrat-entreprise-lyceen-professionnel",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/contrat-entreprise-lyceen-professionnel"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-vingt-millions-salaries-ia",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-fonds-investissement-defense",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-faciliter-donations",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/faciliter-donations"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-deficit-sous-trois-pour-cent",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-assurance-chomage-cinq-milliards",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-regle-d-or-constitution",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-parquet-national-pedocriminalite",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/parquet-national-pedocriminalite"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-renseignement-ofmin",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/renseignement-ofmin"
+    },
+    {
+      "documentId": "renaissance-2026-12-mesures-former-200000-professionnels-petite-enfance",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/former-200000-professionnels-petite-enfance"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-preference-travail-constitution",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/preference-travail-constitution"
+    },
+    {
+      "documentId": "renaissance-2026-12-mesures-schengen-aucune-regularisation-massive-seul",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-bouclier-tarifaire-eau",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-premiere-economie-circulaire",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-nominations-hautes-fonctions",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-institutionnelle-referendum",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-saisir-avoirs-russes-geles",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-plafond-dix-huit-mois-procedures",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures"
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-delai-deux-mois-porteurs-projets",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets"
+    }
+  ],
+  "mesures": [
+    "m-64c2751413f4",
+    "m-d990d115a2a3",
+    "m-fd5694ca1109",
+    "m-fc359b1f5bd7",
+    "m-8ff74c5ed51c",
+    "m-5fa69f6a1d3a",
+    "m-d590643d757d",
+    "m-69aa29a88300",
+    "m-16bdd2c55db2",
+    "m-8761f2849aee",
+    "m-fbaa0efaad01",
+    "m-9c6587d33f95",
+    "m-0d52f0384e7f",
+    "m-e2da7a069b59",
+    "m-532d985cc63e",
+    "m-71d6d50494a9",
+    "m-10338c91545a",
+    "m-2a223c09e20f",
+    "m-20cd2c16dc3e",
+    "m-98b01b6088fb",
+    "m-67d7c00533c6",
+    "m-0863435771c8",
+    "m-c498810510f5",
+    "m-3d53ea6f1236",
+    "m-4f8111f02ed4",
+    "m-597e76fb2930",
+    "m-0bf8b75cf306",
+    "m-23e2be929b9a",
+    "m-372b4dec4d43",
+    "m-f756c0dbd291",
+    "m-4b97a7f19fa3",
+    "m-9664689462ad",
+    "m-cdfb8cc6783a",
+    "m-4ec486bcfd43",
+    "m-750910c5eedd",
+    "m-f965761e50a3",
+    "m-8c1ecec251eb",
+    "m-78545aba1690",
+    "m-9c8a6319c66f",
+    "m-097f99efe82c"
+  ]
+}

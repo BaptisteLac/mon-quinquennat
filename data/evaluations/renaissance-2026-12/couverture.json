@@ -1,0 +1,15 @@
+{
+  "corpus": "renaissance-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10)",
+  "consigne": "Pour chaque engagement non apparié automatiquement (citations trop différentes), chercher une mesure publiée qui porte le même engagement ; ne la retenir que si elle en reprend l'objet, même avec une autre citation.",
+  "couvertures": {
+    "Gabriel Attal veut créer des fonds pour investir dans les entreprises de la défense.": {
+      "measureId": "m-62f7e50c4741",
+      "note": "« Créer des fonds d'investissement dédiés aux PME et ETI de la défense » : même engagement, citée par le chapeau de la même page"
+    },
+    "En sortant notamment de notre dépendance aux énergies fossiles.": {
+      "measureId": "m-56e9b4846589",
+      "note": "« Plan Messmer II : ramener les énergies fossiles à 30 % en 2035 » porte la sortie de la dépendance aux énergies fossiles"
+    }
+  }
+}

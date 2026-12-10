@@ -63,3 +63,10 @@ Une adresse n'est retenue que si la page visitée est le site du candidat ou de 
 | Jean-Luc Mélenchon | melenchon2027.fr/programme/livre/ : *L'Avenir en commun*, 5e édition, en ligne chapitre par chapitre (introduction et six parties) ; plans thématiques en PDF à part | Intégré (`france-insoumise-2026-11`) ; plans thématiques à venir |
 | Raphaël Glucksmann | Page programme inchangée | Inchangé (`place-publique-2026-11`) |
 | Marine Le Pen, Gabriel Attal, Fabien Roussel | Toujours pas de programme 2027 officiel lisible | Non intégrés |
+
+## Mise à jour du 10 décembre 2026
+
+| Candidat | Constat | Suite |
+|---|---|---|
+| Gabriel Attal | attalpresident.fr/programme : programme présenté le 2 décembre, quatre chantiers capitaux, deux dettes à résorber et une page par mesure (173) ; livret de 70 pages cité par la presse, non lié depuis le site | Intégré (`renaissance-2026-12`) |
+| Marine Le Pen, Fabien Roussel | Pas revérifiés dans cette mise à jour | Recensement prévu dans un chantier à part |

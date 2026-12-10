@@ -315,10 +315,19 @@
     {
      "page": 180,
      "quote": "Ce droit doit protéger les Français dès l'été prochain"
+    },
+    {
+     "page": 180,
+     "quote": "25 juin 2026 · Face aux canicules"
     }
    ],
    "precision": "floue",
    "legalPath": "loi",
+   "schedule": {
+    "effectiveDate": "2027-06-21",
+    "dateOrigin": "estimee",
+    "estimationRule": "« Dès l'été prochain » dans une annonce datée du 25 juin 2026 : début de l'été 2027 retenu."
+   },
    "effects": [
     {
      "ticketLine": "logement",

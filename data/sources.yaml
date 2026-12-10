@@ -136,4 +136,5 @@ candidates:
         - "https://attalpresident.fr/programme/thematiques/"
       render: true
       watch: weekly
-      volatile: []
+      volatile:
+        - "Mis à jour le \\d{1,2}(er)? \\p{L}+ \\d{4}"

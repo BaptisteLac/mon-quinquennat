@@ -65,6 +65,74 @@
    ],
    "precision": "floue",
    "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "environnement",
+   "title": "Tripler le rythme annuel de baisse des émissions d'ici 2030, de 1,8 % à 5 % par an",
+   "summary": {
+    "simple": "Les émissions de gaz à effet de serre baisseraient de 5 % par an d'ici 2030, contre 1,8 % aujourd'hui.",
+    "normal": "Rythme annuel de réduction des émissions triplé entre maintenant et 2030 : de 1,8 % à 5 % par an ; les moyens ne sont pas détaillés sur cette page."
+   },
+   "sources": [
+    {
+     "page": 8,
+     "quote": "Pour respecter nos engagements climatiques, nous devons tripler notre rythme annuel de réduction des émissions entre maintenant et 2030 : passer de 1,8 % à 5 % par an."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "logement",
+   "title": "Engager une rénovation thermique massive des logements",
+   "summary": {
+    "simple": "Les logements seraient massivement rénovés pour protéger chaque foyer des canicules et du froid.",
+    "normal": "Rénovation thermique massive pour que chaque foyer soit protégé des canicules comme du froid ; ampleur, aides et calendrier non précisés."
+   },
+   "sources": [
+    {
+     "page": 8,
+     "quote": "Je veux une France qui continue à montrer la voie : une rénovation thermique massive pour que chaque foyer soit protégé des canicules comme du froid"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "energie",
+   "title": "Développer massivement l'électrique et le rendre accessible à tous",
+   "summary": {
+    "simple": "L'électrique serait développé massivement et rendu accessible à tous.",
+    "normal": "Électrification développée massivement et accessible à tous, présentée comme une voie de sortie des énergies fossiles ; moyens non précisés sur cette page."
+   },
+   "sources": [
+    {
+     "page": 8,
+     "quote": "l’électrique développé massivement et accessible à tous"
+    },
+    {
+     "page": 8,
+     "quote": "En sortant notamment de notre dépendance aux énergies fossiles."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "entreprise",
+   "title": "Développer une industrie décarbonée créatrice d'emplois en France",
+   "summary": {
+    "simple": "L'industrie serait décarbonée et créerait des emplois en France.",
+    "normal": "Industrie décarbonée qui crée les emplois de demain sur le territoire ; moyens non précisés sur cette page."
+   },
+   "sources": [
+    {
+     "page": 8,
+     "quote": "une industrie décarbonée qui crée les emplois de demain sur notre territoire"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
   }
  ]
 }

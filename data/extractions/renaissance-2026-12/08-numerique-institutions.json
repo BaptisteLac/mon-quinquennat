@@ -50,19 +50,6 @@
       "quote": "Gabriel Attal propose aussi un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA"
      }
     }
-   ],
-   "effects": [
-    {
-     "ticketLine": "prime_activite",
-     "section": "portefeuille",
-     "appliesTo": {
-      "all": []
-     },
-     "sentence": {
-      "simple": "Le plan serait financé en partie par un gel des prestations sociales ; sa durée et les prestations concernées ne sont pas précisées.",
-      "normal": "Gel des prestations sociales annoncé comme source de financement du plan IA ; périmètre et durée non publiés, non calculé."
-     }
-    }
    ]
   },
   {
