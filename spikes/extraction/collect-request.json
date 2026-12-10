@@ -1,15 +1,18 @@
 {
-  "corpus": "france-insoumise-2026-11",
-  "candidate": "c-02",
+  "corpus": "renaissance-2026-12",
+  "candidate": "c-06",
   "start": [
-    "https://melenchon2027.fr/programme/livre/"
+    "https://attalpresident.fr/programme"
   ],
   "include": [
-    "https://melenchon2027.fr/programme/livre/"
+    "https://attalpresident.fr/programme/mesures/",
+    "https://attalpresident.fr/programme/education",
+    "https://attalpresident.fr/programme/travail-salaires",
+    "https://attalpresident.fr/programme/frontieres",
+    "https://attalpresident.fr/programme/intelligence-artificielle",
+    "https://attalpresident.fr/programme/dette-de-letat",
+    "https://attalpresident.fr/programme/dette-ecologique",
+    "https://attalpresident.fr/programme/thematiques/"
   ],
-  "exclude": [
-    "https://melenchon2027.fr/wp-content/"
-  ],
-  "render": true,
-  "delayMs": 5000
+  "render": true
 }
