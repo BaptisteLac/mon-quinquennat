@@ -1,0 +1,526 @@
+{
+ "measures": [
+  {
+   "theme": "travail",
+   "title": "Droit au brut : 250 € nets de plus par mois au salaire médian par la suppression de cotisations",
+   "summary": {
+    "simple": "Un salarié au salaire médian gagnerait 250 € nets de plus par mois, grâce à la suppression de cotisations.",
+    "normal": "Hausse de 250 € nets mensuels au niveau du salaire médian (2 200 € nets), par la suppression de cotisations, sans hausse du coût du travail, financée par des économies sur le modèle social, d'abord l'assurance chômage et les indemnités journalières."
+   },
+   "sources": [
+    {
+     "page": 45,
+     "quote": "Droit au brut : un treizième mois pour les classes moyennes qui travaillent"
+    },
+    {
+     "page": 45,
+     "quote": "250 euros nets de plus par mois au niveau du salaire médian, l'équivalent d'un treizième mois pour les classes moyennes qui travaillent."
+    },
+    {
+     "page": 45,
+     "quote": "Le salaire médian s'établit aujourd'hui à 2 200 € nets par mois. Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises."
+    },
+    {
+     "page": 45,
+     "quote": "Ce choc de salaires doit être financé à l'euro près par des économies sur le modèle social, d'abord l'assurance chômage et les indemnités journalières, sans alourdir le coût du travail."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances",
+   "schedule": {
+    "effectiveDate": "2027-05-14",
+    "dateOrigin": "estimee",
+    "estimationRule": "Annoncée « dès le début 2027 », avant le début du mandat : début du mandat retenu, le 14 mai 2027."
+   },
+   "effects": [
+    {
+     "ticketLine": "salaire_net",
+     "section": "portefeuille",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Ton salaire net augmenterait grâce à la suppression de cotisations ; le candidat annonce 250 € nets de plus par mois au salaire médian.",
+      "normal": "Suppression de cotisations salariales : 250 € nets de plus par mois au salaire médian selon le programme, adapté ici en proportion de ton salaire."
+     },
+     "computation": {
+      "kind": "estimation",
+      "formulaId": "baisse_cotisations_salaire",
+      "params": [
+       {
+        "name": "gainMensuelReference",
+        "value": 250
+       }
+      ],
+      "hypothesisLabel": "Estimation : hausse proportionnelle à ton salaire, calée sur 250 € nets par mois au salaire médian, montant annoncé par le candidat (le programme ne donne pas la hausse aux autres niveaux de salaire).",
+      "hypothesisSourceId": "insee-salaire-median-prive-2024"
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Étendre l'intéressement aux petites entreprises",
+   "summary": {
+    "simple": "Les salariés des petites entreprises pourraient toucher de l'intéressement.",
+    "normal": "Ouverture des dispositifs d'intéressement aux petites structures, aujourd'hui réservés de fait aux grandes entreprises."
+   },
+   "sources": [
+    {
+     "page": 46,
+     "quote": "Étendre l'intéressement aux petites structures"
+    },
+    {
+     "page": 46,
+     "quote": "Ouvrir aux petites structures les dispositifs d'intéressement, aujourd'hui réservés de fait aux grandes entreprises."
+    },
+    {
+     "page": 46,
+     "quote": "Un salarié d'une entreprise de quelques personnes doit pouvoir toucher une part des résultats qu'il a contribué à produire, comme celui d'un grand groupe."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "salaire_net",
+     "section": "portefeuille",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Si tu travailles dans une petite entreprise, tu pourrais toucher une part de ses résultats.",
+      "normal": "Intéressement ouvert aux petites structures ; aucun montant n'est annoncé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "entreprise",
+   "title": "Créer un statut Auto-TPE pour faciliter l'embauche d'un premier salarié",
+   "summary": {
+    "simple": "Les très petites entreprises auraient un statut simplifié pour embaucher un premier salarié.",
+    "normal": "Statut simplifié Auto-TPE pour les plus petites structures, afin de faciliter l'embauche du premier salarié."
+   },
+   "sources": [
+    {
+     "page": 47,
+     "quote": "Un statut Auto-TPE pour embaucher son premier salarié"
+    },
+    {
+     "page": 47,
+     "quote": "Un statut simplifié pour les très petites entreprises, pour lever ce qui dissuade d'embaucher un premier salarié."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "travail",
+   "title": "Flécher obligatoirement la moitié de l'intéressement et de la participation vers l'épargne retraite",
+   "summary": {
+    "simple": "La moitié de l'intéressement et de la participation irait obligatoirement sur un plan d'épargne retraite.",
+    "normal": "Fléchage obligatoire de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite ; l'autre moitié reste immédiatement disponible."
+   },
+   "sources": [
+    {
+     "page": 48,
+     "quote": "Flécher la moitié de l'intéressement vers l'épargne retraite"
+    },
+    {
+     "page": 48,
+     "quote": "Orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite, l'autre moitié restant disponible tout de suite."
+    },
+    {
+     "page": 48,
+     "quote": "Gabriel Attal veut rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite. La moitié reste immédiatement disponible pour le salarié."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi",
+   "effects": [
+    {
+     "ticketLine": "salaire_net",
+     "section": "portefeuille",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Si tu touches de l'intéressement ou de la participation, la moitié irait sur ton épargne retraite.",
+      "normal": "50 % de l'intéressement et de la participation fléchés vers un plan d'épargne retraite, l'autre moitié disponible tout de suite."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Remplacer le Code du travail par une Constitution du travail de cinquante pages",
+   "summary": {
+    "simple": "Le Code du travail serait remplacé par un texte court de grands principes, le reste étant négocié.",
+    "normal": "Constitution du travail d'une cinquantaine de pages au maximum, écrite par le Gouvernement, des experts et les partenaires sociaux, qui pose les grands principes ; le reste se négocie dans les branches et les entreprises."
+   },
+   "sources": [
+    {
+     "page": 49,
+     "quote": "Remplacer le Code du travail par une Constitution du travail"
+    },
+    {
+     "page": 49,
+     "quote": "Une Constitution du travail de cinquante pages au maximum, qui fixe les grands principes et renvoie le reste à la négociation."
+    },
+    {
+     "page": 49,
+     "quote": "Gabriel Attal veut repartir de zéro et remplacer le Code du travail par une Constitution du travail d'une cinquantaine de pages, écrite par le Gouvernement, des experts et les partenaires sociaux."
+    },
+    {
+     "page": 49,
+     "quote": "Les branches et les entreprises doivent retrouver la liberté d'organiser le dialogue social, secteur par secteur."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "travail",
+   "title": "Lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie",
+   "summary": {
+    "simple": "Un plan formerait des personnes aux métiers de la géoénergie à partir de 2027.",
+    "normal": "Plan de formation et de reconversion vers les métiers de la géoénergie lancé dès 2027, pour une filière dont les capacités seraient multipliées par cinq d'ici 2035."
+   },
+   "sources": [
+    {
+     "page": 50,
+     "quote": "Un plan de formation et de reconversion vers les métiers de la géoénergie"
+    },
+    {
+     "page": 50,
+     "quote": "Un plan de formation et de reconversion vers les métiers de la géoénergie, filière appelée à quintupler ses capacités d'ici 2035."
+    },
+    {
+     "page": 50,
+     "quote": "Gabriel Attal veut lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "schedule": {
+    "effectiveDate": "2027-12-31",
+    "dateOrigin": "estimee",
+    "estimationRule": "Année annoncée par le programme (2027) sans date précise : fin de l'année annoncée retenue."
+   }
+  },
+  {
+   "theme": "retraite",
+   "title": "Supprimer l'âge légal de départ à la retraite au profit de la seule durée de cotisation",
+   "summary": {
+    "simple": "Il n'y aurait plus d'âge légal de départ : seule compterait la durée de cotisation, avec décote et surcote.",
+    "normal": "Suppression de l'âge légal de départ ; seule la durée de cotisation est conservée, dans un système universel aux mêmes règles pour tous, avec décote et surcote."
+   },
+   "sources": [
+    {
+     "page": 51,
+     "quote": "Retraites : supprimer l'âge légal au profit de la durée de cotisation"
+    },
+    {
+     "page": 51,
+     "quote": "Supprimer l'âge légal de départ et ne garder que la durée de cotisation, dans un système universel avec décote et surcote."
+    },
+    {
+     "page": 51,
+     "quote": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation. Les mêmes règles s'appliquent à tous, dans un système universel qui remplace l'empilement actuel."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi",
+   "effects": [
+    {
+     "ticketLine": "age_depart_retraite",
+     "section": "temps",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "in",
+      "value": [
+       "salarie_prive",
+       "fonctionnaire",
+       "independant",
+       "chef_entreprise",
+       "demandeur_emploi",
+       "sans_activite"
+      ]
+     },
+     "sentence": {
+      "simple": "Il n'y aurait plus d'âge légal : tu choisirais ton départ, avec une pension plus basse si tu pars tôt et plus haute si tu pars tard.",
+      "normal": "Âge légal supprimé au profit de la durée de cotisation, avec décote et surcote ; la durée et les taux ne sont pas publiés, l'âge de départ n'est donc pas calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Supprimer le plafond légal d'heures supplémentaires",
+   "summary": {
+    "simple": "La loi ne limiterait plus le nombre d'heures supplémentaires.",
+    "normal": "Suppression du plafond d'heures supplémentaires fixé par le Code du travail (220 heures par an et par salarié à défaut d'accord collectif)."
+   },
+   "sources": [
+    {
+     "page": 52,
+     "quote": "Supprimer le plafond légal d'heures supplémentaires"
+    },
+    {
+     "page": 52,
+     "quote": "Supprimer le plafond d'heures supplémentaires fixé par le Code du travail, pour que chacun puisse travailler davantage s'il le souhaite."
+    },
+    {
+     "page": 52,
+     "quote": "À défaut d'accord collectif, le Code du travail plafonne les heures supplémentaires à 220 heures par an et par salarié."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi",
+   "effects": [
+    {
+     "ticketLine": "temps_travail",
+     "section": "temps",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Tu pourrais faire plus d'heures supplémentaires : la limite légale serait supprimée.",
+      "normal": "Suppression du plafond légal de 220 heures supplémentaires par an applicable sans accord collectif."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Encourager la semaine de quatre jours à heures mensuelles constantes",
+   "summary": {
+    "simple": "La semaine de quatre jours serait encouragée là où c'est possible, sans réduire le temps de travail.",
+    "normal": "Semaine en quatre jours encouragée là où c'est possible, à nombre d'heures mensuelles constant, notamment pour ceux qui ne peuvent pas télétravailler."
+   },
+   "sources": [
+    {
+     "page": 53,
+     "quote": "Encourager la semaine en quatre jours pour ceux qui ne peuvent pas télé-travailler"
+    },
+    {
+     "page": 53,
+     "quote": "Encourager la semaine en quatre jours là où c'est possible, à nombre d'heures mensuelles constant."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "temps_travail",
+     "section": "temps",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Tu pourrais travailler sur quatre jours, avec le même nombre d'heures par mois.",
+      "normal": "Semaine de quatre jours encouragée là où c'est possible, à heures mensuelles constantes."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Faciliter des horaires de travail adaptés à la vie de famille",
+   "summary": {
+    "simple": "Employeur et salarié pourraient adapter plus facilement les horaires à la vie personnelle.",
+    "normal": "Horaires adaptés à la situation personnelle du salarié (garde alternée, proche dépendant) quand c'est possible, à heures mensuelles égales."
+   },
+   "sources": [
+    {
+     "page": 54,
+     "quote": "Une organisation des horaires de travail adaptés à la vie de famille"
+    },
+    {
+     "page": 54,
+     "quote": "Quand c’est possible, des horaires adaptés à la situation personnelle du salarié, à heures mensuelles égales."
+    },
+    {
+     "page": 54,
+     "quote": "Garde alternée, proche dépendant à accompagner : la vie personnelle ne rentre pas toujours dans des horaires fixes."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "temps_travail",
+     "section": "temps",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "salarie_prive"
+     },
+     "sentence": {
+      "simple": "Tes horaires pourraient être adaptés à ta vie de famille, avec le même nombre d'heures.",
+      "normal": "Horaires adaptés à la situation personnelle quand c'est possible, à heures mensuelles égales."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Diviser par deux les accidents du travail en dix ans",
+   "summary": {
+    "simple": "L'objectif serait de diviser par deux le nombre d'accidents du travail en dix ans.",
+    "normal": "Objectif chiffré : diviser par deux le nombre d'accidents du travail en dix ans ; les moyens ne sont pas précisés."
+   },
+   "sources": [
+    {
+     "page": 55,
+     "quote": "Diviser par deux les accidents du travail en dix ans"
+    },
+    {
+     "page": 55,
+     "quote": "Se fixer l'objectif de diviser par deux le nombre d'accidents du travail en dix ans."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "transport",
+   "title": "Aider directement les professionnels qui dépendent de leur véhicule face à la hausse du carburant",
+   "summary": {
+    "simple": "Les professionnels qui ne peuvent pas travailler sans véhicule recevraient une aide temporaire et ciblée.",
+    "normal": "Accompagnement financier direct, temporaire et ciblé, pour les professionnels dont le métier impose un véhicule, en priorité dans les territoires ruraux, plutôt qu'une baisse de taxe générale ; les entreprises peuvent aussi aider leurs salariés sans charges ni impôts."
+   },
+   "sources": [
+    {
+     "page": 42,
+     "quote": "Accompagner les professionnels dépendants d'un véhicule"
+    },
+    {
+     "page": 42,
+     "quote": "Un accompagnement financier direct pour les professionnels dont le métier impose un véhicule, plutôt qu'une baisse de taxe générale."
+    },
+    {
+     "page": 42,
+     "quote": "Gabriel Attal veut un accompagnement financier direct pour les professionnels dépendants de leur véhicule, en priorité dans les territoires ruraux, où l'on ne peut pas travailler sans rouler."
+    },
+    {
+     "page": 42,
+     "quote": "Avec des finances publiques très dégradées, l'aide doit être temporaire et ciblée sur ceux qui travaillent. Les entreprises peuvent aussi aider leurs salariés, sans charges ni impôts."
+    },
+    {
+     "page": 42,
+     "quote": "L'envolée des prix du carburant ne frappe pas tout le monde de la même façon."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "transport",
+     "section": "vie",
+     "appliesTo": {
+      "all": [
+       {
+        "field": "mobilite",
+        "op": "eq",
+        "value": "voiture_thermique"
+       },
+       {
+        "field": "situationPro",
+        "op": "in",
+        "value": [
+         "independant",
+         "chef_entreprise"
+        ]
+       }
+      ]
+     },
+     "sentence": {
+      "simple": "Si ton métier impose un véhicule, tu pourrais recevoir une aide temporaire face aux prix du carburant.",
+      "normal": "Aide financière directe, temporaire et ciblée pour les professionnels dépendants de leur véhicule, en priorité en zone rurale ; montant non publié."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "retraite",
+   "title": "Introduire un pilier de capitalisation dans les retraites et ouvrir 1 000 € d'épargne retraite à chaque naissance",
+   "summary": {
+    "simple": "Une part de la retraite serait financée par capitalisation, et chaque enfant recevrait à la naissance un plan d'épargne retraite de 1 000 €.",
+    "normal": "Pilier de capitalisation à côté de la répartition, par l'élargissement des dispositifs existants à tous ; l'épargne finance l'innovation française. À la naissance, l'État ouvre pour chaque enfant un plan d'épargne retraite de 1 000 €, que parents et grands-parents peuvent abonder jusqu'à ses 18 ans avec un avantage fiscal."
+   },
+   "sources": [
+    {
+     "page": 43,
+     "quote": "Retraite : une part de capitalisation fléchée vers l'innovation"
+    },
+    {
+     "page": 43,
+     "quote": "Une part de capitalisation dans le système de retraite, dont l'épargne finance l'innovation française."
+    },
+    {
+     "page": 43,
+     "quote": "Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition. Les dispositifs existants seront élargis pour que chacun en bénéficie, quel que soit son métier ou son niveau de salaire."
+    },
+    {
+     "page": 43,
+     "quote": "Cette épargne ne dormira pas. Elle financera l'économie réelle et d'abord l'innovation française, à commencer par une intelligence artificielle souveraine."
+    },
+    {
+     "page": 43,
+     "quote": "À la naissance de chaque enfant, l’État ouvrira un plan d’épargne retraite de 1 000 euros. Les parents et les grands-parents pourront l’abonder jusqu’à ses 18 ans, avec un avantage fiscal."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi",
+   "subMeasures": [
+    {
+     "text": "Plan d'épargne retraite de 1 000 € ouvert par l'État à la naissance de chaque enfant, abondable jusqu'à 18 ans avec un avantage fiscal",
+     "source": {
+      "page": 43,
+      "quote": "À la naissance de chaque enfant, l’État ouvrira un plan d’épargne retraite de 1 000 euros. Les parents et les grands-parents pourront l’abonder jusqu’à ses 18 ans, avec un avantage fiscal."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "travail",
+   "title": "Former 20 millions de salariés à l'intelligence artificielle d'ici 2030",
+   "summary": {
+    "simple": "Vingt millions de salariés seraient formés à l'intelligence artificielle d'ici 2030.",
+    "normal": "Objectif national de former 20 millions de salariés à l'IA d'ici 2030, à tous les niveaux de qualification, avec un crédit d'impôt productivité pour l'adoption de l'IA par les entreprises."
+   },
+   "sources": [
+    {
+     "page": 44,
+     "quote": "Former tous les salariés à l'IA d'ici 2030"
+    },
+    {
+     "page": 44,
+     "quote": "Vingt millions de salariés formés à l'intelligence artificielle d'ici 2030, pour que la transformation des métiers ne se fasse pas contre ceux qui les exercent."
+    },
+    {
+     "page": 44,
+     "quote": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA d'ici 2030, à tous les niveaux de qualification, dans les PME et les ETI comme dans les grands groupes."
+    },
+    {
+     "page": 44,
+     "quote": "La formation s'accompagne d'un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises"
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  }
+ ]
+}

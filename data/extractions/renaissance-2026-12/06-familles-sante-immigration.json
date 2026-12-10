@@ -1,0 +1,525 @@
+{
+ "measures": [
+  {
+   "theme": "famille",
+   "title": "Créer une carte famille monoparentale",
+   "summary": {
+    "simple": "Les familles monoparentales auraient une carte de réductions, comme la carte famille nombreuse.",
+    "normal": "Carte « famille monoparentale » sur le modèle de la carte famille nombreuse : avantages pour les transports, les loisirs, la culture et les vacances, accès facilité aux solutions de garde."
+   },
+   "sources": [
+    {
+     "page": 116,
+     "quote": "Créer une carte famille monoparentale"
+    },
+    {
+     "page": 116,
+     "quote": "Une carte qui ouvre des avantages sur les transports, les loisirs, la culture, les vacances et la garde d'enfants, sur le modèle de la carte famille nombreuse."
+    },
+    {
+     "page": 116,
+     "quote": "Gabriel Attal veut créer une carte « famille monoparentale », sur le modèle de la carte famille nombreuse."
+    },
+    {
+     "page": 116,
+     "quote": "Elle ouvre des avantages pour les transports, les loisirs, la culture et les vacances et un accès facilité aux solutions de garde."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "transport",
+     "section": "vie",
+     "appliesTo": {
+      "all": [
+       {
+        "field": "situationFamiliale",
+        "op": "eq",
+        "value": "seul"
+       },
+       {
+        "field": "nbEnfants",
+        "op": "gte",
+        "value": 1
+       }
+      ]
+     },
+     "sentence": {
+      "simple": "Si tu élèves seul tes enfants, tu aurais une carte de réductions sur les transports, les loisirs, la culture et les vacances.",
+      "normal": "Carte famille monoparentale : avantages transports, loisirs, culture, vacances et garde d'enfants ; montants non publiés."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "fiscalite",
+   "title": "Ne plus imposer les pensions alimentaires reçues pour les enfants",
+   "summary": {
+    "simple": "Les pensions alimentaires reçues pour les enfants ne seraient plus imposées.",
+    "normal": "Pensions alimentaires reçues pour les enfants sorties du revenu imposable du parent qui en a la charge ; le revenu fiscal de référence baisse aussi."
+   },
+   "sources": [
+    {
+     "page": 117,
+     "quote": "Défiscaliser les pensions alimentaires"
+    },
+    {
+     "page": 117,
+     "quote": "Ne plus imposer les pensions alimentaires perçues pour les enfants."
+    },
+    {
+     "page": 117,
+     "quote": "Gabriel Attal veut sortir les pensions alimentaires reçues pour les enfants du revenu imposable du parent qui en a la charge."
+    },
+    {
+     "page": 117,
+     "quote": "L'effet se lira sur l'avis d'imposition et un revenu fiscal de référence plus bas ouvre aussi l'accès à des droits et à des tarifs qui se calculent sur ce fondement."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances",
+   "effects": [
+    {
+     "ticketLine": "impot_revenu",
+     "section": "portefeuille",
+     "appliesTo": {
+      "all": [
+       {
+        "field": "situationFamiliale",
+        "op": "eq",
+        "value": "seul"
+       },
+       {
+        "field": "nbEnfants",
+        "op": "gte",
+        "value": 1
+       }
+      ]
+     },
+     "sentence": {
+      "simple": "Si tu reçois une pension alimentaire pour tes enfants, elle ne serait plus imposée.",
+      "normal": "Pension alimentaire reçue pour les enfants exclue du revenu imposable ; non calculé, le montant de la pension n'étant pas demandé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "famille",
+   "title": "Créer un droit au répit pour les parents seuls : heures de garde le soir, le week-end et en urgence",
+   "summary": {
+    "simple": "Les parents seuls auraient droit à des heures de garde le soir, le week-end ou en urgence.",
+    "normal": "Droit au répit construit avec les CAF et les collectivités : heures de garde et de relais mobilisables en soirée, le week-end ou dans l'urgence pour les parents qui élèvent seuls leurs enfants."
+   },
+   "sources": [
+    {
+     "page": 118,
+     "quote": "Créer un droit au répit pour les parents seuls"
+    },
+    {
+     "page": 118,
+     "quote": "Des heures de garde en soirée, le week-end et en urgence pour les parents qui élèvent seuls leurs enfants."
+    },
+    {
+     "page": 118,
+     "quote": "Gabriel Attal veut créer un véritable droit au répit, construit avec les caisses d'allocations familiales et les collectivités. Il ouvrira des heures de garde et de relais mobilisables en soirée, le week-end ou dans l'urgence."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "temps_travail",
+     "section": "temps",
+     "appliesTo": {
+      "all": [
+       {
+        "field": "situationFamiliale",
+        "op": "eq",
+        "value": "seul"
+       },
+       {
+        "field": "enfantsAgeBand",
+        "op": "in",
+        "value": [
+         "0_2",
+         "3_10"
+        ]
+       }
+      ]
+     },
+     "sentence": {
+      "simple": "Si tu élèves seul tes enfants, tu aurais droit à des heures de garde le soir, le week-end ou en urgence.",
+      "normal": "Droit au répit : heures de garde et de relais en soirée, le week-end ou en urgence, avec les CAF et les collectivités ; volume non publié."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "prestations",
+   "title": "Créer un parcours de séparation unique en CAF",
+   "summary": {
+    "simple": "Après une séparation, la CAF proposerait un accompagnement unique, y compris pour le logement et l'emploi.",
+    "normal": "Accompagnement dans le parcours de séparation dans chaque CAF ; accompagnement au logement dans les mois qui suivent la rupture et levée des freins à l'emploi et à la formation."
+   },
+   "sources": [
+    {
+     "page": 119,
+     "quote": "Simplifier le parcours de séparation grâce à la CAF"
+    },
+    {
+     "page": 119,
+     "quote": "Un parcours unique et humain en caisse d'allocations familiales après une séparation."
+    },
+    {
+     "page": 119,
+     "quote": "Chaque caisse d'allocations familiales offrira un accompagnement dans le parcours de séparation, simple et humain. Un accompagnement au logement sera proposé dans les mois qui suivent la rupture et les freins à l'emploi et à la formation seront levés."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "prestations",
+   "title": "Verser automatiquement la pension alimentaire dès la séparation",
+   "summary": {
+    "simple": "La pension alimentaire serait versée automatiquement dès la séparation, sans démarche.",
+    "normal": "Pension alimentaire reversée automatiquement dès la séparation, sans délai ni relance, au parent qui obtient la garde."
+   },
+   "sources": [
+    {
+     "page": 120,
+     "quote": "Verser automatiquement les pensions dès la séparation"
+    },
+    {
+     "page": 120,
+     "quote": "Verser automatiquement la pension alimentaire dès la séparation, sans démarche du parent qui la reçoit."
+    },
+    {
+     "page": 120,
+     "quote": "Gabriel Attal veut que la pension soit reversée automatiquement dès la séparation, sans délai et sans relance, au parent qui obtient la garde."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "allocations_familiales",
+     "section": "portefeuille",
+     "appliesTo": {
+      "all": [
+       {
+        "field": "situationFamiliale",
+        "op": "eq",
+        "value": "seul"
+       },
+       {
+        "field": "nbEnfants",
+        "op": "gte",
+        "value": 1
+       }
+      ]
+     },
+     "sentence": {
+      "simple": "Si tu élèves seul tes enfants, la pension alimentaire te serait versée automatiquement dès la séparation.",
+      "normal": "Versement automatique de la pension alimentaire dès la séparation ; pas d'effet calculé sur le montant."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "famille",
+   "title": "Créer un livret d'épargne garde d'enfant pour financer des places en crèche",
+   "summary": {
+    "simple": "Un nouveau livret d'épargne, comme le livret A, financerait des places en crèche.",
+    "normal": "Livret garde d'enfant sur le modèle du livret A, dont l'épargne finance de nouvelles places en crèche."
+   },
+   "sources": [
+    {
+     "page": 121,
+     "quote": "Créer un livret garde d'enfant pour financer des places en crèche"
+    },
+    {
+     "page": 121,
+     "quote": "Un nouveau livret d'épargne, sur le modèle du livret A, pour financer la création de places en crèche."
+    },
+    {
+     "page": 121,
+     "quote": "Gabriel Attal veut créer un livret garde d'enfant, sur le modèle du livret A. L'épargne qu'il collecte finance de nouvelles places en crèche."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "0_2"
+      ]
+     },
+     "sentence": {
+      "simple": "De nouvelles places en crèche seraient financées par un livret d'épargne dédié.",
+      "normal": "Livret garde d'enfant (modèle du livret A) finançant de nouvelles places en crèche ; nombre de places non publié."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "famille",
+   "title": "Former 200 000 professionnels de la petite enfance d'ici 2030",
+   "summary": {
+    "simple": "200 000 professionnels de la petite enfance seraient formés d'ici 2030 pour ouvrir des places d'accueil.",
+    "normal": "Formation de 200 000 professionnels de la petite enfance d'ici 2030 pour ouvrir de nouvelles places d'accueil."
+   },
+   "sources": [
+    {
+     "page": 122,
+     "quote": "Former 200 000 professionnels de la petite enfance d'ici 2030"
+    },
+    {
+     "page": 122,
+     "quote": "Former 200 000 professionnels de la petite enfance d'ici 2030 pour ouvrir de nouvelles places d'accueil."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "logement",
+   "title": "Instaurer un droit à la climatisation et à la rénovation contre les canicules",
+   "summary": {
+    "simple": "Chacun pourrait équiper son logement contre la chaleur sans être bloqué par sa copropriété ou les règles patrimoniales.",
+    "normal": "Droit à la climatisation et à la rénovation : neutraliser les blocages des copropriétés aux installations individuelles, simplifier les contraintes des Architectes des Bâtiments de France, sanctuariser l'isolation et le rafraîchissement des bâtiments accueillant les publics fragiles, dès l'été prochain."
+   },
+   "sources": [
+    {
+     "page": 180,
+     "quote": "Instaurer un droit à la climatisation"
+    },
+    {
+     "page": 180,
+     "quote": "Un droit à la climatisation et à la rénovation, pour que chacun puisse protéger son logement des canicules."
+    },
+    {
+     "page": 180,
+     "quote": "Certaines copropriétés s'opposent sans raison aux installations individuelles : Gabriel Attal veut neutraliser ces blocages. Il veut aussi simplifier drastiquement les contraintes patrimoniales imposées par les Architectes des Bâtiments de France, qui empêchent trop souvent la pose de volets ou l'isolation des logements anciens."
+    },
+    {
+     "page": 180,
+     "quote": "L'isolation et le rafraîchissement doivent être sanctuarisés dans les bâtiments qui accueillent les publics les plus fragiles"
+    },
+    {
+     "page": 180,
+     "quote": "Ce droit doit protéger les Français dès l'été prochain"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi",
+   "effects": [
+    {
+     "ticketLine": "logement",
+     "section": "vie",
+     "appliesTo": {
+      "field": "logement",
+      "op": "in",
+      "value": [
+       "locataire_prive",
+       "locataire_hlm",
+       "proprio_credit",
+       "proprio_sans_credit"
+      ]
+     },
+     "sentence": {
+      "simple": "Ta copropriété ne pourrait plus bloquer sans raison l'installation d'une climatisation chez toi.",
+      "normal": "Droit à la climatisation et à la rénovation : fin des blocages de copropriété et contraintes patrimoniales simplifiées."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "sante",
+   "title": "Fournir à chaque Français un assistant médical d'intelligence artificielle",
+   "summary": {
+    "simple": "Chaque Français aurait un assistant médical d'intelligence artificielle pour un premier conseil, en appui des médecins.",
+    "normal": "Assistant médical IA pour chaque Français, en appui des médecins sans les remplacer, pour un premier conseil et une meilleure orientation ; commandé par l'État à des entreprises privées."
+   },
+   "sources": [
+    {
+     "page": 181,
+     "quote": "Un assistant médical IA pour chaque Français"
+    },
+    {
+     "page": 181,
+     "quote": "Un assistant médical d'intelligence artificielle pour chaque Français. Mais, pas d’IA sans humains."
+    },
+    {
+     "page": 181,
+     "quote": "Cet outil viendra en appui des médecins, sans les remplacer : il aidera chacun à obtenir un premier conseil et à être mieux orienté dans son parcours de soins. Concrètement, l'État ne le développera pas lui-même : il le commandera à des entreprises privées"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "sante",
+     "section": "vie",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "Tu aurais un assistant médical d'intelligence artificielle pour obtenir un premier conseil.",
+      "normal": "Assistant médical IA pour chaque Français : premier conseil et orientation dans le parcours de soins, en appui des médecins."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "sante",
+   "title": "Inscrire l'infertilité dans le volet santé du pacte pour la jeunesse",
+   "summary": {
+    "simple": "L'infertilité serait traitée comme un enjeu de santé, dans le pacte pour la jeunesse.",
+    "normal": "L'infertilité est inscrite dans le volet santé du pacte pour la jeunesse, aux côtés de la prévention et de la santé mentale ; aucune mesure précise n'est détaillée."
+   },
+   "sources": [
+    {
+     "page": 182,
+     "quote": "Mettre l’infertilité au cœur du débat"
+    },
+    {
+     "page": 182,
+     "quote": "Sortir l’infertilité de l’angle mort politique"
+    },
+    {
+     "page": 182,
+     "quote": "Il l’inscrit dans le volet santé de son pacte pour la jeunesse, aux côtés de la prévention et de la santé mentale"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "immigration",
+   "title": "Durcir les conditions de revenus, de logement et de résidence du regroupement familial",
+   "summary": {
+    "simple": "Demander le regroupement familial exigerait plus de revenus, un meilleur logement et une résidence plus longue.",
+    "normal": "Exigences de revenus, de logement et de durée de résidence durcies pour le regroupement familial ; immigration familiale réduite au profit de l'immigration professionnelle."
+   },
+   "sources": [
+    {
+     "page": 123,
+     "quote": "Durcir les règles du regroupement familial"
+    },
+    {
+     "page": 123,
+     "quote": "Durcir les exigences de revenus, de logement et de durée de résidence pour demander le regroupement familial."
+    },
+    {
+     "page": 123,
+     "quote": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "immigration",
+   "title": "Instaurer un système à points pour l'immigration, inspiré du Canada",
+   "summary": {
+    "simple": "L'admission au séjour dépendrait d'un système à points : emploi stable, logement, français, valeurs.",
+    "normal": "Immigration choisie par système à points inspiré du Canada, avec pour critères une offre d'emploi stable, un logement, la maîtrise du français, la connaissance et le respect des valeurs."
+   },
+   "sources": [
+    {
+     "page": 124,
+     "quote": "Instaurer un système à points pour l’immigration"
+    },
+    {
+     "page": 124,
+     "quote": "Un système à points, inspiré du Canada, qui détermine les admissions au séjour selon des critères simples."
+    },
+    {
+     "page": 124,
+     "quote": "Les critères sont simples : une offre d'emploi stable, un logement, parler français, connaître et respecter nos valeurs."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "immigration",
+   "title": "Faire voter par le Parlement des quotas migratoires révisés tous les deux ans",
+   "summary": {
+    "simple": "Le Parlement voterait tous les deux ans des quotas d'immigration par métier, région d'origine et nationalité.",
+    "normal": "Tous les deux ans, les partenaires sociaux identifient les besoins de l'économie, puis le Parlement vote des quotas limitatifs par métier, origine géographique et nationalité ; centres de renvoi dans des pays tiers écartés."
+   },
+   "sources": [
+    {
+     "page": 125,
+     "quote": "Définir des quotas migratoires révisés tous les deux ans"
+    },
+    {
+     "page": 125,
+     "quote": "Des quotas limitatifs par métier, zones géographiques et nationalités, définis en lien avec les partenaires sociaux, puis votés par le Parlement et révisés tous les deux ans."
+    },
+    {
+     "page": 125,
+     "quote": "Gabriel Attal propose que, tous les deux ans, les partenaires sociaux identifient les besoins de l'économie. Le Parlement votera ensuite des quotas limitatifs, fixés par métier, par origine géographique et par nationalité."
+    },
+    {
+     "page": 125,
+     "quote": "Gabriel Attal écarte en revanche les centres de renvoi installés dans des pays tiers"
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "immigration",
+   "title": "Inscrire une « préférence travail » dans la Constitution",
+   "summary": {
+    "simple": "La Constitution donnerait la priorité à l'immigration de travail sur l'immigration familiale.",
+    "normal": "Modification de la Constitution pour y inscrire une « préférence travail » : immigration familiale réduite au profit de l'immigration professionnelle."
+   },
+   "sources": [
+    {
+     "page": 126,
+     "quote": "Affirmer une préférence travail inscrite dans la Constitution"
+    },
+    {
+     "page": 126,
+     "quote": "Inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle."
+    },
+    {
+     "page": 126,
+     "quote": "Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail »."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "revision_constitutionnelle"
+  },
+  {
+   "theme": "immigration",
+   "title": "Empêcher qu'un État de l'espace Schengen décide seul de régularisations massives",
+   "summary": {
+    "simple": "Aucun pays de l'espace Schengen ne pourrait décider seul de régularisations massives.",
+    "normal": "Coordination renforcée au sein de l'espace Schengen pour qu'aucun État membre ne décide seul de régularisations massives."
+   },
+   "sources": [
+    {
+     "page": 127,
+     "quote": "Aucune régularisation massive décidée seul dans l'espace Schengen"
+    },
+    {
+     "page": 127,
+     "quote": "Une coordination renforcée dans l'espace Schengen, pour qu'aucun État ne puisse décider seul de régularisations massives."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "accord_ue"
+  }
+ ]
+}

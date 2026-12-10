@@ -1,0 +1,70 @@
+{
+ "measures": [
+  {
+   "theme": "education",
+   "title": "Rétablir les mesures du Choc des savoirs et viser l'une des premières places du classement PISA en dix ans",
+   "summary": {
+    "simple": "Les mesures du « Choc des savoirs » seraient rétablies parmi les premières décisions, avec l'objectif de remonter dans le classement PISA en dix ans.",
+    "normal": "Rétablissement des mesures du Choc des savoirs parmi les premières décisions du mandat ; objectif de reprendre en dix ans l'une des premières places du classement PISA ; interdiction des réseaux sociaux pour les moins de 15 ans menée à son terme."
+   },
+   "sources": [
+    {
+     "page": 3,
+     "quote": "Comme ministre de l’Éducation nationale, j’ai pris des décisions fortes en lançant le Choc des savoirs et comme président de la République, l’une de mes premières décisions sera d’en rétablir les mesures."
+    },
+    {
+     "page": 3,
+     "quote": "Je fixe pour notre système éducatif un objectif simple : reprendre en dix ans l’une des premières places du classement PISA."
+    },
+    {
+     "page": 3,
+     "quote": "C’est pour cela que nous irons au bout de leur interdiction pour les moins de 15 ans, pour les protéger."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Les mesures du « Choc des savoirs » s'appliqueraient de nouveau dans l'école de tes enfants.",
+      "normal": "Rétablissement des mesures du Choc des savoirs parmi les premières décisions ; objectif PISA à dix ans."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "international",
+   "title": "Poursuivre le soutien à l'Ukraine et amplifier le réarmement",
+   "summary": {
+    "simple": "La France continuerait à soutenir l'Ukraine et augmenterait encore les moyens de sa défense.",
+    "normal": "Soutien à l'Ukraine poursuivi « sans relâche », réarmement poursuivi et amplifié, hausse continue des moyens de la défense ; les montants ne sont pas précisés."
+   },
+   "sources": [
+    {
+     "page": 5,
+     "quote": "Nous allons continuer sans relâche à soutenir l’Ukraine."
+    },
+    {
+     "page": 5,
+     "quote": "Il faut poursuivre et amplifier ce réarmement."
+    },
+    {
+     "page": 5,
+     "quote": "nous devons continuer à augmenter les moyens de notre défense et surtout, surtout, la préparer aux guerres de demain."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi_de_finances"
+  }
+ ]
+}

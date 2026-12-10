@@ -1,0 +1,479 @@
+{
+ "measures": [
+  {
+   "theme": "numerique",
+   "title": "Investir 200 milliards d'euros dans l'intelligence artificielle en dix ans, à parité public et privé",
+   "summary": {
+    "simple": "200 milliards d'euros iraient à l'intelligence artificielle et à l'innovation en dix ans, moitié public, moitié privé.",
+    "normal": "Effort de 200 milliards d'euros partagés à égalité entre financement public et privé, par des contrats et commandes publiques plutôt que des subventions ; part publique financée par des économies sur les arrêts maladie et le gel des prestations sociales, part privée par l'épargne longue ; crédit d'impôt productivité pour les PME et ETI."
+   },
+   "sources": [
+    {
+     "page": 156,
+     "quote": "Investir 200 milliards d’euros pour l'IA"
+    },
+    {
+     "page": 156,
+     "quote": "Deux cents milliards d'euros pour l'intelligence artificielle et l'innovation d'ici dix ans, à parts égales entre financement public et privé."
+    },
+    {
+     "page": 156,
+     "quote": "Gabriel Attal veut porter l'effort à 200 milliards d'euros, partagés à égalité entre financement public et privé."
+    },
+    {
+     "page": 156,
+     "quote": "L'argent doit passer par des contrats et des commandes publiques plutôt que par des subventions, sur le modèle qui a fait de SpaceX un géant mondial."
+    },
+    {
+     "page": 156,
+     "quote": "La part publique doit être financée par des économies structurelles, sur les arrêts maladie et le gel des prestations sociales. La part privée doit venir de l'épargne longue : retraite par capitalisation et fléchage de la moitié de l'intéressement et de la participation vers l'épargne retraite."
+    },
+    {
+     "page": 156,
+     "quote": "Gabriel Attal propose aussi un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA"
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances",
+   "subMeasures": [
+    {
+     "text": "Part publique financée notamment par le gel des prestations sociales",
+     "source": {
+      "page": 156,
+      "quote": "La part publique doit être financée par des économies structurelles, sur les arrêts maladie et le gel des prestations sociales."
+     }
+    },
+    {
+     "text": "Crédit d'impôt productivité pour l'adoption de l'IA par les PME et ETI",
+     "source": {
+      "page": 156,
+      "quote": "Gabriel Attal propose aussi un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA"
+     }
+    }
+   ],
+   "effects": [
+    {
+     "ticketLine": "prime_activite",
+     "section": "portefeuille",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "Le plan serait financé en partie par un gel des prestations sociales ; sa durée et les prestations concernées ne sont pas précisées.",
+      "normal": "Gel des prestations sociales annoncé comme source de financement du plan IA ; périmètre et durée non publiés, non calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "international",
+   "title": "Créer une politique européenne commune de l'IA financée par un endettement commun",
+   "summary": {
+    "simple": "L'Europe aurait une politique commune de l'IA, comme la politique agricole commune, financée en commun.",
+    "normal": "Politique IA commune (PIAC) sur le modèle de la PAC, financée par le budget européen et un endettement commun ; soutien massif de l'État à Mistral, Sipearl et Arago ; révision de l'AI Act demandée."
+   },
+   "sources": [
+    {
+     "page": 157,
+     "quote": "Mener une politique européenne commune de l'intelligence artificielle"
+    },
+    {
+     "page": 157,
+     "quote": "Une politique commune de l'intelligence artificielle, financée par le budget européen et par l'endettement commun, sur le modèle de la PAC."
+    },
+    {
+     "page": 157,
+     "quote": "Gabriel Attal veut que l'État soutienne massivement Mistral et accompagne les jeunes entreprises françaises de puces électroniques, Sipearl et Arago. Il demande aussi une révision en profondeur de l'AI Act"
+    },
+    {
+     "page": 157,
+     "quote": "Gabriel Attal propose une politique IA commune, la PIAC, bâtie sur le modèle de la politique agricole commune et financée par le budget européen et un endettement commun."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "accord_ue"
+  },
+  {
+   "theme": "international",
+   "title": "Porter la part européenne de la puissance de calcul mondiale de 3 % à 20 %",
+   "summary": {
+    "simple": "L'Europe viserait 20 % de la puissance de calcul mondiale, contre 3 % aujourd'hui.",
+    "normal": "Part européenne de la puissance de calcul mondiale portée de 3 % à 20 %, par une politique IA commune adossée au budget européen et à un endettement commun."
+   },
+   "sources": [
+    {
+     "page": 158,
+     "quote": "Multiplier par sept la puissance de calcul européenne pour la porter à vingt pour cent du niveau mondial"
+    },
+    {
+     "page": 158,
+     "quote": "La part européenne de la puissance de calcul mondiale portée de 3 % à 20 %."
+    },
+    {
+     "page": 158,
+     "quote": "L'objectif est de porter cette part à 20 %, par une politique IA commune adossée au budget européen et à un endettement commun."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "accord_ue"
+  },
+  {
+   "theme": "international",
+   "title": "Créer une agence européenne de recherche avancée de défense sur le modèle de la DARPA",
+   "summary": {
+    "simple": "Une agence européenne financerait l'innovation militaire, sur le modèle américain de la DARPA.",
+    "normal": "Agence européenne d'innovation militaire sur le modèle de la DARPA américaine."
+   },
+   "sources": [
+    {
+     "page": 159,
+     "quote": "Créer une Agence européenne pour les projets de recherche avancée de défense"
+    },
+    {
+     "page": 159,
+     "quote": "Une agence européenne d'innovation militaire, sur le modèle de l'agence américaine DARPA."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "accord_ue"
+  },
+  {
+   "theme": "numerique",
+   "title": "Remplacer les subventions par la commande publique pour faire émerger des champions",
+   "summary": {
+    "simple": "L'État achèterait des produits et services aux entreprises innovantes plutôt que de leur verser des subventions.",
+    "normal": "Politique de commande publique à la place des subventions, appliquée aux 200 milliards d'euros du plan France 2040 et à la défense."
+   },
+   "sources": [
+    {
+     "page": 160,
+     "quote": "Substituer les subventions par la commande publique pour faire émerger des champions français"
+    },
+    {
+     "page": 160,
+     "quote": "Remplacer la culture de la subvention par la commande publique, pour que l'État achète des résultats plutôt que de financer des intentions."
+    },
+    {
+     "page": 160,
+     "quote": "La règle vaut pour les 200 milliards d'euros du plan France 2040 : l'argent public achète des produits et des services plutôt qu'il ne saupoudre des aides."
+    },
+    {
+     "page": 160,
+     "quote": "Elle vaut aussi pour la défense, avec des règles simplifiées pour les TPE et PME."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "international",
+   "title": "Défendre une régulation internationale de l'IA sur le modèle du nucléaire",
+   "summary": {
+    "simple": "La France défendrait des règles internationales communes sur l'intelligence artificielle.",
+    "normal": "Régulation internationale de l'IA sur le modèle de la coopération construite pour le nucléaire, sans entraver l'innovation."
+   },
+   "sources": [
+    {
+     "page": 161,
+     "quote": "Instaurer une régulation internationale de l'IA, sur le modèle du nucléaire"
+    },
+    {
+     "page": 161,
+     "quote": "Une régulation internationale de l'intelligence artificielle, comme le monde l'a fait pour le nucléaire."
+    },
+    {
+     "page": 161,
+     "quote": "Gabriel Attal défend une régulation internationale de l'IA, sur le modèle de la coopération construite pour le nucléaire, pour fixer des règles communes sans entraver l'innovation."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Former tous les Français à l'intelligence artificielle, de l'école à la reconversion",
+   "summary": {
+    "simple": "Tous les Français seraient formés à l'intelligence artificielle, de l'école primaire à la reconversion.",
+    "normal": "Formation universelle et obligatoire à l'intelligence artificielle, de l'école primaire à la reconversion professionnelle."
+   },
+   "sources": [
+    {
+     "page": 162,
+     "quote": "Former tous les Français à l'intelligence artificielle"
+    },
+    {
+     "page": 162,
+     "quote": "Une formation à l'intelligence artificielle universelle et obligatoire, de l'école primaire à la reconversion professionnelle."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "institutions",
+   "title": "Instaurer une journée référendaire annuelle sur les grands choix du pays",
+   "summary": {
+    "simple": "Chaque année, les Français voteraient lors d'une journée de référendums sur les grands choix du pays.",
+    "normal": "Journée référendaire annuelle à date fixe : plusieurs questions à choix multiples, préalablement discutées avec les forces politiques et les partenaires sociaux."
+   },
+   "sources": [
+    {
+     "page": 163,
+     "quote": "Instaurer une journée référendaire par an pour que les Français tranchent les grandes orientations du pays"
+    },
+    {
+     "page": 163,
+     "quote": "Une journée par an consacrée à des référendums sur les grands choix du pays."
+    },
+    {
+     "page": 163,
+     "quote": "Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays. Les Français y répondront à plusieurs questions à choix multiples, sur des sujets préalablement discutés avec les forces politiques et les partenaires sociaux."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Alléger les seuils et procédures des référendums locaux",
+   "summary": {
+    "simple": "Les référendums locaux seraient plus faciles à organiser.",
+    "normal": "Seuils et procédures du référendum local allégés, dans la réforme institutionnelle soumise au vote des Français."
+   },
+   "sources": [
+    {
+     "page": 164,
+     "quote": "Faciliter les référendums locaux"
+    },
+    {
+     "page": 164,
+     "quote": "Des référendums locaux plus faciles à organiser, pour en faire un outil courant de la décision de proximité."
+    },
+    {
+     "page": 164,
+     "quote": "Gabriel Attal veut alléger les seuils et les procédures du référendum local, pour en faire un outil courant de la décision."
+    },
+    {
+     "page": 164,
+     "quote": "Avec la journée référendaire annuelle, la mesure fait partie de la réforme institutionnelle soumise au vote des Français."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Réformer les nominations aux hautes fonctions de l'État avec un « spoil system à la française »",
+   "summary": {
+    "simple": "Les règles de nomination aux plus hauts postes de l'État seraient revues, avec pour mandat d'appliquer le programme élu.",
+    "normal": "Réforme des règles de nomination aux plus hautes fonctions de l'État et « spoil system à la française » : les responsables d'administration reçoivent le mandat d'appliquer le programme choisi par les Français ; changement par la Constitution."
+   },
+   "sources": [
+    {
+     "page": 165,
+     "quote": "Réformer les nominations aux hautes fonctions de l'État"
+    },
+    {
+     "page": 165,
+     "quote": "Revoir les règles de nomination aux plus hauts postes de l'État, pour que l’administration serve les politiques choisies par les Français."
+    },
+    {
+     "page": 165,
+     "quote": "La réforme s'accompagne d'un « spoil system à la française » : les responsables placés à la tête des administrations recevront un mandat clair, appliquer le programme choisi par les Français. Ce changement passe par la Constitution."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "revision_constitutionnelle"
+  },
+  {
+   "theme": "institutions",
+   "title": "Renforcer le rôle des maires dans une nouvelle organisation territoriale",
+   "summary": {
+    "simple": "Les maires auraient davantage de pouvoir de décision.",
+    "normal": "Nouvelle organisation territoriale qui renforce considérablement le rôle des maires."
+   },
+   "sources": [
+    {
+     "page": 166,
+     "quote": "Faire du maire l'élu le plus puissant de France"
+    },
+    {
+     "page": 166,
+     "quote": "Faire du maire l'élu disposant des marges de manœuvre et de décisions les plus fortes."
+    },
+    {
+     "page": 166,
+     "quote": "Gabriel Attal veut une nouvelle organisation territoriale qui renforce considérablement le rôle des maires, au plus près du quotidien des Français."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "institutions",
+   "title": "Soumettre par référendum une réforme institutionnelle : principe de rapidité, recours limités, maires renforcés",
+   "summary": {
+    "simple": "Une grande réforme des institutions serait soumise au vote des Français.",
+    "normal": "Réforme institutionnelle soumise au vote des Français : principe de rapidité dans la Constitution avec un délai maximal de deux mois de réponse aux porteurs de projets, recours administratifs limités à dix-huit mois, organisation territoriale renforçant les maires, référendum chaque année."
+   },
+   "sources": [
+    {
+     "page": 167,
+     "quote": "Soumettre une réforme institutionnelle par référendum"
+    },
+    {
+     "page": 167,
+     "quote": "Une grande réforme institutionnelle, la plus importante depuis 1958, soumise au vote des Français."
+    },
+    {
+     "page": 167,
+     "quote": "Elle inscrit dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets. Elle limite à dix-huit mois les recours administratifs. Elle crée une nouvelle organisation territoriale qui renforce le pouvoir des maires."
+    },
+    {
+     "page": 167,
+     "quote": "Elle rend le pouvoir aux Français avec une consultation par référendum chaque année."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Réduire l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+   "summary": {
+    "simple": "Il y aurait 350 députés au lieu de 577 et 200 sénateurs au lieu de 348.",
+    "normal": "Nombre de députés réduit de 577 à 350 et de sénateurs de 348 à 200, dans la réforme institutionnelle soumise aux Français."
+   },
+   "sources": [
+    {
+     "page": 168,
+     "quote": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs"
+    },
+    {
+     "page": 168,
+     "quote": "Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200, pour un Parlement plus efficace et moins coûteux."
+    },
+    {
+     "page": 168,
+     "quote": "Cela s’inscrit dans le cadre de la grande réforme institutionnelle qu'il veut soumettre aux Français après l'élection"
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Un mois d'engagement civique pour chaque jeune avant 25 ans",
+   "summary": {
+    "simple": "Chaque jeune donnerait au moins un mois de son temps à la collectivité avant ses 25 ans.",
+    "normal": "Engagement civique d'au moins un mois pour chaque jeune avant 25 ans, au service des autres, du pays ou de la collectivité."
+   },
+   "sources": [
+    {
+     "page": 169,
+     "quote": "Un mois d'engagement civique pour chaque jeune avant 25 ans"
+    },
+    {
+     "page": 169,
+     "quote": "Chaque jeune donne au moins un mois de son temps aux autres ou à la collectivité avant ses 25 ans."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17",
+       "18_25"
+      ]
+     },
+     "sentence": {
+      "simple": "Avant ses 25 ans, ton enfant devrait donner au moins un mois de son temps à la collectivité.",
+      "normal": "Engagement civique d'au moins un mois avant 25 ans."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "institutions",
+   "title": "Un seul recours et une décision définitive en dix-huit mois maximum pour tout projet",
+   "summary": {
+    "simple": "Un projet ne pourrait faire l'objet que d'un seul recours, tranché en dix-huit mois au plus.",
+    "normal": "Un seul recours possible portant sur la globalité d'un projet, décision définitive au bout de dix-huit mois au maximum, inscrit dans la réforme institutionnelle."
+   },
+   "sources": [
+    {
+     "page": 183,
+     "quote": "Plafonner à dix-huit mois toute procédure bloquant un projet"
+    },
+    {
+     "page": 183,
+     "quote": "Un seul recours possible et une décision définitive en dix-huit mois au maximum pour tout projet."
+    },
+    {
+     "page": 183,
+     "quote": "Un projet ne pourra plus faire l'objet que d'un seul recours, portant sur sa globalité et la décision deviendra définitive au bout de dix-huit mois au maximum."
+    },
+    {
+     "page": 183,
+     "quote": "Gabriel Attal veut l'appliquer à l'ensemble du pays et l'inscrire dans la réforme institutionnelle soumise au vote des Français"
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Inscrire dans la Constitution un délai de deux mois pour répondre aux porteurs de projets, silence valant accord",
+   "summary": {
+    "simple": "L'administration devrait répondre en deux mois à un porteur de projet ; sans réponse, le projet serait accepté.",
+    "normal": "Principe de rapidité inscrit dans la Constitution : délai maximal de deux mois pour répondre aux porteurs de projets, le silence valant accord."
+   },
+   "sources": [
+    {
+     "page": 184,
+     "quote": "Limiter à deux mois maximum le délai pour répondre à un porteur de projet"
+    },
+    {
+     "page": 184,
+     "quote": "Un délai maximal de deux mois pour que l'administration réponde aux porteurs de projets, inscrit dans la Constitution."
+    },
+    {
+     "page": 184,
+     "quote": "En l'absence de réponse, le silence vaudra accord."
+    },
+    {
+     "page": 184,
+     "quote": "Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "revision_constitutionnelle"
+  },
+  {
+   "theme": "institutions",
+   "title": "Réduire les échelons hiérarchiques et donner plus d'autonomie aux chefs de terrain",
+   "summary": {
+    "simple": "Les directeurs d'école et présidents de tribunal auraient plus d'autonomie, en étant évalués sur leurs résultats.",
+    "normal": "Moins de niveaux hiérarchiques dans l'administration, plus d'autonomie pour les chefs de terrain (directeurs d'école, présidents de tribunal) en contrepartie d'une évaluation sur leurs résultats."
+   },
+   "sources": [
+    {
+     "page": 185,
+     "quote": "Moins d'échelons, plus de pouvoir aux chefs de terrain"
+    },
+    {
+     "page": 185,
+     "quote": "Réduire les niveaux hiérarchiques de l'administration et donner plus d'autonomie aux chefs de terrain, comme les directeurs d'école et les présidents de tribunal, évalués sur leurs résultats."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  }
+ ]
+}

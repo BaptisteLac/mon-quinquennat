@@ -1,0 +1,844 @@
+{
+ "measures": [
+  {
+   "theme": "environnement",
+   "title": "Lancer un plan d'urgence de climatisation des écoles et des établissements médico-sociaux",
+   "summary": {
+    "simple": "Un plan d'urgence rafraîchirait en priorité les écoles et les établissements médico-sociaux pendant les canicules.",
+    "normal": "Plan d'urgence ciblant en priorité les établissements scolaires et médico-sociaux, avec une règle : rafraîchir les bâtiments sans réchauffer la rue."
+   },
+   "sources": [
+    {
+     "page": 19,
+     "quote": "Plan d'urgence de climatisation des établissements"
+    },
+    {
+     "page": 19,
+     "quote": "Un plan d'urgence pour rafraîchir les écoles et les établissements médico-sociaux, que les canicules rendent impraticables plusieurs semaines par an."
+    },
+    {
+     "page": 19,
+     "quote": "Le plan qu'il propose cible en priorité les établissements scolaires et les établissements médico-sociaux avec une règle : rafraîchir les bâtiments sans réchauffer la rue."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "L'école de tes enfants serait rafraîchie en priorité pendant les canicules.",
+      "normal": "Plan d'urgence de climatisation : écoles et établissements médico-sociaux d'abord, sans réchauffer la rue."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "environnement",
+   "title": "Instaurer un bouclier tarifaire sur le prix de l'eau du quotidien",
+   "summary": {
+    "simple": "Les familles paieraient un prix bas garanti pour l'eau dont elles ont besoin chaque jour.",
+    "normal": "Bouclier tarifaire garantissant aux familles un prix bas sur l'eau du quotidien, dans un plan eau en sept points financé à euro constant ; le prix et le volume protégés ne sont pas précisés."
+   },
+   "sources": [
+    {
+     "page": 133,
+     "quote": "Instaurer un bouclier tarifaire sur le prix de l’eau"
+    },
+    {
+     "page": 133,
+     "quote": "Un prix de l'eau protégé pour les litres dont chaque famille a besoin au quotidien."
+    },
+    {
+     "page": 133,
+     "quote": "Gabriel Attal propose un bouclier tarifaire qui garantit aux familles un prix bas sur l'eau du quotidien, celle qu'on ne peut pas choisir de ne pas consommer. La mesure fait partie du plan eau en sept points, financé à euro constant, sans dépense nouvelle ni hausse d'impôts."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "logement",
+     "section": "vie",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "L'eau dont tu as besoin au quotidien serait facturée à un prix bas garanti.",
+      "normal": "Bouclier tarifaire sur l'eau du quotidien ; prix et volume non publiés, pas d'effet calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "sante",
+   "title": "Dépister automatiquement les polluants éternels (PFAS) dans tous les captages d'eau potable",
+   "summary": {
+    "simple": "Les polluants éternels seraient recherchés automatiquement dans toute l'eau potable, et les pollueurs sanctionnés.",
+    "normal": "Dépistage automatique des PFAS dans tous les captages d'eau potable et sanctions dissuasives contre les pollueurs (principe pollueur-payeur)."
+   },
+   "sources": [
+    {
+     "page": 134,
+     "quote": "Dépister automatiquement les polluants éternels dans les captages d’eau potable"
+    },
+    {
+     "page": 134,
+     "quote": "Un dépistage automatique des polluants éternels dans tous les captages d'eau potable et appliquer des sanctions contre les pollueurs."
+    },
+    {
+     "page": 134,
+     "quote": "Le principe pollueur-payeur doit s'appliquer, avec des sanctions dissuasives contre ceux qui déversent et violent les règles."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "sante",
+     "section": "vie",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "L'eau de ton robinet serait testée systématiquement pour les polluants éternels.",
+      "normal": "Dépistage automatique des PFAS dans tous les captages d'eau potable."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "environnement",
+   "title": "Créer un ministère de l'Eau",
+   "summary": {
+    "simple": "Un ministère de l'Eau coordonnerait la gestion de l'eau.",
+    "normal": "Ministère de plein exercice consacré à l'eau, chargé de coordonner les acteurs et de piloter le plan eau."
+   },
+   "sources": [
+    {
+     "page": 135,
+     "quote": "Créer un ministère de l'Eau pour centraliser la gestion de l’eau par la création d’un “ministère de l’eau”"
+    },
+    {
+     "page": 135,
+     "quote": "Un ministère de plein exercice consacré à l'eau, compétence aujourd'hui éclatée entre de nombreuses administrations."
+    },
+    {
+     "page": 135,
+     "quote": "Gabriel Attal veut créer un ministère de l'Eau, chargé de coordonner tous les acteurs et d'apaiser la gestion de la ressource en eau."
+    },
+    {
+     "page": 135,
+     "quote": "Il pilotera le plan eau"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "decret"
+  },
+  {
+   "theme": "environnement",
+   "title": "Financer le plan Eau sans impôt nouveau en redéployant 600 millions d'euros",
+   "summary": {
+    "simple": "Le plan Eau serait financé par 600 millions d'euros de crédits existants et des prêts de long terme, sans nouvel impôt.",
+    "normal": "Redéploiement de 600 millions d'euros de crédits existants (400 millions du Plan eau, 200 millions du Fonds vert) et prêts à très long terme de la Banque des Territoires pour les réseaux ; ni dépense nouvelle ni hausse d'impôts."
+   },
+   "sources": [
+    {
+     "page": 136,
+     "quote": "Un plan Eau sans impôts nouveaux"
+    },
+    {
+     "page": 136,
+     "quote": "Six cents millions d'euros redéployés et des prêts de long terme : le plan Eau financé sans impôt nouveau."
+    },
+    {
+     "page": 136,
+     "quote": "Le plan proposé par Gabriel Attal redéploie 600 millions d'euros de crédits existants : 400 millions du Plan eau et 200 millions du Fonds vert."
+    },
+    {
+     "page": 136,
+     "quote": "Les investissements les plus lourds, sur les réseaux, s'appuient sur des prêts à très long terme de la Banque des Territoires, remboursés sur la durée de vie des ouvrages. Le plan ne nécessite ni dépense nouvelle ni hausse d'impôts."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "environnement",
+   "title": "Réparer les 500 réseaux d'eau les plus vétustes pour économiser 1 000 milliards de litres par an d'ici 2035",
+   "summary": {
+    "simple": "Les 500 réseaux d'eau qui fuient le plus seraient réparés en priorité.",
+    "normal": "Plan de réparation des fuites commençant par les 500 réseaux les plus vétustes, objectif de 1 000 milliards de litres d'eau économisés par an d'ici 2035."
+   },
+   "sources": [
+    {
+     "page": 137,
+     "quote": "Réparer les cinq cents réseaux d'eau les plus vétustes"
+    },
+    {
+     "page": 137,
+     "quote": "Mille milliards de litres d'eau économisés par an d'ici 2035 en réparant les 500 réseaux de distribution qui fuient le plus."
+    },
+    {
+     "page": 137,
+     "quote": "Gabriel Attal propose un plan massif de réparation des fuites, qui commence par les 500 réseaux les plus vétustes, ceux qui fuient le plus. L'objectif : économiser 1 000 milliards de litres d'eau par an d'ici 2035"
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "agriculture",
+   "title": "Soutenir les petites retenues d'eau agricoles intégrées au paysage",
+   "summary": {
+    "simple": "Les petites retenues d'eau pour l'agriculture seraient soutenues.",
+    "normal": "Soutien aux petites retenues d'eau agricoles intégrées au paysage, dans le plan eau."
+   },
+   "sources": [
+    {
+     "page": 138,
+     "quote": "Soutenir les petites retenues d'eau agricoles"
+    },
+    {
+     "page": 138,
+     "quote": "Un soutien aux petites retenues d'eau agricoles, intégrées au paysage."
+    },
+    {
+     "page": 138,
+     "quote": "Le plan eau de Gabriel Attal soutient les ouvrages petits et intégrés au paysage."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "environnement",
+   "title": "Lever les obstacles réglementaires à la réutilisation des eaux usées",
+   "summary": {
+    "simple": "Les eaux usées traitées pourraient être réutilisées plus facilement, pour l'irrigation ou le nettoyage.",
+    "normal": "Levée des freins réglementaires à la réutilisation des eaux usées (moins de 1 % aujourd'hui en France), pour l'irrigation ou le nettoyage."
+   },
+   "sources": [
+    {
+     "page": 139,
+     "quote": "Lever tous les obstacles à la réutilisation des eaux usées"
+    },
+    {
+     "page": 139,
+     "quote": "La France réutilise moins de 1 % de ses eaux usées, l'Espagne 14 % : lever les obstacles réglementaires."
+    },
+    {
+     "page": 139,
+     "quote": "Gabriel Attal veut lever les freins réglementaires à la réutilisation des eaux usées. Une eau déjà collectée, déjà traitée, déjà payée sert une deuxième fois, pour l'irrigation ou le nettoyage, au lieu d'être rendue au milieu naturel."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "decret"
+  },
+  {
+   "theme": "environnement",
+   "title": "Renforcer les sanctions contre ceux qui ne respectent pas les restrictions d'eau en sécheresse",
+   "summary": {
+    "simple": "Ne pas respecter les restrictions d'eau pendant une sécheresse serait plus sévèrement sanctionné.",
+    "normal": "Sanctions renforcées contre ceux qui ne respectent pas les restrictions d'usage de l'eau pendant les alertes sécheresse."
+   },
+   "sources": [
+    {
+     "page": 140,
+     "quote": "Renforcer les sanctions contre les contrevenants aux alertes sécheresse"
+    },
+    {
+     "page": 140,
+     "quote": "Des sanctions renforcées contre ceux qui ignorent les restrictions d'eau en période de sécheresse."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "environnement",
+   "title": "Réduire de moitié les émissions de gaz à effet de serre en dix ans",
+   "summary": {
+    "simple": "Les émissions de gaz à effet de serre seraient divisées par deux en dix ans, avec le nucléaire et les renouvelables.",
+    "normal": "Objectif de réduire de moitié les émissions de gaz à effet de serre en dix ans, par un investissement simultané dans le nucléaire et les énergies renouvelables."
+   },
+   "sources": [
+    {
+     "page": 141,
+     "quote": "Réduire de moitié les émissions de GES en dix ans"
+    },
+    {
+     "page": 141,
+     "quote": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, grâce au nucléaire et aux renouvelables."
+    },
+    {
+     "page": 141,
+     "quote": "Le moyen est clair : un investissement simultané dans le nucléaire et les énergies renouvelables."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "logement",
+   "title": "Simplifier l'accès au label RGE des artisans et renforcer la lutte contre la fraude",
+   "summary": {
+    "simple": "Plus d'artisans pourraient obtenir le label RGE pour les travaux aidés, avec plus de contrôles contre la fraude.",
+    "normal": "Accès simplifié au label Reconnu garant de l'environnement (RGE) et lutte renforcée contre la fraude aux aides à la rénovation."
+   },
+   "sources": [
+    {
+     "page": 142,
+     "quote": "Simplifier et mieux contrôler l’accès au label Reconnu garant de l'environnement des artisans"
+    },
+    {
+     "page": 142,
+     "quote": "Simplifier l'accès au label Reconnu garant de l'environnement et renforcer la lutte contre la fraude."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "logement",
+     "section": "vie",
+     "appliesTo": {
+      "field": "logement",
+      "op": "in",
+      "value": [
+       "proprio_credit",
+       "proprio_sans_credit"
+      ]
+     },
+     "sentence": {
+      "simple": "Tu trouverais plus facilement un artisan labellisé pour des travaux de rénovation aidés.",
+      "normal": "Accès au label RGE simplifié et contrôles anti-fraude renforcés."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "autre",
+   "title": "Infliger une amende forfaitaire dès le premier acte de maltraitance animale",
+   "summary": {
+    "simple": "Le premier acte de maltraitance d'un animal serait puni d'une amende.",
+    "normal": "Amende forfaitaire délictuelle dès le premier acte de maltraitance animale constaté, sans attendre la récidive."
+   },
+   "sources": [
+    {
+     "page": 128,
+     "quote": "Punir les propriétaires d’animaux d’une amende dès le premier acte de maltraitance"
+    },
+    {
+     "page": 128,
+     "quote": "Une amende forfaitaire dès le premier acte de maltraitance animale constaté, sans attendre la récidive."
+    },
+    {
+     "page": 128,
+     "quote": "Gabriel Attal veut une amende forfaitaire délictuelle dès le premier acte de maltraitance."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "autre",
+   "title": "Encadrer les ventes d'animaux en ligne",
+   "summary": {
+    "simple": "Les annonces de vente d'animaux sur internet seraient mieux encadrées.",
+    "normal": "Encadrement renforcé des ventes d'animaux sur les plateformes en ligne."
+   },
+   "sources": [
+    {
+     "page": 129,
+     "quote": "Encadrer les ventes d'animaux en ligne"
+    },
+    {
+     "page": 129,
+     "quote": "Un encadrement des annonces de vente d'animaux en ligne, principal canal des achats impulsifs et des trafics."
+    },
+    {
+     "page": 129,
+     "quote": "Gabriel Attal veut mieux encadrer les ventes d'animaux sur les plateformes en ligne."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "autre",
+   "title": "Créer un fichier national des personnes interdites de détenir un animal",
+   "summary": {
+    "simple": "Un fichier national empêcherait une personne interdite de détenir un animal d'en adopter un autre.",
+    "normal": "Fichier national des personnes interdites de détenir un animal, consulté avant toute cession."
+   },
+   "sources": [
+    {
+     "page": 130,
+     "quote": "Créer un fichier national recensant les personnes interdites de détenir un animal"
+    },
+    {
+     "page": 130,
+     "quote": "Un fichier national des personnes interdites de détenir un animal, consulté avant toute adoption."
+    },
+    {
+     "page": 130,
+     "quote": "Gabriel Attal propose un fichier national des personnes interdites de détenir un animal, consulté avant toute cession"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "autre",
+   "title": "Appliquer les sanctions contre les animaleries qui vendent encore des chiens et des chats",
+   "summary": {
+    "simple": "Les animaleries qui vendent encore des chiens et des chats seraient effectivement sanctionnées.",
+    "normal": "Application effective des sanctions prévues contre les animaleries qui contournent l'interdiction de vendre des chiens et des chats."
+   },
+   "sources": [
+    {
+     "page": 131,
+     "quote": "Appliquer effectivement les sanctions contre les animaleries"
+    },
+    {
+     "page": 131,
+     "quote": "Appliquer effectivement les sanctions prévues contre les animaleries qui vendent encore des chiens et des chats."
+    },
+    {
+     "page": 131,
+     "quote": "Des animaleries continuent pourtant de contourner cette interdiction, sans être sanctionnées."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "autre",
+   "title": "Supprimer les salons du chiot et du chaton",
+   "summary": {
+    "simple": "Les salons de vente de chiots et de chatons seraient supprimés.",
+    "normal": "Suppression des salons du chiot et du chaton, où l'animal est exposé comme un produit."
+   },
+   "sources": [
+    {
+     "page": 132,
+     "quote": "Supprimer les salons du chiot et du chaton"
+    },
+    {
+     "page": 132,
+     "quote": "Supprimer les salons du chiot et du chaton, où l'animal est exposé comme un produit."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "energie",
+   "title": "Garantir la stabilité des prix de l'électricité pendant cinq ans",
+   "summary": {
+    "simple": "Les prix de l'électricité resteraient stables pendant cinq ans.",
+    "normal": "Engagement de stabilité des prix de l'électricité pour les cinq prochaines années, pour attirer les investissements, notamment dans l'IA."
+   },
+   "sources": [
+    {
+     "page": 143,
+     "quote": "Garantir la stabilité des prix de l'électricité sur cinq ans"
+    },
+    {
+     "page": 143,
+     "quote": "Des prix de l'électricité stables pendant cinq ans, pour que les entreprises puissent investir en France."
+    },
+    {
+     "page": 143,
+     "quote": "Gabriel Attal prend un engagement de stabilité des prix de l'électricité pour les cinq prochaines années."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "energie",
+     "section": "portefeuille",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "Le prix de ton électricité resterait stable pendant cinq ans, selon l'engagement du candidat.",
+      "normal": "Engagement de stabilité des prix de l'électricité sur cinq ans ; pas de baisse chiffrée pour les ménages."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "energie",
+   "title": "Plan Messmer II : ramener les énergies fossiles à 30 % en 2035, 14 EPR et électricité moins chère",
+   "summary": {
+    "simple": "La part du pétrole et du gaz serait ramenée à 30 % en 2035, avec plus de nucléaire et de renouvelables.",
+    "normal": "Plan Messmer II : consommation d'électricité +10 % d'ici 2028, fossiles à 40 % en 2030 et 30 % en 2035, neutralité carbone en 2050 ; programme de 14 EPR (un réacteur par an visé) ; environ 75 € le MWh pour le nouveau nucléaire et moins de 50 € pour les industriels exposés ; leasing social ouvert à l'occasion, bonus électrique étendu à l'occasion, bornes de recharge, pompes à chaleur."
+   },
+   "sources": [
+    {
+     "page": 144,
+     "quote": "Réduire notre dépendance énergétique"
+    },
+    {
+     "page": 144,
+     "quote": "Un plan Messmer II pour ramener la part des énergies fossiles de près de 60 % à 30 % en 2035, avec une électricité décarbonée, abondante et moins chère."
+    },
+    {
+     "page": 144,
+     "quote": "Le plan Messmer II proposé par Gabriel Attal fixe des étapes : d'ici 2028, la consommation d'électricité doit augmenter de 10 % en remplaçant le pétrole et le gaz. La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035, avant la neutralité carbone en 2050."
+    },
+    {
+     "page": 144,
+     "quote": "Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an."
+    },
+    {
+     "page": 144,
+     "quote": "Le plan vise environ 75 euros pour le nouveau nucléaire et moins de 50 euros pour les industriels exposés à la concurrence internationale."
+    },
+    {
+     "page": 144,
+     "quote": "Gabriel Attal veut amplifier le leasing social et l'ouvrir aux voitures électriques d'occasion, il veut étendre le bonus électrique aux véhicules d’occasion, électrifier les poids lourds et multiplier les bornes de recharge. Il veut aussi développer les pompes à chaleur, la géothermie et les réseaux de chaleur."
+    },
+    {
+     "page": 144,
+     "quote": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "energie",
+     "section": "portefeuille",
+     "appliesTo": {
+      "all": []
+     },
+     "sentence": {
+      "simple": "Le plan vise une électricité moins chère que le pétrole et le gaz qu'elle remplace ; aucune baisse de facture n'est chiffrée pour les ménages.",
+      "normal": "Prix visés : environ 75 € le MWh pour le nouveau nucléaire, moins de 50 € pour les industriels exposés ; pas de tarif ménage annoncé, pas d'effet calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "energie",
+   "title": "Doubler les subventions à la géoénergie à 160 millions d'euros par an dès 2027",
+   "summary": {
+    "simple": "Les aides à la géoénergie doubleraient pour atteindre 160 millions d'euros par an.",
+    "normal": "Fonds consacrés à la géoénergie doublés à 160 millions d'euros par an dès le début de 2027, pris sur des budgets sous-consommés notamment de la biomasse."
+   },
+   "sources": [
+    {
+     "page": 145,
+     "quote": "Doubler les subventions à la géoénergie"
+    },
+    {
+     "page": 145,
+     "quote": "Doubler les subventions à la géoénergie, pour les porter à 160 millions d'euros par an dès 2027."
+    },
+    {
+     "page": 145,
+     "quote": "Gabriel Attal veut doubler les fonds consacrés à la géoénergie, pour atteindre 160 millions d'euros par an dès le début de 2027. L'enveloppe ne pèse pas sur les impôts : elle vient de budgets aujourd'hui sous-consommés dans d'autres secteurs, notamment la biomasse."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances",
+   "schedule": {
+    "effectiveDate": "2027-05-14",
+    "dateOrigin": "estimee",
+    "estimationRule": "Annoncée « dès le début de 2027 », avant le début du mandat : début du mandat retenu, le 14 mai 2027."
+   }
+  },
+  {
+   "theme": "energie",
+   "title": "Multiplier par cinq les capacités de géoénergie d'ici 2035",
+   "summary": {
+    "simple": "Les capacités de géoénergie seraient multipliées par cinq d'ici 2035.",
+    "normal": "Capacités de production de géoénergie multipliées par cinq d'ici 2035 pour placer la France au premier rang européen."
+   },
+   "sources": [
+    {
+     "page": 146,
+     "quote": "Multiplier par cinq les capacités de production en géoénergie d’ici 2035"
+    },
+    {
+     "page": 146,
+     "quote": "Multiplier par cinq les capacités de géoénergie d'ici 2035, pour placer la France au premier rang européen."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "energie",
+   "title": "Répondre en moins de 90 jours à toute demande de subvention pour la géoénergie",
+   "summary": {
+    "simple": "Toute demande de subvention pour la géoénergie recevrait une réponse en moins de 90 jours.",
+    "normal": "Délai maximal de 90 jours pour répondre à tout dossier de subvention à la géoénergie."
+   },
+   "sources": [
+    {
+     "page": 147,
+     "quote": "Répondre à toute demande de subvention pour la géoénergie en moins de 90 jours"
+    },
+    {
+     "page": 147,
+     "quote": "Un délai maximal de 90 jours pour répondre à toute demande de subvention à la géoénergie."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "decret"
+  },
+  {
+   "theme": "energie",
+   "title": "Alléger les règles des forages géothermiques peu profonds",
+   "summary": {
+    "simple": "Les forages géothermiques peu profonds seraient soumis à moins de formalités.",
+    "normal": "Allègement des règles des forages géothermiques, notamment pour les forages les moins profonds."
+   },
+   "sources": [
+    {
+     "page": 148,
+     "quote": "Simplifier les règles des forages géothermiques"
+    },
+    {
+     "page": 148,
+     "quote": "Des règles allégées pour les forages géothermiques, premier frein cité par la filière."
+    },
+    {
+     "page": 148,
+     "quote": "Gabriel Attal veut alléger les règles des forages géothermiques, pour que les forages les moins profonds puissent s'exécuter sans formalité superflue."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "decret"
+  },
+  {
+   "theme": "energie",
+   "title": "Développer la recherche européenne sur la fusion nucléaire",
+   "summary": {
+    "simple": "Les meilleurs ingénieurs européens seraient réunis autour de la fusion nucléaire.",
+    "normal": "Recherche sur la fusion nucléaire conduite au niveau européen, en réunissant les meilleurs ingénieurs européens."
+   },
+   "sources": [
+    {
+     "page": 149,
+     "quote": "Développer la recherche sur la fusion nucléaire au niveau européen"
+    },
+    {
+     "page": 149,
+     "quote": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire, l'énergie de long terme du plan Messmer II."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "accord_ue"
+  },
+  {
+   "theme": "energie",
+   "title": "Lancer un programme de recherche pour réutiliser les matières nucléaires et fermer le cycle du combustible",
+   "summary": {
+    "simple": "Un programme de recherche viserait à réutiliser les déchets nucléaires pour produire de l'électricité.",
+    "normal": "Grand programme de recherche consacré à la fermeture du cycle nucléaire, dans le cadre du plan Messmer II."
+   },
+   "sources": [
+    {
+     "page": 150,
+     "quote": "Réutiliser et valoriser les déchets nucléaires"
+    },
+    {
+     "page": 150,
+     "quote": "Un grand programme de recherche pour réutiliser les matières nucléaires et fermer le cycle du combustible."
+    },
+    {
+     "page": 150,
+     "quote": "Dans le cadre du plan Messmer II, Gabriel Attal veut lancer un grand programme de recherche consacré à la fermeture du cycle nucléaire."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "energie",
+   "title": "Faire financer par l'État la moitié du coût d'un boîtier E85",
+   "summary": {
+    "simple": "L'État paierait la moitié de l'installation d'un boîtier pour rouler au superéthanol E85.",
+    "normal": "Prise en charge par l'État de la moitié du coût d'installation d'un boîtier de conversion au superéthanol E85."
+   },
+   "sources": [
+    {
+     "page": 151,
+     "quote": "Financer la moitié des boîtiers E85 pour voiture"
+    },
+    {
+     "page": 151,
+     "quote": "Faire financer par l'État la moitié du coût d'installation d'un boîtier pour rouler au superéthanol E85."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "transport",
+     "section": "vie",
+     "appliesTo": {
+      "field": "mobilite",
+      "op": "eq",
+      "value": "voiture_thermique"
+     },
+     "sentence": {
+      "simple": "Si tu as une voiture essence, l'État paierait la moitié de l'installation d'un boîtier E85.",
+      "normal": "Moitié du coût d'installation d'un boîtier E85 prise en charge par l'État ; le prix du boîtier n'étant pas publié, pas de montant calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "environnement",
+   "title": "Couvrir à terme 30 % des besoins en matières par la réutilisation et le recyclage",
+   "summary": {
+    "simple": "La France chercherait à couvrir 30 % de ses besoins en matières par la réutilisation et le recyclage.",
+    "normal": "Objectif de couvrir à terme 30 % des besoins par la réutilisation et le recyclage ; filière européenne de recyclage des métaux critiques et de raffinage des terres rares."
+   },
+   "sources": [
+    {
+     "page": 152,
+     "quote": "Devenir la première économie circulaire au monde"
+    },
+    {
+     "page": 152,
+     "quote": "Couvrir à terme 30 % des besoins grâce à la réutilisation et au recyclage, pour répondre au manque de ressources naturelles."
+    },
+    {
+     "page": 152,
+     "quote": "Gabriel Attal propose donc de créer une véritable filière européenne de recyclage des métaux critiques, mais également de raffinage des terres rares."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "transport",
+   "title": "Étendre le bonus électrique aux voitures d'occasion",
+   "summary": {
+    "simple": "Acheter une voiture électrique d'occasion donnerait droit au bonus électrique.",
+    "normal": "Bonus électrique étendu aux véhicules d'occasion, en complément de l'ouverture du leasing social aux voitures électriques d'occasion."
+   },
+   "sources": [
+    {
+     "page": 153,
+     "quote": "Un bonus pour l'achat d'une voiture électrique d'occasion"
+    },
+    {
+     "page": 153,
+     "quote": "Étendre le bonus électrique aux voitures d'occasion, pour rendre l'électrique accessible à ceux qui n'achètent pas de voiture neuve."
+    },
+    {
+     "page": 153,
+     "quote": "Gabriel Attal propose d'étendre le bonus électrique aux véhicules d'occasion. La mesure complète l'ouverture du leasing social aux voitures électriques d'occasion, prévue dans le plan Messmer II"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "transport",
+     "section": "vie",
+     "appliesTo": {
+      "field": "mobilite",
+      "op": "in",
+      "value": [
+       "voiture_thermique",
+       "voiture_electrique"
+      ]
+     },
+     "sentence": {
+      "simple": "Tu pourrais toucher le bonus électrique en achetant une voiture électrique d'occasion.",
+      "normal": "Bonus électrique ouvert aux véhicules d'occasion ; montant non publié."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "energie",
+   "title": "Accélérer les projets de lithium dans le Massif central et en Alsace",
+   "summary": {
+    "simple": "Les projets d'extraction de lithium dans le Massif central et en Alsace seraient accélérés.",
+    "normal": "Accélération des projets de lithium jugés stratégiques dans le Massif central et en Alsace, dans le cadre d'une réouverture du sujet minier en France et en Europe."
+   },
+   "sources": [
+    {
+     "page": 154,
+     "quote": "Accélérer les projets de minage de lithium dans le Massif central et en Alsace"
+    },
+    {
+     "page": 154,
+     "quote": "Accélérer les projets de lithium jugés stratégiques, dans le Massif central et en Alsace."
+    },
+    {
+     "page": 154,
+     "quote": "Gabriel Attal veut rouvrir le sujet minier en France et en Europe plutôt que de dépendre de pays étrangers."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "transport",
+   "title": "Proposer un leasing de voitures électriques aux travailleurs de première ligne",
+   "summary": {
+    "simple": "Les travailleurs de première ligne pourraient louer une voiture électrique.",
+    "normal": "Leasing de voitures électriques pour les travailleurs de première ligne, en plus des bornes de recharge et de la prime à l'achat de véhicules propres d'occasion."
+   },
+   "sources": [
+    {
+     "page": 155,
+     "quote": "Le leasing électrique pour les travailleurs de première ligne"
+    },
+    {
+     "page": 155,
+     "quote": "Un leasing de voitures électriques destiné aux travailleurs de première ligne."
+    },
+    {
+     "page": 155,
+     "quote": "Il propose un leasing de voitures électriques pour les travailleurs de première ligne."
+    },
+    {
+     "page": 155,
+     "quote": "La mesure s'ajoute aux bornes de recharge et à la prime à l'achat pour les véhicules propres d'occasion, dans le plan de sortie des énergies fossiles présenté le 23 septembre 2026."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "transport",
+     "section": "vie",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "in",
+      "value": [
+       "salarie_prive",
+       "fonctionnaire"
+      ]
+     },
+     "sentence": {
+      "simple": "Si tu es un travailleur de première ligne, tu pourrais louer une voiture électrique en leasing.",
+      "normal": "Leasing électrique pour les travailleurs de première ligne ; loyer et conditions d'accès non publiés."
+     }
+    }
+   ]
+  }
+ ]
+}
