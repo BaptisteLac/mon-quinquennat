@@ -7,5 +7,9 @@
   "include": [
     "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
   ],
+  "exclude": [
+    "https://lafrancehumaniste.fr/statuts.pdf",
+    "https://lafrancehumaniste.fr/reglement-interieur.pdf"
+  ],
   "render": true
 }

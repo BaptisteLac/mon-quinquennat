@@ -132,6 +132,10 @@ candidates:
         - "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
       include:
         - "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      exclude:
+        # Statuts et règlement intérieur du mouvement, liés depuis le pied de page : pas le programme.
+        - "https://lafrancehumaniste.fr/statuts.pdf"
+        - "https://lafrancehumaniste.fr/reglement-interieur.pdf"
       render: true
       watch: weekly
       volatile: []
