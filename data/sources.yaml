@@ -119,3 +119,19 @@ candidates:
       render: true
       watch: weekly
       volatile: []
+  - candidateId: c-07
+    displayName: "Dominique de Villepin"
+    party: "La France humaniste"
+    status: declaree
+    corpusPrefix: france-humaniste
+    # « Réussir à nouveau » : 258 propositions en 25 chapitres (une page par chapitre) et un état
+    # des lieux (recensement du 2026-12-10). Les pages de synthèse (/programme/economie.html…) et les
+    # chroniques ne sont pas collectées.
+    programme:
+      start:
+        - "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      include:
+        - "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+      render: true
+      watch: weekly
+      volatile: []

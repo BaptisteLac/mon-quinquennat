@@ -1,14 +1,11 @@
 {
-  "corpus": "place-publique-2026-12",
-  "candidate": "c-05",
+  "corpus": "france-humaniste-2026-12",
+  "candidate": "c-07",
   "start": [
-    "https://glucks2027.fr/revolution-ecologique/"
+    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
   ],
   "include": [
-    "https://glucks2027.fr/revolution-ecologique/"
-  ],
-  "exclude": [
-    "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible"
+    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
   ],
   "render": true
 }
