@@ -1,0 +1,51 @@
+{
+  "corpusId": "place-publique-2026-12",
+  "candidateId": "c-05",
+  "collectedAt": "2026-12-10T11:22:16.591Z",
+  "startUrls": [
+    "https://glucks2027.fr/revolution-ecologique/"
+  ],
+  "include": [
+    "https://glucks2027.fr/revolution-ecologique/"
+  ],
+  "rendered": true,
+  "documents": [
+    {
+      "id": "place-publique-2026-12-revolution-ecologique",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Révolution écologique : les premiers 100 jours – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-10T11:22:30.576Z",
+      "file": "raw/place-publique-2026-12-revolution-ecologique.html",
+      "sha256": "426f84032e4c3ec6e4477b5e1c67e869ff3db2dca51d833fdd00abe3353fabab",
+      "textFile": "text/place-publique-2026-12-revolution-ecologique.json",
+      "textSha256": "ff2c9d911df10161dcfe9778612336c03cffb67ca907aee51296e45c1b16f291",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "kind": "pdf",
+      "officialUrl": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+      "contentType": "application/pdf",
+      "title": "",
+      "retrievedAt": "2026-12-10T11:22:32.631Z",
+      "file": "raw/place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027.pdf",
+      "sha256": "a54cc24b8819f2d8d41bbfa5d23e861e8cc7629801d805fe7632069ab096eae0",
+      "textFile": "text/place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027.json",
+      "textSha256": "c2f3c185037bd58f3c274dc7269231d990b19f9ca9f99a5dbff5d8d50bf11cde",
+      "pageCount": 24
+    }
+  ],
+  "excludedLinks": [
+    "https://glucks2027.fr/",
+    "https://glucks2027.fr/confidentialite/",
+    "https://glucks2027.fr/dons/",
+    "https://glucks2027.fr/meeting/",
+    "https://glucks2027.fr/mentions-legales/",
+    "https://glucks2027.fr/presse/",
+    "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf,"
+  ],
+  "externalPdfs": [],
+  "skipped": []
+}
