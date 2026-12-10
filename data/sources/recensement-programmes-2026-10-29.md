@@ -68,6 +68,7 @@ Une adresse n'est retenue que si la page visitée est le site du candidat ou de 
 
 | Candidat | Constat | Suite |
 |---|---|---|
+| Gabriel Attal | attalpresident.fr/programme : programme présenté le 2 décembre, quatre chantiers capitaux, deux dettes à résorber et une page par mesure (173) ; livret de 70 pages cité par la presse, non lié depuis le site | Intégré (`renaissance-2026-12`) |
 | Raphaël Glucksmann | glucks2027.fr (éditeur et association de financement nommés) : « Les 100 jours » de la révolution écologique et leur livret PDF de 23 pages (9 novembre). raphaelglucksmann.eu : mentions légales « modèle de travail », sans éditeur | Réextrait depuis glucks2027.fr (`place-publique-2026-12`) ; raphaelglucksmann.eu n'est plus suivi |
 | Dominique de Villepin | lafrancehumaniste.fr/programme/reussir-a-nouveau/ : « Réussir à nouveau », 258 propositions en 25 chapitres | Intégré (`france-humaniste-2026-12`) |
 | Marine Le Pen | marinelepen.com : pas de programme ; volet outre-mer présenté en conférence de presse le 27 novembre, sans document publié | Non intégrée |

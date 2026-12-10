@@ -139,3 +139,28 @@ candidates:
       render: true
       watch: weekly
       volatile: []
+  - candidateId: c-06
+    displayName: "Gabriel Attal"
+    party: "Renaissance"
+    status: declaree
+    corpusPrefix: renaissance
+    # Programme présenté le 2 décembre 2026 : quatre « chantiers capitaux » et deux « dettes à
+    # résorber », plus une page par mesure (173 annoncées sur la page programme au 2026-12-10).
+    # Les pages « par public » et les filtres par thème (?thematique=) reprennent les mêmes mesures :
+    # non collectées. Le livret de 70 pages cité par la presse n'est pas lié depuis le site.
+    programme:
+      start:
+        - "https://attalpresident.fr/programme"
+      include:
+        - "https://attalpresident.fr/programme/mesures/"
+        - "https://attalpresident.fr/programme/education"
+        - "https://attalpresident.fr/programme/travail-salaires"
+        - "https://attalpresident.fr/programme/frontieres"
+        - "https://attalpresident.fr/programme/intelligence-artificielle"
+        - "https://attalpresident.fr/programme/dette-de-letat"
+        - "https://attalpresident.fr/programme/dette-ecologique"
+        - "https://attalpresident.fr/programme/thematiques/"
+      render: true
+      watch: weekly
+      volatile:
+        - "Mis à jour le \\d{1,2}(er)? \\p{L}+ \\d{4}"

@@ -1,0 +1,58 @@
+{
+  "corpusId": "renaissance-2026-12",
+  "candidateId": "c-06",
+  "manifestSha256": "938731ae2d6e2eeac8ca19a820a4bbf3f6527fa62c19eb1c38b937e0d195e151",
+  "seed": 2027,
+  "readOn": "2026-12-10",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction. Rappel et précision calculés sur les 176 mesures de l'extraction, avant les corrections tirées de ces lectures (4 mesures ajoutées depuis la page « Dette écologique » et date d'effet du droit à la climatisation corrigée, le 2026-12-10)",
+    "precision": "Claude (session Claude Code, 2026-12-10), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction"
+  },
+  "checks": {
+    "citations": {
+      "k": 176,
+      "n": 176
+    },
+    "figures": {
+      "k": 176,
+      "n": 176
+    },
+    "autoValidated": {
+      "k": 176,
+      "n": 176
+    }
+  },
+  "recall": {
+    "k": 32,
+    "n": 36,
+    "low": 0.7468487098496367,
+    "high": 0.9559343109125816,
+    "pages": 20
+  },
+  "precision": {
+    "k": 40,
+    "n": 40,
+    "low": 0.9123754607496077,
+    "high": 1
+  },
+  "parameters": {
+    "k": 16,
+    "n": 17,
+    "low": 0.730174547964372,
+    "high": 0.9895398693548358
+  },
+  "errorFree": {
+    "k": 39,
+    "n": 40,
+    "low": 0.8711834051199223,
+    "high": 0.9955732825922052
+  },
+  "discrepancies": [
+    {
+      "measureId": "m-4f8111f02ed4",
+      "sens": "correct",
+      "parametres": "faux",
+      "note": "Date d'effet : la fiche garde la date par défaut (1er janvier 2028) alors que le programme écrit « Ce droit doit protéger les Français dès l'été prochain »."
+    }
+  ]
+}

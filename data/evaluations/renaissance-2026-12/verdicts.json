@@ -1,0 +1,169 @@
+{
+  "corpus": "renaissance-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction",
+  "date": "2026-12-10",
+  "consigne": "Sens : la fiche (titre, résumés, phrases d'effet) dit ce que dit la citation, sans ajout, omission qui change le sens, ni engagement plus fort ou plus faible. Paramètres : taux, montants, durées, seuils et date d'effet conformes au programme ; « sans_parametre » si la fiche n'en porte aucun.",
+  "verdicts": {
+    "m-64c2751413f4": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-d990d115a2a3": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-fd5694ca1109": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-fc359b1f5bd7": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-8ff74c5ed51c": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-5fa69f6a1d3a": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-d590643d757d": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-69aa29a88300": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-16bdd2c55db2": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-8761f2849aee": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-fbaa0efaad01": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-9c6587d33f95": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-0d52f0384e7f": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-e2da7a069b59": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-532d985cc63e": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-71d6d50494a9": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-10338c91545a": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-2a223c09e20f": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-20cd2c16dc3e": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-98b01b6088fb": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-67d7c00533c6": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-0863435771c8": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-c498810510f5": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-3d53ea6f1236": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-4f8111f02ed4": {
+      "sens": "correct",
+      "parametres": "faux",
+      "note": "Date d'effet : la fiche garde la date par défaut (1er janvier 2028) alors que le programme écrit « Ce droit doit protéger les Français dès l'été prochain »."
+    },
+    "m-597e76fb2930": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-0bf8b75cf306": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-23e2be929b9a": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-372b4dec4d43": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f756c0dbd291": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-4b97a7f19fa3": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-9664689462ad": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-cdfb8cc6783a": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-4ec486bcfd43": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-750910c5eedd": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f965761e50a3": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-8c1ecec251eb": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-78545aba1690": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-9c8a6319c66f": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-097f99efe82c": {
+      "sens": "correct",
+      "parametres": "justes"
+    }
+  }
+}
