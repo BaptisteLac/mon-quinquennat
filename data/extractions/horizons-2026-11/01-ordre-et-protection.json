@@ -107,6 +107,10 @@
         {
           "page": 2,
           "quote": "Édouard Philippe veut interdire aux magistrats de se syndiquer."
+        },
+        {
+          "page": 2,
+          "quote": "comme d’autres fonctions régaliennes de l’État qui n’ont pas de droit syndical : les militaires et les préfets"
         }
       ],
       "precision": "precise",
@@ -874,13 +878,25 @@
       "theme": "securite",
       "title": "Doubler le nombre de navires aux Antilles",
       "summary": {
-        "simple": "La marine aurait deux fois plus de navires aux Antilles, notamment contre le trafic de drogue.",
-        "normal": "Renforcement de la flotte navale, notamment en doublant le nombre de navires aux Antilles contre le narcotrafic."
+        "simple": "La marine aurait deux fois plus de navires aux Antilles pour bloquer la drogue en mer, et serait plus présente dans tous les outre-mer.",
+        "normal": "Renforcement de la flotte navale, notamment en doublant le nombre de navires de la Marine nationale aux Antilles pour bloquer la drogue en mer ; présence en mer de l'État et des armées développée dans tous les outre-mer."
       },
       "sources": [
         {
           "page": 5,
           "quote": "Édouard Philippe veut renforcer notre flotte navale, notamment en doublant le nombre de navires aux Antilles."
+        },
+        {
+          "page": 18,
+          "quote": "Faire de la lutte contre le narcotrafic une priorité aux Antilles notamment avec une présence en mer renforcée."
+        },
+        {
+          "page": 18,
+          "quote": "Édouard Philippe veut doubler le nombre de navires de la Marine nationale aux Antilles, pour bloquer la drogue en mer et mieux sécuriser nos territoires."
+        },
+        {
+          "page": 18,
+          "quote": "Plus largement, il veut développer la présence en mer de l’État et de nos armées dans tous les Outre-mer."
         }
       ],
       "precision": "partielle",

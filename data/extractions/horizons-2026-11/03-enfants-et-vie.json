@@ -11,6 +11,10 @@
         {
           "page": 10,
           "quote": "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat."
+        },
+        {
+          "page": 10,
+          "quote": "Édouard Philippe veut porter la rémunération des enseignants au moins au niveau de la moyenne européenne, en particulier en milieu de carrière."
         }
       ],
       "precision": "precise",
@@ -21,7 +25,7 @@
       "title": "Créer un statut d'école publique autonome : méthodes, horaires, uniforme, rentrée avancée",
       "summary": {
         "simple": "Chaque école volontaire pourrait adapter ses méthodes et horaires, imposer l'uniforme et avancer la rentrée d'une à deux semaines pour les élèves qui en ont besoin.",
-        "normal": "Nouveau statut d'école publique autonome : établissements volontaires libres d'adapter méthodes, horaires et organisation des classes, d'imposer l'uniforme, de fixer la discipline, de participer au recrutement, et d'avancer la rentrée d'une à deux semaines."
+        "normal": "Nouveau statut d'école publique autonome : établissements volontaires libres d'adapter méthodes, horaires et organisation des classes, d'imposer l'uniforme ou d'organiser des rites républicains, de fixer la discipline, de participer au recrutement et à l'évaluation de leur équipe, et d'avancer la rentrée d'une à deux semaines."
       },
       "sources": [
         {
@@ -31,6 +35,10 @@
         {
           "page": 10,
           "quote": "Les chefs d’établissement auront la liberté d’imposer l’uniforme"
+        },
+        {
+          "page": 10,
+          "quote": "Édouard Philippe veut que les chefs d’établissement puissent adapter les méthodes et les horaires, imposer l’uniforme ou organiser des rites républicains, fixer les règles de discipline et participer au recrutement et à l’évaluation de leur équipe."
         }
       ],
       "precision": "partielle",
@@ -69,6 +77,10 @@
         {
           "page": 10,
           "quote": "Édouard Philippe veut créer un service public universel du soutien scolaire."
+        },
+        {
+          "page": 10,
+          "quote": "Il combinera des brigades d’anciens professeurs et d’étudiants volontaires et un assistant d’intelligence artificielle personnalisé."
         }
       ],
       "precision": "partielle",
@@ -141,6 +153,10 @@
         {
           "page": 10,
           "quote": "L’objectif pour chaque élève sera de maîtriser 2500 mots en arrivant au CP"
+        },
+        {
+          "page": 10,
+          "quote": "l’apprentissage de la lecture sera généralisé dès la maternelle et des tests de décodage seront organisés pour repérer très tôt les élèves en difficulté"
         }
       ],
       "precision": "partielle",
@@ -175,6 +191,10 @@
         {
           "page": 10,
           "quote": "Recréer des écoles normales pour former les professeurs. Les rendre plus exigeantes sur les savoirs fondamentaux et ouvrir les carrières à des professionnels venus de l’extérieur."
+        },
+        {
+          "page": 10,
+          "quote": "Il veut aussi des carrières plus ouvertes, avec des évolutions possibles dans ou hors de l’Éducation nationale et d’autres façons d’enseigner en fin de carrière."
         }
       ],
       "precision": "partielle",
@@ -191,6 +211,10 @@
         {
           "page": 10,
           "quote": "Édouard Philippe veut interdire strictement le téléphone portable à l’école primaire, au collège et au lycée."
+        },
+        {
+          "page": 10,
+          "quote": "En cas d’usage, il sera confisqué immédiatement et rendu uniquement aux parents."
         }
       ],
       "precision": "precise",
@@ -259,6 +283,10 @@
         {
           "page": 10,
           "quote": "Édouard Philippe propose une approche par paliers : zéro IA avant le collège pour bien former les élèves, une sensibilisation à l’usage responsable de l’IA au collège et son inscription progressive dans la pédagogie au lycée"
+        },
+        {
+          "page": 10,
+          "quote": "En revanche, pour les professeurs, l’IA sera encouragée pour la préparation des cours."
         }
       ],
       "precision": "partielle",
@@ -361,6 +389,14 @@
         {
           "page": 10,
           "quote": "Édouard Philippe veut créer un service public de l’orientation, pour accompagner chaque élève dans sa découverte des métiers et ses choix dès le collège"
+        },
+        {
+          "page": 10,
+          "quote": "grâce à un tutorat personnalisé d’étudiants, de professeurs et d’intervenants extérieurs"
+        },
+        {
+          "page": 10,
+          "quote": "Les professeurs bénéficieront de temps dédiés pour l’orientation des élèves."
         }
       ],
       "precision": "partielle",
@@ -1382,6 +1418,22 @@
         {
           "page": 10,
           "quote": "le renforcement de l’écoute, à l’image du 3018, le numéro national contre le harcèlement, dont les moyens doivent être consolidés"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "education",
+      "title": "Associer davantage les enseignants au projet d'établissement",
+      "summary": {
+        "simple": "Les enseignants seraient plus associés au projet de leur établissement.",
+        "normal": "Enseignants mieux associés au projet d'établissement, dans le cadre de la revalorisation du métier ; modalités non précisées."
+      },
+      "sources": [
+        {
+          "page": 10,
+          "quote": "mieux les associer au projet d’établissement"
         }
       ],
       "precision": "floue",

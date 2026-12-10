@@ -21,7 +21,8 @@
  },
  "8af7eecb0ff5": {
   "verdict": "fidele",
-  "contentSha256": "50ed4cb8bcf535aececfeb936952c6b1e784bf88e63c2b8e8cb2a11ced51a86a"
+  "contentSha256": "0202c6f24e1fd36523f99d96572d912763eccdeed3d0b8dc12e0b4539c213207",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "f936c45879c8": {
   "verdict": "fidele",
@@ -197,7 +198,8 @@
  },
  "c29533cee5e8": {
   "verdict": "fidele",
-  "contentSha256": "e93810b7d39695b23bb87c7b5fde1443b9dce16fe0408b6395d8ba4eaed76278"
+  "contentSha256": "710a1bfb74a898a56f8acbda3ed70e649ad04a29258905007b7ea6f5ef3b31c3",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "4be8de789e0c": {
   "verdict": "fidele",
@@ -325,7 +327,8 @@
  },
  "15f3585bfcc4": {
   "verdict": "fidele",
-  "contentSha256": "c79af047dcc5c784aa4a9e1dca0c9d2407dae5c0638ac5a23642fdfdf73f3e36"
+  "contentSha256": "e20367162b6121f44114812757ac294442c922127ded48bd417f5f37431ae8b7",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "e5c1cf21f0f5": {
   "verdict": "fidele",
@@ -333,15 +336,18 @@
  },
  "d7c0d980d6b2": {
   "verdict": "fidele",
-  "contentSha256": "e540a418af40ae71e9b704e13aa6b86c2d53a4586ca97a547a3ba2fbe662b13f"
+  "contentSha256": "db886fa2720a85753f8f7f67b44f290b0a7872fce812aff6782fca34badb7d69",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "27c5f5704d18": {
   "verdict": "fidele",
-  "contentSha256": "a1bb053507d26f7e11bb4620887db7f74c119f1e6ec49a75c65ef8b5d34b2615"
+  "contentSha256": "012b31cfca1957fb1ed5492a4bd7b435aa5737e272dfa4ecd648762f423d95f9",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "ea0ff2b701cd": {
   "verdict": "fidele",
-  "contentSha256": "548bb91bcc50344cca80500c8e80a4dba8102e88119c6da6d873f6a17158eb4f"
+  "contentSha256": "56ae6f3c8f9289aac706f1ff2afe1b38cd97e0d5f5c9d79c38e77ff8e754ceea",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "c4ff0e058ccb": {
   "verdict": "fidele",
@@ -349,15 +355,18 @@
  },
  "356333951522": {
   "verdict": "fidele",
-  "contentSha256": "4f207e635daaaed6440978d567da991397ea8c9d67e727046776a13572af7dbf"
+  "contentSha256": "41572a877118a3697021c280a2bdeb43f9f7aa086729fe476b6bf39de74ec2ad",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "ee28241fea3b": {
   "verdict": "fidele",
-  "contentSha256": "656bf2d6acc3616e1e554f3a39a15cabb31e0de437375bb5658c9cb0d2be6851"
+  "contentSha256": "b43b3b684528bb69f26457878b9d13a30ac3c875c5de5ec8b3bb70d2fc09e030",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "502935e76ef6": {
   "verdict": "fidele",
-  "contentSha256": "51ffe49ba6da582aadd45ea225de928c1f2c10e4aec21510e7f1562023ebd802"
+  "contentSha256": "0447c185144feaf89c028604d0e9db735fbe38cd70e2b142049fc03793366370",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "e91f8f7af76f": {
   "verdict": "fidele",
@@ -365,7 +374,8 @@
  },
  "ad7d78bea9f5": {
   "verdict": "fidele",
-  "contentSha256": "fd95ef3214a058b1406968d7f9b44dc05bac98d073f874d3cf0afc1926441a72"
+  "contentSha256": "adc4123c3362f41c0597fbaf7cd328f0255e38e231d1eb82ffa5c0607b16fce9",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "7feab7eb8b69": {
   "verdict": "fidele",
@@ -377,7 +387,8 @@
  },
  "b7aebfe378c4": {
   "verdict": "fidele",
-  "contentSha256": "9b1023419485001adf877365dd6560521accdfb65c2577b9c6df8ad4a9a097e5"
+  "contentSha256": "8cd28d20d2f1db026480b7b1d89e33bc2ab5cba9e71a4ec17c14b28cd3da43d6",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "8d8e0e8f448e": {
   "verdict": "fidele",
@@ -597,11 +608,13 @@
  },
  "a4c12fb47f7e": {
   "verdict": "fidele",
-  "contentSha256": "fbd55d890d2581e621dbb6c184c9af015d8ff5f60ef653264680ddee9691ec52"
+  "contentSha256": "a4cba70bb9b0b66d127f5a1130d592a1022852de68c7079d7926f18063349505",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "f3d6b469d986": {
   "verdict": "fidele",
-  "contentSha256": "cc537ced8a462af58d66433bd33bb587e62596e6caf4d32d42eec606dac62ba2"
+  "contentSha256": "c7f67e2b26cf55cc314dad1680181e72ad5f400683d460f3837c5fc5e05d45e6",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "f8caf5a8d5ff": {
   "verdict": "fidele",
@@ -609,15 +622,18 @@
  },
  "cb2338271415": {
   "verdict": "fidele",
-  "contentSha256": "1bdabe32d1be0870ea2afe53a6e5d72eb0dd4e9cdffddaeccd5c83bbeba6e808"
+  "contentSha256": "7508fef71186e461967dd5b228b1be92a78a24720df413542290d9bbceabbc62",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "e1bfddfd27f4": {
   "verdict": "fidele",
-  "contentSha256": "39b9c998079e4d8bc89bfaf82c82fffaecdc3479c4d0c97720f222c1f1f3e364"
+  "contentSha256": "c14465220b53ae5fe850fa5ddc588316c478f304fafa943bb5a6b3798ab81a3f",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "a98d6ba6cbcc": {
   "verdict": "fidele",
-  "contentSha256": "1dcef77a59c72008424e9ebf387e3edb052626416f46a1578fd0221924e0e898"
+  "contentSha256": "937b6ef2f6926ff5f0320f7e98f16b1cbd63439b7be5093b36e1ca9b6235ff58",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  },
  "d85ff4560bcd": {
   "verdict": "fidele",
@@ -638,5 +654,30 @@
   "verdict": "fidele",
   "contentSha256": "0df503ba90267c008a2ec1bd84a55a47d6e702de4379472270da5b47dc5da322",
   "note": "Engagement relevé par l'évaluation du 2026-11-26 et absent de l'extraction : ajouté après le bilan."
+ },
+ "617350d61a76": {
+  "verdict": "fidele",
+  "contentSha256": "961e64742b055f89a71b92dd33ab66cc7c84498582dc51c852a12fa8f761c027",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
+ },
+ "7d2f32f247a7": {
+  "verdict": "fidele",
+  "contentSha256": "d93d731f865b36d4489b86767c5014e0000c2245a9b9899c05b21166211c6ced",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
+ },
+ "48619dfc85ee": {
+  "verdict": "fidele",
+  "contentSha256": "09fcf10c1234dbf6550b871e79403ec45d5283258e7ac73be159a9777a003da0",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
+ },
+ "ed495fc09b4a": {
+  "verdict": "fidele",
+  "contentSha256": "6614edc6c780e9b1578547e2a90286e981bfd8c9f476c330beb1c078ae5b8016",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
+ },
+ "2cd1afb91659": {
+  "verdict": "fidele",
+  "contentSha256": "cf361287cd7b70e86f47a99af77b0e59a8b1bd3a560e82afe964c21ef8048424",
+  "note": "Relu le 2026-12-10 (session Claude Code) après ajout des citations qui portent chaque élément du résumé."
  }
 }

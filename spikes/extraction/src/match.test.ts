@@ -6,6 +6,12 @@ describe("quoteOverlap", () => {
     expect(quoteOverlap("le taux passera à 9 %", "Mesure : le taux passera à 9 % en 2028")).toBe(1);
   });
 
+  it("n'apparie pas une citation courte sur ses seuls mots grammaticaux (horizons-2026-11)", () => {
+    const engagement = "Édouard Philippe est convaincu qu’il est dans l’intérêt général de développer le ferroviaire à La Réunion et en Guyane";
+    expect(quoteOverlap(engagement, "Développer l’apprentissage.")).toBeLessThan(0.6);
+    expect(quoteOverlap("Développer l’apprentissage.", "Développer l'apprentissage")).toBe(1);
+  });
+
   it("est faible pour deux citations différentes", () => {
     expect(quoteOverlap("un guichet dans chaque commune", "le taux passera à 9 %")).toBeLessThan(0.3);
   });
