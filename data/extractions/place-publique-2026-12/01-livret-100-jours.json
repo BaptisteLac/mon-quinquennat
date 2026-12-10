@@ -1,0 +1,790 @@
+{
+  "measures": [
+    {
+      "theme": "institutions",
+      "title": "Déclarer l'état d'urgence écologique et inscrire l'écologie dans la Constitution",
+      "summary": {
+        "simple": "L'état d'urgence écologique serait déclaré et la Constitution dirait que la République est aussi écologique.",
+        "normal": "Déclaration de l'état d'urgence écologique, inscrite dans la Constitution : l'article 1 ajouterait que la République est écologique, et l'habitabilité de la planète deviendrait une valeur juridique cardinale, comme l'égalité ou la liberté."
+      },
+      "sources": [
+        {
+          "page": 9,
+          "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+        },
+        {
+          "page": 9,
+          "quote": "l’article 1 dit aujourd’hui que la France est une République indivisible, laïque, démocratique et sociale. Elle sera aussi écologique."
+        },
+        {
+          "page": 20,
+          "quote": "L’écologie inscrite dans la Constitution : l’habitabilité de la planète devient une valeur juridique cardinale, comme l’égalité ou la liberté."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "revision_constitutionnelle"
+    },
+    {
+      "theme": "finances_publiques",
+      "title": "Adopter une loi de programmation écologique",
+      "summary": {
+        "simple": "Une loi fixerait pour plusieurs années les moyens consacrés à l'écologie, sur le modèle de la loi de programmation militaire.",
+        "normal": "Loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s'imposerait chaque année aux lois de finances, pour donner visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités."
+      },
+      "sources": [
+        {
+          "page": 9,
+          "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités"
+        },
+        {
+          "page": 20,
+          "quote": "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances pour que l’écologie ne dépende plus des arbitrages d’une année sur l’autre."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "environnement",
+      "title": "Investir 200 milliards d'euros d'argent public dans la transition sur le quinquennat",
+      "summary": {
+        "simple": "L'État investirait 200 milliards d'euros sur cinq ans pour sortir des énergies fossiles.",
+        "normal": "200 milliards d'euros d'argent public investis sur la durée du quinquennat ; le plan vise la neutralité carbone en 2050 et la stabilisation de la dette à l'horizon 2032."
+      },
+      "sources": [
+        {
+          "page": 9,
+          "quote": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public."
+        },
+        {
+          "page": 9,
+          "quote": "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Créer une contribution exceptionnelle sur les plus hauts patrimoines pour l'investissement climatique",
+      "summary": {
+        "simple": "Les plus hauts patrimoines paieraient une contribution exceptionnelle, une seule année, pour financer la transition.",
+        "normal": "Contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année, qui concernerait une infime minorité de foyers et rapporterait 50 milliards d'euros, versés à un fonds dédié aux investissements dans la transition climatique."
+      },
+      "sources": [
+        {
+          "page": 10,
+          "quote": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique."
+        },
+        {
+          "page": 10,
+          "quote": "Cette contribution concernera une infime minorité de foyers, tout en haut de l’échelle des patrimoines, et rapportera 50 milliards d’euros."
+        },
+        {
+          "page": 10,
+          "quote": "que nous financerons par une recette exceptionnelle, une seule année"
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances"
+    },
+    {
+      "theme": "international",
+      "title": "Défendre une taxe européenne sur les superprofits pétroliers et gaziers",
+      "summary": {
+        "simple": "La France soutiendrait une taxe sur les superprofits des compagnies pétrolières et gazières en Europe.",
+        "normal": "Défense, au niveau européen, de la création d'une taxe sur les superprofits pétroliers et gaziers."
+      },
+      "sources": [
+        {
+          "page": 10,
+          "quote": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "transport",
+      "title": "Taxer l'aérien : fin de l'exonération du carburant des vols intérieurs, hausse de la taxe sur les billets",
+      "summary": {
+        "simple": "Le carburant des vols intérieurs serait taxé et la taxe sur les billets d'avion augmenterait.",
+        "normal": "Taxation des usages les plus polluants, à commencer par l'aérien : dès les cent premiers jours, fin des exonérations fiscales sur le carburant des vols intérieurs et hausse de la taxe sur les billets d'avion (montant non précisé), combats portés aussi au niveau européen."
+      },
+      "sources": [
+        {
+          "page": 10,
+          "quote": "Nous taxerons les usages les plus polluants de ceux qui peuvent contribuer, à commencer par le secteur de l’aérien."
+        },
+        {
+          "page": 10,
+          "quote": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+        },
+        {
+          "page": 10,
+          "quote": "Nous porterons aussi ces combats au niveau européen."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      }
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Cibler la consommation ostentatoire : jets privés et yachts",
+      "summary": {
+        "simple": "Les jets privés et les yachts seraient particulièrement visés par l'effort demandé.",
+        "normal": "L'effort porterait avant tout sur la consommation ostentatoire : les jets privés, comme les yachts, seraient particulièrement ciblés ; l'instrument n'est pas précisé."
+      },
+      "sources": [
+        {
+          "page": 10,
+          "quote": "Nous ferons porter l’effort avant tout sur la consommation ostentatoire: les jets privés, comme les yachts, seront particulièrement ciblés."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "finances_publiques",
+      "title": "Doubler le plafond du livret A et le fusionner avec le LDDS en un livret rémunéré à 2,5 %",
+      "summary": {
+        "simple": "Le plafond du livret A doublerait ; il deviendrait un livret de souveraineté écologique et sociale rémunéré à 2,5 %.",
+        "normal": "Le plafond du livret A serait doublé et le livret fusionné avec le livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+      },
+      "sources": [
+        {
+          "page": 11,
+          "quote": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Lancer un grand emprunt européen pour la transition écologique",
+      "summary": {
+        "simple": "La France lancerait avec ses partenaires un grand emprunt européen pour financer la transition.",
+        "normal": "Lancement, avec les partenaires européens, d'un grand emprunt pour financer la transition écologique ; sans attendre un accord, mobilisation de tous les financements européens disponibles."
+      },
+      "sources": [
+        {
+          "page": 11,
+          "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+        },
+        {
+          "page": 11,
+          "quote": "Sans attendre un accord, nous mobiliserons l’ensemble des financements européens disponibles."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "energie",
+      "title": "Verser un chèque énergie de 500 € à six millions de familles et de 200 € à dix millions de familles des classes moyennes",
+      "summary": {
+        "simple": "Un chèque énergie de 500 € irait à six millions de familles, et de 200 € à dix millions de familles des classes moyennes.",
+        "normal": "Dans les cent premiers jours, face à la hausse des prix de l'énergie : chèque énergie de 500 euros pour six millions de familles et de 200 euros pour dix millions de familles des classes moyennes. Le livret ne précise ni les conditions pour en bénéficier, ni s'il est versé une fois ou chaque année."
+      },
+      "sources": [
+        {
+          "page": 13,
+          "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+        },
+        {
+          "page": 13,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "sentence": {
+            "simple": "Un chèque énergie de 500 € ou de 200 € pourrait te concerner, mais le candidat ne dit pas encore quelles familles le recevraient.",
+            "normal": "Chèque énergie de 500 € pour six millions de familles, de 200 € pour dix millions de familles des classes moyennes ; conditions d'attribution et fréquence non publiées, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "rationale": {
+        "page": 13,
+        "quote": "Pour une famille qui dépend de la voiture ou chauffe une maison mal isolée, la révolution écologique doit se voir sur le compte en banque."
+      }
+    },
+    {
+      "theme": "transport",
+      "title": "Leasing social : un million de voitures électriques sur cinq ans à 100 € par mois sans apport",
+      "summary": {
+        "simple": "Un million de voitures électriques seraient proposées en location à 100 € par mois, sans apport.",
+        "normal": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100 € par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale. Le programme estime l'économie à 100 à 200 € par mois par rapport à une voiture thermique."
+      },
+      "sources": [
+        {
+          "page": 14,
+          "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+        },
+        {
+          "page": 13,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        },
+        {
+          "page": 14,
+          "quote": "C’est 100 à 200 € d’économies chaque mois par rapport à une voiture thermique."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "transport",
+          "section": "vie",
+          "sentence": {
+            "simple": "Tu pourrais louer une voiture électrique à 100 € par mois sans apport, dans la limite d'un million de voitures sur 5 ans.",
+            "normal": "Leasing social à 100 € par mois sans apport (1 million de voitures sur 5 ans) ; le candidat annonce 100 à 200 € d'économies par mois par rapport à une voiture thermique. Conditions d'accès non publiées."
+          },
+          "appliesTo": {
+            "field": "mobilite",
+            "op": "eq",
+            "value": "voiture_thermique"
+          }
+        }
+      ]
+    },
+    {
+      "theme": "logement",
+      "title": "Un million de pompes à chaleur à 1 € par jour",
+      "summary": {
+        "simple": "Un million de pompes à chaleur seraient proposées pour 1 € par jour, d'abord aux logements chauffés au fioul ou au gaz.",
+        "normal": "1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c'est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+      },
+      "sources": [
+        {
+          "page": 14,
+          "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+        },
+        {
+          "page": 13,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "logement",
+          "section": "vie",
+          "sentence": {
+            "simple": "Si ton logement est chauffé au fioul ou au gaz, tu pourrais avoir une pompe à chaleur pour 1 € par jour.",
+            "normal": "Pompe à chaleur à 1 € par jour (1 million prévues), en priorité pour les logements chauffés au fioul ou au gaz ou exposés aux fortes chaleurs ; conditions d'accès non publiées."
+          },
+          "appliesTo": {
+            "field": "logement",
+            "op": "in",
+            "value": [
+              "proprio_credit",
+              "proprio_sans_credit",
+              "locataire_prive",
+              "locataire_hlm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "theme": "transport",
+      "title": "Créer 5 000 lignes de covoiturage d'ici 2035",
+      "summary": {
+        "simple": "5 000 lignes de covoiturage seraient créées d'ici 2035, avec un premier appel à projets dans les cent premiers jours.",
+        "normal": "Transports du quotidien : 5 000 lignes de covoiturage d'ici 2035, avec un premier appel à projets dès les 100 premiers jours."
+      },
+      "sources": [
+        {
+          "page": 14,
+          "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours"
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      }
+    },
+    {
+      "theme": "transport",
+      "title": "Un Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans",
+      "summary": {
+        "simple": "Les moins de 25 ans auraient un pass de transport à 1 € par jour.",
+        "normal": "Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans ; les transports couverts ne sont pas précisés."
+      },
+      "sources": [
+        {
+          "page": 14,
+          "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans"
+        },
+        {
+          "page": 13,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "transport",
+          "section": "vie",
+          "sentence": {
+            "simple": "Tu aurais accès à un pass de transport à 1 € par jour, réservé aux moins de 25 ans.",
+            "normal": "Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans ; les transports couverts ne sont pas précisés."
+          },
+          "appliesTo": {
+            "field": "age",
+            "op": "lte",
+            "value": 24
+          }
+        }
+      ]
+    },
+    {
+      "theme": "transport",
+      "title": "Encourager le report vers le train et les mobilités douces, y compris pour les marchandises",
+      "summary": {
+        "simple": "Des incitations pousseraient à prendre le train ou le vélo plutôt que la route, aussi pour les marchandises.",
+        "normal": "Incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour le transport de marchandises ; les incitations ne sont pas précisées."
+      },
+      "sources": [
+        {
+          "page": 14,
+          "quote": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises."
+        },
+        {
+          "page": 13,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      }
+    },
+    {
+      "theme": "energie",
+      "title": "Au moins doubler les capacités d'énergie renouvelable d'ici 2035 avec des contrats État-régions",
+      "summary": {
+        "simple": "Les capacités d'énergie renouvelable seraient au moins doublées d'ici 2035, avec les régions.",
+        "normal": "Contrat proposé aux régions pour produire l'énergie au plus près des territoires, en concertation avec les habitants, et au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable ; l'autoconsommation serait favorisée."
+      },
+      "sources": [
+        {
+          "page": 16,
+          "quote": "Les énergies renouvelables sont la première clé de notre libération."
+        },
+        {
+          "page": 16,
+          "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "subMeasures": [
+        {
+          "text": "Favoriser les opérations d'autoconsommation, pour les ménages, les entreprises et les collectivités.",
+          "source": {
+            "page": 16,
+            "quote": "Nous favoriserons les opérations d’autoconsommation, gage d’autonomie pour les ménages, les entreprises et les collectivités."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "energie",
+      "title": "Prolonger et sécuriser les réacteurs nucléaires existants",
+      "summary": {
+        "simple": "Les centrales nucléaires actuelles seraient prolongées et sécurisées.",
+        "normal": "Le mix énergétique s'appuierait sur un déploiement massif des renouvelables et la pérennisation du nucléaire : les réacteurs existants seraient prolongés et sécurisés."
+      },
+      "sources": [
+        {
+          "page": 16,
+          "quote": "Le mix s’appuiera sur un déploiement massif des énergies renouvelables et la pérennisation de l’énergie nucléaire."
+        },
+        {
+          "page": 16,
+          "quote": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "energie",
+      "title": "Rendre de nouveau indépendant le contrôle de la sûreté et de la sécurité nucléaire",
+      "summary": {
+        "simple": "Le contrôle de la sûreté nucléaire redeviendrait indépendant.",
+        "normal": "Pour l'avenir du nucléaire, le contrôle de la sûreté et de la sécurité nucléaire serait rendu de nouveau indépendant."
+      },
+      "sources": [
+        {
+          "page": 16,
+          "quote": "Pour l’avenir du nucléaire en France, nous rendrons de nouveau indépendant le contrôle crucial de la sûreté et de la sécurité nucléaire."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "energie",
+      "title": "Retirer EDF, Framatome et Orano des partenariats avec Rosatom",
+      "summary": {
+        "simple": "EDF, Framatome et Orano quitteraient leurs partenariats avec l'entreprise nucléaire russe Rosatom.",
+        "normal": "Engagement du retrait d'EDF, de Framatome et d'Orano des partenariats avec Rosatom, l'opérateur nucléaire russe."
+      },
+      "sources": [
+        {
+          "page": 16,
+          "quote": "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom, l’opérateur nucléaire russe lié à Poutine."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "energie",
+      "title": "Moratoire sur les hausses de taxes sur l'électricité et prix limité à l'inflation",
+      "summary": {
+        "simple": "Les taxes sur l'électricité n'augmenteraient plus et son prix ne monterait pas plus vite que l'inflation.",
+        "normal": "Moratoire sur les hausses de taxes sur l'électricité, et garantie que le prix de l'électricité n'augmente pas plus vite que l'inflation."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité, et nous garantirons que son prix n’augmente pas plus vite que l’inflation."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "sentence": {
+            "simple": "Le prix de ton électricité n'augmenterait pas plus vite que l'inflation, selon l'engagement du candidat.",
+            "normal": "Moratoire sur les hausses de taxes sur l'électricité et prix qui n'augmente pas plus vite que l'inflation ; pas de baisse de facture chiffrée."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "energie",
+      "title": "Multiplier les heures creuses en journée pour les clients au tarif réglementé",
+      "summary": {
+        "simple": "Il y aurait plus d'heures creuses en journée pour profiter de l'électricité solaire.",
+        "normal": "Pour profiter de la production solaire, les heures creuses en journée seraient multipliées pour les consommateurs et les TPE bénéficiant du tarif réglementé de vente d'électricité (TRVE)."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Pour profiter au mieux de la production d’énergie solaire, nous multiplierons les heures creuses en journée pour les consommateurs et les TPE bénéficiant du TRVE."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "sentence": {
+            "simple": "Avec le tarif réglementé, tu aurais plus d'heures creuses en journée ; l'économie n'est pas chiffrée.",
+            "normal": "Plus d'heures creuses en journée pour les clients au tarif réglementé (TRVE) ; aucune baisse de facture chiffrée."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "entreprise",
+      "title": "Soutenir la production nationale de batteries et un plan industriel adossé à la commande publique",
+      "summary": {
+        "simple": "L'État soutiendrait la fabrication de batteries en France et un plan industriel avec les constructeurs.",
+        "normal": "Soutien à la production nationale de batteries, et plan de développement industriel négocié avec les constructeurs, adossé à la commande publique, pour structurer des filières françaises de pompes à chaleur, de mobilité électrique et de décarbonation de l'industrie."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique, pour structurer des filières françaises fortes dans la production de pompes à chaleur, la mobilité électrique, la décarbonation de l’industrie."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "numerique",
+      "title": "Encadrer les centres de données et imposer la récupération de leur chaleur",
+      "summary": {
+        "simple": "Les centres de données seraient encadrés et devraient réutiliser la chaleur qu'ils produisent.",
+        "normal": "Maîtrise des installations de centres de données (impact sur l'environnement, partage local de la valeur) et obligation de récupérer la chaleur fatale produite pour la réinjecter dans les réseaux locaux."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Data centers : nous maîtriserons les installations de centres de données en veillant à leur impact sur l’environnement, au partage local de la valeur et imposerons la récupération de la chaleur fatale produite pour la réinjecter dans les réseaux locaux."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Mettre fin au dumping : ajustement carbone aux frontières, devoir de vigilance et mesures miroirs",
+      "summary": {
+        "simple": "Les produits importés devraient respecter les mêmes règles sociales et environnementales, et la France sortirait des logiques de libre-échange.",
+        "normal": "Fin du dumping social, environnemental et sanitaire, en renforçant le mécanisme d'ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire qui détruit nos entreprises, notre environnement et notre santé, en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "international",
+      "title": "Tenir les engagements de solidarité financière envers les pays du Sud",
+      "summary": {
+        "simple": "La France tiendrait ses promesses d'aide financière aux pays du Sud face au changement climatique.",
+        "normal": "Respect des engagements internationaux de solidarité financière à l'égard des pays du Sud, les plus touchés par le dérèglement climatique."
+      },
+      "sources": [
+        {
+          "page": 17,
+          "quote": "Nous tiendrons nos engagements internationaux de solidarité financière à l’égard des pays du Sud, les plus impactés et pourtant les moins responsables du dérèglement climatique."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "environnement",
+      "title": "Droit à la fraîcheur : un plan national contre les fortes chaleurs",
+      "summary": {
+        "simple": "Un plan national garantirait l'accès à la fraîcheur en été : ombre, refuges climatiques, piscines gratuites.",
+        "normal": "Plan national lancé avec les collectivités dans les cent premiers jours, garantissant l'accès de tous à la fraîcheur en été : ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines et location de climatiseurs d'urgence pendant la canicule."
+      },
+      "sources": [
+        {
+          "page": 19,
+          "quote": "Dès les cent premiers jours, nous engagerons les urgences suivantes :"
+        },
+        {
+          "page": 19,
+          "quote": "Droit à la fraîcheur : nous lancerons, avec les collectivités, un plan national garantissant l’accès de toutes et tous à la fraîcheur en été, par des dispositifs d’ombrage urbain, des refuges climatiques et des toitures fraîches, mais aussi la gratuité des piscines et la location de climatiseurs d’urgence durant la canicule."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "sante",
+          "section": "vie",
+          "sentence": {
+            "simple": "En été, tu aurais accès à des lieux frais, à des piscines gratuites et à des climatiseurs d'urgence en location pendant la canicule.",
+            "normal": "Plan national « droit à la fraîcheur » : ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines et location de climatiseurs d'urgence en canicule."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "education",
+      "title": "Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées",
+      "summary": {
+        "simple": "4 000 écoles primaires seraient rénovées chaque année, ainsi que plus de 2 800 collèges et lycées.",
+        "normal": "Objectif de rénovation de 4 000 écoles primaires chaque année et de plus de 2 800 collèges et lycées, en commençant par ceux qui ont dû fermer pendant l'été, pour des conditions d'apprentissage dignes."
+      },
+      "sources": [
+        {
+          "page": 19,
+          "quote": "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées, pour garantir aux enfants des conditions dignes d’apprentissage, en commençant par ceux qui ont dû fermer cet été."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "effects": [
+        {
+          "ticketLine": "ecole",
+          "section": "vie",
+          "sentence": {
+            "simple": "L'école de tes enfants pourrait être rénovée : 4 000 écoles primaires par an sont visées.",
+            "normal": "Rénovation visée de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par ceux fermés l'été dernier."
+          },
+          "appliesTo": {
+            "field": "nbEnfants",
+            "op": "gte",
+            "value": 1
+          }
+        }
+      ]
+    },
+    {
+      "theme": "travail",
+      "title": "Négocier l'adaptation des conditions de travail aux chaleurs extrêmes",
+      "summary": {
+        "simple": "Syndicats et patronat discuteraient de l'adaptation du travail aux fortes chaleurs.",
+        "normal": "Ouverture dans les cent premiers jours de discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+      },
+      "sources": [
+        {
+          "page": 19,
+          "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      }
+    },
+    {
+      "theme": "securite",
+      "title": "Investir 1 milliard d'euros dans la sécurité civile dès juin 2027",
+      "summary": {
+        "simple": "La sécurité civile recevrait 1 milliard d'euros d'investissement dès juin 2027 face aux canicules et aux incendies.",
+        "normal": "Allocation d'1 milliard d'euros d'investissement à la sécurité civile dès juin 2027, pour mieux faire face aux risques de canicules et d'incendies."
+      },
+      "sources": [
+        {
+          "page": 19,
+          "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-06-01",
+        "dateOrigin": "annoncee",
+        "estimationRule": null
+      }
+    },
+    {
+      "theme": "securite",
+      "title": "Créer un fonds d'indemnisation qui avance le paiement des dommages aux sinistrés",
+      "summary": {
+        "simple": "Un fonds dédié avancerait l'argent aux victimes de catastrophes climatiques.",
+        "normal": "Adaptation des conditions d'indemnisation des sinistrés par la création d'un fonds d'indemnisation dédié permettant d'avancer le paiement des dommages."
+      },
+      "sources": [
+        {
+          "page": 19,
+          "quote": "Nous adapterons les conditions d’indemnisation des sinistrés en créant un fonds d’indemnisation dédié permettant d’avancer le paiement des dommages aux sinistrés."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      }
+    },
+    {
+      "theme": "institutions",
+      "title": "Un État exemplaire : flottes publiques électriques et ministres en train",
+      "summary": {
+        "simple": "Les voitures de l'État passeraient à l'électrique et les ministres prendraient le train plutôt que l'avion.",
+        "normal": "État plus sobre : les flottes de véhicules des administrations de l'État passeraient à l'électrique, avec une commande publique privilégiant les véhicules fabriqués en France ou en Europe ; les ministres devraient privilégier le train plutôt que l'avion pour leurs déplacements professionnels."
+      },
+      "sources": [
+        {
+          "page": 22,
+          "quote": "Mobilité du quotidien, chauffage, électricité, rénovation du bâti : nous gouvernerons un État plus sobre."
+        },
+        {
+          "page": 22,
+          "quote": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe."
+        },
+        {
+          "page": 22,
+          "quote": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "institutions",
+      "title": "Redonner aux collectivités les moyens de leur action, y compris en ingénierie",
+      "summary": {
+        "simple": "Les collectivités locales retrouveraient des moyens, notamment en ingénierie.",
+        "normal": "Dialogue engagé avec les collectivités locales, auxquelles l'État redonnerait les moyens de leur action, y compris en matière d'ingénierie ; montants non précisés."
+      },
+      "sources": [
+        {
+          "page": 22,
+          "quote": "Des collectivités locales, avec lesquelles nous engagerons le dialogue et auxquelles nous redonnerons les moyens de leur action, y compris en matière d’ingénierie."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "travail",
+      "title": "Renforcer le pouvoir des salariés dans les entreprises",
+      "summary": {
+        "simple": "Les salariés auraient plus de pouvoir dans leur entreprise pour accompagner la transition.",
+        "normal": "Renforcement du pouvoir des salariés dans les entreprises pour construire et accompagner les transformations nécessaires ; modalités non précisées."
+      },
+      "sources": [
+        {
+          "page": 22,
+          "quote": "Des salariés, en renforçant leur pouvoir dans les entreprises pour construire et accompagner les transformations nécessaires."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    }
+  ]
+}

@@ -63,3 +63,14 @@ Une adresse n'est retenue que si la page visitée est le site du candidat ou de 
 | Jean-Luc Mélenchon | melenchon2027.fr/programme/livre/ : *L'Avenir en commun*, 5e édition, en ligne chapitre par chapitre (introduction et six parties) ; plans thématiques en PDF à part | Intégré (`france-insoumise-2026-11`) ; plans thématiques à venir |
 | Raphaël Glucksmann | Page programme inchangée | Inchangé (`place-publique-2026-11`) |
 | Marine Le Pen, Gabriel Attal, Fabien Roussel | Toujours pas de programme 2027 officiel lisible | Non intégrés |
+
+## Mise à jour du 10 décembre 2026 (lecture des sites officiels ; les sites tiers ne servent qu'à repérer)
+
+| Candidat | Constat | Suite |
+|---|---|---|
+| Raphaël Glucksmann | glucks2027.fr (éditeur et association de financement nommés) : « Les 100 jours » de la révolution écologique et leur livret PDF de 23 pages (9 novembre). raphaelglucksmann.eu : mentions légales « modèle de travail », sans éditeur | Réextrait depuis glucks2027.fr (`place-publique-2026-12`) ; raphaelglucksmann.eu n'est plus suivi |
+| Dominique de Villepin | lafrancehumaniste.fr/programme/reussir-a-nouveau/ : « Réussir à nouveau », 258 propositions en 25 chapitres | À intégrer |
+| Marine Le Pen | marinelepen.com : pas de programme ; volet outre-mer présenté en conférence de presse le 27 novembre, sans document publié | Non intégrée |
+| Éric Zemmour | parti-reconquete.fr : pas de programme 2027 ; leprogrammepourlafrance.fr est une consultation ouverte ; budget2027.fr est signé Sarah Knafo | Non intégré |
+| Fabien Roussel | Pas de programme 2027 trouvé ; les sites tiers citent le livre de 2022 (« La France des jours heureux ») | Non intégré |
+
