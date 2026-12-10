@@ -103,13 +103,19 @@ candidates:
     party: "Place publique"
     status: declaree
     corpusPrefix: place-publique
-    # Six axes et leurs orientations ; « le détail des mesures et leur chiffrage seront publiés
-    # progressivement » (recensement du 2026-10-29, vérifié le 2026-11-03).
+    # Recensement du 2026-12-10 : le site de campagne est glucks2027.fr (éditeur « Campagne de
+    # Raphaël Glucksmann », directeur de la publication Raphaël Glucksmann, association de
+    # financement déclarée). Il publie « Les 100 jours » de la révolution écologique et son livret
+    # (PDF de 23 pages, présenté le 9 novembre 2026). L'ancienne source, raphaelglucksmann.eu
+    # (corpus place-publique-2026-11), a des mentions légales « modèle de travail » sans éditeur :
+    # elle n'est plus suivie. La version « accessible » du livret reprend le même texte : non collectée.
     programme:
       start:
-        - "https://raphaelglucksmann.eu/programme.html"
+        - "https://glucks2027.fr/revolution-ecologique/"
       include:
-        - "https://raphaelglucksmann.eu/programme.html"
+        - "https://glucks2027.fr/revolution-ecologique/"
+      exclude:
+        - "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible"
       render: true
       watch: weekly
       volatile: []
