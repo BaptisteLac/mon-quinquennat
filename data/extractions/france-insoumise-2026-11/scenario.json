@@ -1,0 +1,729 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "cee099c25115": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 5,
+        "quote": "Inscrire dans la Constitution le principe de la « règle verte », selon laquelle on ne prélève pas davantage sur la nature que ce qu’elle est en état de reconstituer"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "30ab0965dbb2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ab41086bd244": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "55365eea03b9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "64ee36927c34": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9ca9c83b5f35": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "331de08baaa3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "32d651c7884f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "db291d0df139": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2060,
+        "page": 7,
+        "quote": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies fossiles avant 2050 par la montée en puissance des énergies renouvelables, la sobriété et l’efficacité énergétiques"
+      }
+    },
+    "5628c8cf420c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "25b79ada7527": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e5002018bf36": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "48b2943cc1c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cfac8c5779b6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1501e260abbd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9c87e76b1284": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8c12cce5b549": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "58f78daaa69d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0e9bfe33fd68": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 11,
+        "quote": "Revaloriser les aides pour le logement (APL) de 10 %"
+      },
+      "phasing": null
+    },
+    "71b365a37b18": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 11,
+        "quote": "Revaloriser la valeur du point d’indice des fonctionnaires de 10 %, inscrire son dégel dans la loi et compenser intégralement cette augmentation pour les collectivités territoriales"
+      },
+      "indexation": {
+        "value": "taux",
+        "page": 11,
+        "quote": "Revaloriser la valeur du point d’indice des fonctionnaires de 10 %, inscrire son dégel dans la loi et compenser intégralement cette augmentation pour les collectivités territoriales"
+      },
+      "phasing": null
+    },
+    "23b29ba42f99": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6b199b09055b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1b7efd478939": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d22bae21acc3": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 11,
+        "quote": "Exonérer de droits de succession les héritages inférieurs à 150 000 euros"
+      },
+      "phasing": null
+    },
+    "1dbbcb856a40": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "indexe_prix",
+        "page": 11,
+        "quote": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l’inflation dans le privé comme dans la fonction publique"
+      },
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 11,
+        "quote": "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l’inflation dans le privé comme dans la fonction publique"
+      }
+    },
+    "d18b78151a28": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5481a2bdecd0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2fb4c57f40d2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8db564fec1ed": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 12,
+        "quote": "Proposer la modification du traité de fonctionnement de l’Union européenne (TFUE) et du statut de la BCE pour lui permettre d’acheter de la dette publique sans passer par les banques privées en mettant notamment en place une autorisation de découvert des États auprès d’elle"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "aa44967e09d0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f4fe244d5d4e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "baf62e3b1fd4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4d7db650a1ef": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b05948a8ae0a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "58082845d371": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 14,
+        "quote": "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà), passer aux 32 heures dans les métiers pénibles ou de nuit et favoriser leur généralisation par la négociation collective"
+      }
+    },
+    "9b7c9871f8ab": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3950131c50e9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a2dc50c847b8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ce0cfba1534a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8a77e20c8059": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "451ae8431669": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 14,
+        "quote": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale"
+      },
+      "phasing": null
+    },
+    "e2f5b9673b4b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1fea3a49c9e5": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 16,
+        "quote": "Constitutionnaliser la non-marchandisation du corps humain et le droit fondamental de disposer de soi en toutes circonstances"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "a48c5a714434": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "61a60c6ab4d2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b039822510c4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "90ba5dce02c4": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "indexe_salaires",
+        "page": 16,
+        "quote": "Assurer l’autonomie financière des personnes en situation de handicap en revalorisant l’allocation aux adultes handicapés (AAH) à hauteur du SMIC"
+      },
+      "phasing": null
+    },
+    "67362080906b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "799bfc2020c8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bd415a51eb41": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "59934b48557e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "312e07df9025": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 18,
+        "quote": "Adopter une loi de lutte contre les violences sexistes et sexuelles et allouer les 3 milliards de budget demandés par les associations"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "169b0f04708e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f52c2bd9048b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 18,
+        "quote": "Planifier l’ouverture progressive de 500 000 places pour l’accueil des jeunes enfants (crèches publiques, associatives, assistantes maternelles, jardins d’enfants)"
+      }
+    },
+    "02b43c861bbc": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 19,
+        "quote": "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "21af1818951a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "39d97603c499": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2540ec476410": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c60720bc57e3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "82709f247d1c": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 21,
+        "quote": "Inscrire que l’eau est un commun et la protection de l’ensemble de son cycle, y compris les nappes phréatiques, les rivières et les fleuves, dans la Constitution, ainsi que le droit à l’eau salubre, à l’assainissement de qualité et à l’hygiène"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "78099ac837fc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9290b670ccf0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c15afd769dd2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 22,
+        "quote": "Éradiquer l’illettrisme pour les jeunes sortis du système scolaire et les adultes à l’horizon 2032"
+      }
+    },
+    "92eafdd22583": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "45ee75991cd5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "88336309a89e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f80bb48740f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "548e32795833": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "33238c993f0e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "356b6d23f6d0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4a1696455c27": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7693de61f25f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7f9df365ebe9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fd8e9e7d1048": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1d1268eb617c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7c7bbc5705c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6090f50c08e1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ab7881cd26d3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "07490c84aa3d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4404149188bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2050,
+        "page": 26,
+        "quote": "Déployer l’éolien en mer, posé et flottant, pour atteindre au moins 45 gigawatts de puissance installée en 2050, ainsi que les énergies marines renouvelables (EMR), comme l’hydrolien ou l’énergie de la houle, dans le cadre du plan de bifurcation énergétique"
+      }
+    },
+    "4672d788eba1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1747c5f6e576": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "840c80c024a2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fb5f23bafda3": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 27,
+        "quote": "Proposer un nouveau traité international pour la non-appropriation des ressources spatiales et la démilitarisation de l’espace, basé sur le traité de la Lune que la France ratifiera"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "b6b362a8b9dd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "287900926097": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7bc72f8bfecd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e82806e0e0a3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0d171bfb4148": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 30,
+        "quote": "Convoquer un référendum (article 11) pour engager le processus constituant et décider des modalités de composition de l’Assemblée constituante"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "76adb76fb7f3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d188530bce02": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8852c2d85e0d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e686e1095576": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 30,
+        "quote": "Adopter une loi anti-concentration dans les médias et engager leur démocratisation :"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "a339a26c9cab": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dbd6075c3637": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "810312a85192": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b3720277347f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ebdd12e6d5a2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "de00f418d9d1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "50a9265187a3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cf5111bba3cd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f4c4adc15e81": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "458a6d2ff3d2": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "gel",
+        "page": 32,
+        "quote": "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes"
+      },
+      "phasing": null
+    },
+    "ccc68e0dd3b0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "24285dfb2a84": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b143f3b94eed": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 34,
+        "quote": "Nous proposerons au Parlement français d’adopter un principe de non-régression écologique et sociale, puis de l’inscrire dans la Constitution dans le cadre de la Constituante."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "8513c5d8ba68": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 34,
+        "quote": "Le Parlement français votera sur la suspension de certaines règles de fonctionnement de l’UE, le temps que ces règles soient révisées, dès lors que cette suspension est indispensable à l’application du programme choisi majoritairement par le peuple français."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "28b19bb8e2ec": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 34,
+        "quote": "La France peut construire des coalitions pour obtenir des changements profonds de la politique européenne :"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "0856d5bc86de": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 34,
+        "quote": "En cas d’accord, il sera soumis à un référendum."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "4bbcc1fe9a4f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 35,
+        "quote": "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même"
+      }
+    },
+    "96518b6460cc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b9f5b7841be7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ffdcc4fe65ea": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "22def655f18b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d144f3ba429b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c096979c64ac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3c68fe2db975": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5a8369a7bab1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e41859b089ce": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "71c9872d0039": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e1c3c93457f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}

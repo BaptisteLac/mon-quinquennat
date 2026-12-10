@@ -1,0 +1,986 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "4226524dac80": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "81b6f75ffeac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "748a8b69e4e1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a218b8a393bf": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 2,
+        "quote": "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "34ba269f6f27": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8af7eecb0ff5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f936c45879c8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 2,
+        "quote": "Il propose de créer un comité de simplification qui devra refondre le code de procédure pénale en 100 jours"
+      }
+    },
+    "613ada42f0c5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "68b7b3a6e240": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 2,
+        "quote": "Il veut pour cela abroger la loi Taubira de 2013. Ces instructions seront écrites et versées au dossier, pour garantir leur totale transparence."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "dfdce0ce307e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c0a0db695291": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "db381e049382": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "660c12f91b91": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "631519659d96": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "732e8c4692c8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a823759c58fc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "58cb8fcef8c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fc0beb047966": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "02279cf8dfdc": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 3,
+        "quote": "Les grands trafiquants exécuteront leur peine comme des terroristes, et une liste noire européenne viserait les pays qui refusent de coopérer."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5304aa36b341": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 3,
+        "quote": "une liste noire européenne viserait les pays qui refusent de coopérer."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "6d549fc72164": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8bbd6549f79c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6d915c846726": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8693d348949a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "88401e0ed343": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f0a3250d135e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "aeadb7b2bc50": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "834c73578ca7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1431094fe744": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c1f8e70295e2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6ae3eab3023e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "24b6fb32e306": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "be2ec3a6be35": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 4,
+        "quote": "un étranger qui commet un délit doit être expulsé immédiatement et perdre ses aides sociales."
+      }
+    },
+    "b9664b50b09a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e9837cad7034": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 4,
+        "quote": "Édouard Philippe propose un « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d’un seuil défini ensemble, sans l’accord préalable de ses partenaires."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "df0831723692": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 4,
+        "quote": "Le Parlement voterait chaque année la liste des pays considérés comme sûrs, et l’asile à vie serait supprimé."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "78a660c9016b": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 4,
+        "quote": "Il propose aussi un régime européen d’urgence pour suspendre les nouvelles demandes quand un pays utilise les migrants pour faire pression sur nos frontières"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "43ceea17f79f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b0d96956ff2b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4ed1d6a94c9e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cdf98350c81b": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 4,
+        "quote": "Il propose un régime européen de sanctions contre eux : gel de leurs avoirs, interdiction de territoire et sanctions contre leurs réseaux."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "8ed927db3843": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "abb9c498702f": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 5,
+        "quote": "Une loi de massification de nos armées pour avoir plus de soldats, de réservistes, de munitions et de drones."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d3de5ad8aaa7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "862fc58c2979": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 5,
+        "quote": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "42446f523e82": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "26546cdc2f7b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "509483fcbbf1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "47494c86a485": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c29533cee5e8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4be8de789e0c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e4732134552c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "acbd1c322548": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "07e005f64e83": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bcfc6c218bdc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9717ccbc0f14": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d1c92370535e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ad61a3ec8df6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1722d6ec3dd4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "44da05829aaa": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 6,
+        "quote": "Il entend également confier au dialogue social l’organisation et la fixation de la durée du travail dans l’entreprise."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "7e8bd7e7a444": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "32544f1aa469": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9101ef8f26f0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "595575f60a5c": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 7,
+        "quote": "L’achèvement du marché unique européen."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "e9c2727408ee": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 7,
+        "quote": "Dans les secteurs stratégiques, il propose d’imposer des transferts de technologie, des quotas de production et des coentreprises. Il veut aussi un prix du carbone aux frontières européennes"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "466b912d6bac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e4ecdbd933a3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "47093b0a9af4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8199faa5a19f": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 7,
+        "quote": "Il veut adopter une loi annuelle de suppression de normes, passer d’un régime d’autorisation à un régime de déclaration pour de nombreuses procédures, diviser par deux les délais pour les projets et supprimer la Commission nationale du débat public (CNDP)."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "bcc492de8280": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 7,
+        "quote": "de supprimer le code français des marchés publics dès l’entrée en vigueur du futur règlement européen, sans y ajouter de règles nationales."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c08e335843e3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1083e2b3b603": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "12b347ff0bed": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 8,
+        "quote": "Inscrire dans la Constitution une « règle d’or » budgétaire adoptée par référendum dès le début du quinquennat."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 8,
+        "quote": "Inscrire dans la Constitution une « règle d’or » budgétaire adoptée par référendum dès le début du quinquennat."
+      }
+    },
+    "ce2efe52a9ee": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": null,
+        "page": 8,
+        "quote": "Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies."
+      }
+    },
+    "303d5348c8d0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6fdbf92c844f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "631dbe3cc9c2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dc14dd8b73c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f3a4b033a183": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 9,
+        "quote": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans."
+      }
+    },
+    "a92e843c9982": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8d5e56b87326": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 9,
+        "quote": "Édouard Philippe veut ouvrir un plan d’épargne retraite à chaque Français, avec un premier versement de 500 € par l’État dès le premier emploi."
+      },
+      "phasing": null
+    },
+    "15f3585bfcc4": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 9,
+        "quote": "Confier la gestion du système de retraites aux partenaires sociaux une fois les retraites revenues à l’équilibre."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "e5c1cf21f0f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d7c0d980d6b2": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 10,
+        "quote": "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat."
+      },
+      "phasing": null
+    },
+    "27c5f5704d18": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ea0ff2b701cd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c4ff0e058ccb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "356333951522": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ee28241fea3b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "502935e76ef6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e91f8f7af76f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ad7d78bea9f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7feab7eb8b69": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "033ec1233b23": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b7aebfe378c4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8d8e0e8f448e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "00e4568def80": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fd80937da1b2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "259a2ac3e2f4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6aabf183f68c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 10,
+        "quote": "Édouard Philippe veut faire passer le nombre d’ingénieurs formés chaque année de 40 000 à 100 000 en cinq ans."
+      }
+    },
+    "4a0d055d016b": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 11,
+        "quote": "Verser une allocation familiale de 350 € par mois dès le premier enfant."
+      },
+      "phasing": null
+    },
+    "719b9b8b4d8a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 11,
+        "quote": "Pendant les trois premières années de l’enfant, Édouard Philippe veut supprimer l’impôt sur le revenu des ménages des classes moyennes, du 4e au 6e décile et au début du 7e. Les familles plus aisées qui travaillent auront droit à 3 000 € de réduction d’impôt par an."
+      },
+      "phasing": null
+    },
+    "878ffac4134d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bc0255678b6a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "551416f232fb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2d19b6acc99c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f68d780c8a20": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bd0fa639693b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "adfdb058af6f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9080f199f20e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b562ebea949b": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 12,
+        "quote": "Réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "cbe693352549": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 13,
+        "quote": "Édouard Philippe veut construire 4 millions de logements en dix ans, soit 400 000 par an contre 274 000 mises en chantier en 2025"
+      }
+    },
+    "0d77c4a9fa0a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 13,
+        "quote": "en exonérant de droits de mutation l’achat de la première résidence principale. Pour un appartement de 100 000 €, le gain est de 7 000 €."
+      },
+      "phasing": null
+    },
+    "e673cf1e960d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ccd18a030925": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c5d955ea7390": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "861f843eb7fb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "01e76c8d3113": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0cf90a8e0b6d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3e0059bc4386": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b1f06551a3bd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6839a49131ce": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fc705bfd5ed8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1a7db0b6b678": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e575437e1cd6": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 14,
+        "quote": "Une solution d’accompagnement pour chaque enfant et chaque adulte, avec une loi sur l’école inclusive pour en finir avec les listes d’attente en IME."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "70971886431b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "201649f61cc0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a18c0d847ba2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ccd345c653f1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 14,
+        "quote": "Édouard Philippe veut créer 100 000 logements adaptés, inclusifs, partagés ou intergénérationnels d’ici 2035."
+      }
+    },
+    "d85ff4560bcd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "617350d61a76": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "573c27f3802b": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 15,
+        "quote": "Un pacte européen de puissance numérique, avec une priorité européenne dans l’achat technologique."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "998b2b4e8b71": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ecf695424bc3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4240e0576e44": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4299edc3dc21": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6edfcf62e528": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 15,
+        "quote": "Édouard Philippe veut simplifier le cadre juridique européen applicable à l’IA, pour que nos entreprises puissent innover."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c28fa2daeaeb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d4c9351a80aa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "add06be7e9fd": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 16,
+        "quote": "Renforcer le prix du carbone aux frontières européennes. Protéger les industries qui décarbonent face aux concurrents qui ne le font pas."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "2698204a3696": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "40610daf6493": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": null,
+        "page": 16,
+        "quote": "Lancer un grand plan fret ferroviaire : porter sa part à 20 % à la fin du quinquennat, contre moins de 10 % aujourd’hui."
+      }
+    },
+    "9644d37e317d": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 16,
+        "quote": "Faire de l’Europe une puissance énergétique, avec la Banque européenne d’investissement pour financer le nucléaire et les interconnexions."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c27fbb248df0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ef94c70ef435": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "31bb46c2c0c0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "35e4e365babb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "40ee2d7a0a4b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ad6eba46e8c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "13f7265fc7a6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "048bb157069b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a4c12fb47f7e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f3d6b469d986": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f8caf5a8d5ff": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb2338271415": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e1bfddfd27f4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a98d6ba6cbcc": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 18,
+        "quote": "Édouard Philippe veut une loi de programmation économique pour les outre-mer"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "2520a312afcf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7c3cc7a23828": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a360588f5bb9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7d2f32f247a7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "48619dfc85ee": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ed495fc09b4a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2cd1afb91659": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}

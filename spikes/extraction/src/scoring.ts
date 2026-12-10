@@ -20,8 +20,13 @@ export interface MeaningReview {
   note?: string | undefined;
 }
 
+/**
+ * Empreinte du contenu relu. Les attributs de scénario n'en font pas partie : ils ont leur propre
+ * contrôle (« attributs cités »), et les ajouter n'invalide pas la relecture du sens de la mesure.
+ */
 export function contentSha256(raw: LlmMeasure): string {
-  return createHash("sha256").update(JSON.stringify(raw)).digest("hex");
+  const { scenario: _scenario, ...content } = raw;
+  return createHash("sha256").update(JSON.stringify(content)).digest("hex");
 }
 
 export function meaningCheck(review: MeaningReview | undefined, sha: string): CheckResult {

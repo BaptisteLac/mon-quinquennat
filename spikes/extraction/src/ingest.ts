@@ -7,7 +7,9 @@ import type { Corpus } from "./corpus.js";
 import { riskLevel, type Review } from "./checks.js";
 import { MeasureDraft, toDraftInput, type LlmMeasure } from "./llm-schema.js";
 import { measureKeys } from "./run.js";
+import { checkScenario } from "./scenario.js";
 import { contentSha256, routeByScore, runChecks, type MeaningReview } from "./scoring.js";
+import type { ScenarioFile } from "./authored.js";
 
 export interface IngestInput {
   corpus: Corpus;
@@ -15,6 +17,8 @@ export interface IngestInput {
   meaning: Readonly<Record<string, MeaningReview>>;
   threshold: number;
   extractedBy: { model: string; promptVersion: string; at: string };
+  /** Attributs de scénario extraits à part (scenario.json), par clé de mesure. */
+  scenario?: ScenarioFile | undefined;
 }
 
 export interface IngestedMeasure {
@@ -43,6 +47,10 @@ export function ingest(input: IngestInput): IngestedMeasure[] {
     const draft = parsed.success ? parsed.data : null;
     const formatErrors = parsed.success ? [] : parsed.error.issues.map((iss) => `${iss.path.join(".")} : ${iss.message}`);
     const checks = runChecks({ raw, draft, formatErrors, corpusTexts: texts, meaning: input.meaning[key] });
+    const rawScenario = raw.scenario ?? input.scenario?.measures[key] ?? null;
+    const scenarioPrompt = raw.scenario ? input.extractedBy.promptVersion : (input.scenario?.promptVersion ?? "");
+    const scenario = rawScenario ? checkScenario(rawScenario, scenarioPrompt, texts, locate) : null;
+    if (scenario) checks.push(scenario.check);
     const review: Review = {
       ...routeByScore(checks, input.threshold),
       riskLevel: draft ? riskLevel(draft) : "chiffre_ticket",
@@ -55,7 +63,7 @@ export function ingest(input: IngestInput): IngestedMeasure[] {
       raw,
       contentSha256: contentSha256(raw),
       review,
-      measure: draft ? Measure.parse({ ...draft, review }) : null,
+      measure: draft ? Measure.parse({ ...draft, ...(scenario ? { scenario: scenario.scenario } : {}), review }) : null,
     };
   });
 }
@@ -98,5 +106,36 @@ export function ingestReport(items: readonly IngestedMeasure[], threshold: numbe
     "Par thème : " + [...themes].sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(", "),
     ...list("Rejetées", by("rejetee")),
     ...list("En attente", by("en_attente")),
+    ...scenarioSection(items),
   ].join("\n") + "\n";
+}
+
+/** Attributs de scénario : combien de mesures en ont, et ceux retirés par le contrôle « attributs cités ». */
+function scenarioSection(items: readonly IngestedMeasure[]): string[] {
+  const withScenario = items.filter((i) => i.measure?.scenario);
+  if (withScenario.length === 0) return [];
+  const count = (name: "legalRoute" | "indexation" | "phasing") => {
+    const values = new Map<string, number>();
+    for (const i of withScenario) {
+      const a = i.measure?.scenario?.[name];
+      if (a) values.set(a.value, (values.get(a.value) ?? 0) + 1);
+    }
+    const total = [...values.values()].reduce((a, b) => a + b, 0);
+    const detail = [...values].sort((a, b) => b[1] - a[1]).map(([v, n]) => `${v} ${n}`).join(", ");
+    return `- \`${name}\` : ${total} cité(s)${detail ? ` (${detail})` : ""}, ${withScenario.length - total} non précisé(s)`;
+  };
+  const removed = items.filter((i) => i.review.checks.some((c) => c.id === "attributs_cites" && !c.passed));
+  return [
+    "",
+    `## Attributs de scénario (${withScenario.length} mesures)`,
+    "",
+    count("legalRoute"),
+    count("indexation"),
+    count("phasing"),
+    "",
+    `Retirés par le contrôle « attributs cités » : ${removed.length}`,
+    ...removed.map(
+      (i) => `- \`${i.key}\` ${i.raw.title} — ${i.review.checks.find((c) => c.id === "attributs_cites")?.detail ?? ""}`,
+    ),
+  ];
 }

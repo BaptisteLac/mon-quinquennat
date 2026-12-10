@@ -21,3 +21,11 @@ Aucune.
 ## En attente (0)
 
 Aucune.
+
+## Attributs de scénario (22 mesures)
+
+- `legalRoute` : 0 cité(s), 22 non précisé(s)
+- `indexation` : 0 cité(s), 22 non précisé(s)
+- `phasing` : 0 cité(s), 22 non précisé(s)
+
+Retirés par le contrôle « attributs cités » : 0

@@ -5,6 +5,7 @@
 import { Measure } from "@mon-quinquennat/schema";
 import type { CorpusUnit } from "./corpus.js";
 import { checkCitations, riskLevel, route, type CheckResult, type Review } from "./checks.js";
+import { checkScenario } from "./scenario.js";
 import type { crossCheck as CrossCheckFn, extractBatch as ExtractBatchFn, Effort, TokenUsage } from "./llm.js";
 import { MeasureDraft, toDraftInput, type LlmMeasure } from "./llm-schema.js";
 import { matchOneToOne } from "./match.js";
@@ -172,6 +173,11 @@ export async function runPipeline(input: PipelineInput): Promise<PipelineOutput>
           : { id: "relecture_croisee", passed: false, detail: `${cross.verdict} : ${cross.problems.join(" ; ")}` },
       );
     }
+    // Attributs de scénario (prompt extract-v2) : contrôle à part, hors routage ; un attribut qui échoue est retiré.
+    const scenario = item.raw.scenario
+      ? checkScenario(item.raw.scenario, input.prompts.extractVersion, texts, locate)
+      : null;
+    if (scenario) checks.push(scenario.check);
     const risk = item.draft ? riskLevel(item.draft) : "chiffre_ticket";
     const review: Review = {
       ...route(checks, risk),
@@ -190,7 +196,9 @@ export async function runPipeline(input: PipelineInput): Promise<PipelineOutput>
       batch: item.batch,
       raw: item.raw,
       formatErrors: item.formatErrors,
-      measure: item.draft ? Measure.parse({ ...item.draft, review }) : null,
+      measure: item.draft
+        ? Measure.parse({ ...item.draft, ...(scenario ? { scenario: scenario.scenario } : {}), review })
+        : null,
       review,
       crossCheck: cross,
       pairedWith: other?.key ?? null,

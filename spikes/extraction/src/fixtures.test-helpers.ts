@@ -121,6 +121,7 @@ export function llmMeasure(overrides: Partial<LlmMeasure> = {}): LlmMeasure {
         sentence: null,
       },
     ],
+    scenario: null,
     ...overrides,
   };
 }

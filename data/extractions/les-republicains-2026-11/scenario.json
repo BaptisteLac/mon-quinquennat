@@ -1,0 +1,984 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "d85e5adef490": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a2956a0971a9": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 23,
+        "quote": "Introduire à l'article 62 de la Constitution une procédure de « dernier mot démocratique » : lorsque le Conseil constitutionnel censurera une loi, le Président de la République pourra en appeler au peuple, ou au Congrès, pour désavouer cette décision et l'autoriser à promulguer la loi"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "0d5651d95bbf": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 24,
+        "quote": "Introduire dans la Constitution une clause de sauvegarde nationale. Lorsqu'une interprétation jurisprudentielle d'un traité international fera obstacle à une loi que les Français ont souhaitée, le peuple par référendum, ou le Parlement par une loi organique, pourra faire primer la loi française sur cette interprétation."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "183078f6f9d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0dbca131d3d6": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 26,
+        "quote": "Cette réforme des conditions d'acquisition de la nationalité fait partie de celles qui ne sont possibles qu'après la révision constitutionnelle, et elle sera soumise au référendum."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c6b9e9910427": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 27,
+        "quote": "Expliciter dans la Constitution la portée du principe de laïcité, en posant que nul ne peut invoquer son origine ou ses convictions religieuses pour s'exonérer de la règle commune."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "bc8a2581483e": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 28,
+        "quote": "Inscrire dans la Constitution le droit à la sécurité, à égalité avec les libertés fondamentales."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "86124cd9f3f1": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 29,
+        "quote": "Ce principe sera inscrit dans la Constitution et emportera la levée des verrous à l'éloignement, à commencer par la subordination du mariage à la régularité du séjour."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "26221327b226": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 30,
+        "quote": "Faire fixer par la loi des quotas de visas et de titres de séjour, déclinés ensuite par le Gouvernement selon deux critères explicites : la capacité d'intégration des demandeurs et la coopération des États d'origine."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "6d6ec10c9d02": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 31,
+        "quote": "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail en France, et subordonner l'aide sociale à la régularité du séjour. Ce principe sera inscrit dans la Constitution, faute de quoi il sera censuré comme il l'a déjà été."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "4c33a97511b4": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 32,
+        "quote": "Supprimer le principe de précaution inscrit dans la Charte de l'environnement et lui substituer un principe de responsabilité et d'innovation. Cette suppression figurera dans la révision constitutionnelle soumise au référendum."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c3b3e20e9e00": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "815fafefe403": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6bb9da5f1d63": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 35,
+        "quote": "Créer 1 000 établissements publics innovants d'ici 2032, écoles, collèges et lycées, dans les villes comme dans les campagnes et les quartiers."
+      }
+    },
+    "669fa240031a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 36,
+        "quote": "Aligner intégralement le début de carrière sur la moyenne européenne, soit 135 euros nets de plus chaque mois, et combler au moins la moitié de l'écart au cœur de la carrière, soit environ 300 euros nets supplémentaires. Sur le traitement, pas sur les primes."
+      },
+      "phasing": null
+    },
+    "e1c86c752546": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "15e928b77096": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "02c8c6640114": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bef66b460c8c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f92f75a756cb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5de03beda32e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e3105fecad9b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b6e6ece99a3e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "db40be8b077a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 45,
+        "quote": "Baisser les cotisations de 30 milliards d'euros par an. La moitié revient directement aux salariés, soit environ 500 euros nets par an au salaire médian, sans qu'ils aient rien à changer à leur organisation."
+      },
+      "phasing": null
+    },
+    "62f36b6eaf5f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "88eed64006b3": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 47,
+        "quote": "Créer un Revenu d'incitation à l'activité en remplacement du RSA, de la prime d'activité et de l'allocation de solidarité spécifique. Sans activité ni revenu : 300 euros par mois, complétés par 250 euros dès quinze heures de formation ou de recherche d'emploi."
+      },
+      "phasing": null
+    },
+    "f7c0b8d9bcfc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "20196212d1da": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 49,
+        "quote": "Un plafond national s'appliquera ensuite : le total ne pourra pas dépasser 70 % du SMIC net par adulte, hors handicap, dépendance et vieillesse. Ni la retraite ni le chômage n'entrent dans ce calcul."
+      },
+      "phasing": null
+    },
+    "73e8831c29b1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "383e0645dcc9": {
+      "legalRoute": {
+        "value": "ordonnance",
+        "page": 51,
+        "quote": "Une loi d'habilitation votée dès l'été 2027 permettra de procéder par ordonnances, seule voie compatible avec l'engagement d'agir dès le lendemain de l'élection."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 51,
+        "quote": "Supprimer ou recentrer strictement, dès le lendemain de l'élection, les cent règles qui pénalisent le plus la production. Deux exemples : le seuil de 50 salariés sera relevé à 100 pour toutes les obligations, et le principe de précaution sera remplacé par un principe de responsabilité, par une révision constitutionnelle soumise au référendum."
+      }
+    },
+    "97e3f5e7fa75": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "81d4f12ce59c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "92c614e90053": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2628cb64ef2e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fa088ca24741": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 56,
+        "quote": "Les branches professionnelles définissent les référentiels de diplômes et les compétences attendues, et peuvent adapter jusqu'à 25 % des contenus aux besoins locaux. Les lycées professionnels convergeront vers le modèle des CFA d'ici 2032, sous la forme de Campus Métiers régionaux autonomes, cofinancés par les régions et les branches."
+      }
+    },
+    "a67fc6f9b051": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 57,
+        "quote": "Éteindre progressivement les aides à l'embauche et les niveaux de prise en charge dans les filières tertiaires du supérieur, où elles financent des recrutements qui auraient eu lieu sans elles."
+      }
+    },
+    "5a23db4e9e86": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 58,
+        "quote": "Instaurer un pré-apprentissage obligatoire de six à douze mois pour les décrocheurs : remise à niveau, cadre collectif, immersion progressive en entreprise, avec des internats d'insertion pour les plus fragiles. L'entrée dans ce parcours ouvre droit au revenu d'engagement et de formation, 500 euros strictement conditionnés à l'assiduité."
+      },
+      "phasing": null
+    },
+    "2b18deb330bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "aba36841a68d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4fc81c3dc620": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "339e9d42394d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "37edf86bcd3b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "249252d789d5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3ec1b90120e1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1ef52c92fedf": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 66,
+        "quote": "Elle déclenchera aussi un malus fiscal pour le propriétaire qui laisse le terrain en l'état, et un crédit d'impôt de 30 % pour celui qui le dépollue. Les subventions directes de l'État seront supprimées."
+      },
+      "phasing": null
+    },
+    "54d65a3da87b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8a7257a34de6": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 68,
+        "quote": "Engager une réforme constitutionnelle inscrivant la notion d'intérêts supérieurs de la Nation, une loi organique précisant que l'agriculture en fait pleinement partie."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "afc120f37d75": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a38f460e0460": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1d5b96e5a0b2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cdd28c48906e": {
+      "legalRoute": {
+        "value": "loi_organique",
+        "page": 72,
+        "quote": "Imposer par loi organique l'interdiction de toute sur-transposition des directives européennes, sauf nécessité impérieuse justifiée et assumée devant le Parlement, sur le modèle italien. Réviser par ordonnance, dès le début du quinquennat, les seuils ICPE applicables aux élevages."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 72,
+        "quote": "Imposer par loi organique l'interdiction de toute sur-transposition des directives européennes, sauf nécessité impérieuse justifiée et assumée devant le Parlement, sur le modèle italien. Réviser par ordonnance, dès le début du quinquennat, les seuils ICPE applicables aux élevages."
+      }
+    },
+    "aff101c65882": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "29367046766b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2028,
+        "page": 74,
+        "quote": "700 millions d'euros à partir de 2028."
+      }
+    },
+    "e4842108c0aa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "91e2040e3ef0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cfacda3391d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b41cd06a1bbd": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 78,
+        "quote": "Veiller à ce que la PAC demeure pleinement européenne et pluriannuelle, avec des enveloppes agricoles dédiées sous forme de plafonds nationaux garantis sur sept ans. Relever le seuil de dégressivité de 52 à 100 hectares et porter le forfait petit agriculteur de 1 250 à 3 000 euros."
+      },
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 78,
+        "quote": "Veiller à ce que la PAC demeure pleinement européenne et pluriannuelle, avec des enveloppes agricoles dédiées sous forme de plafonds nationaux garantis sur sept ans. Relever le seuil de dégressivité de 52 à 100 hectares et porter le forfait petit agriculteur de 1 250 à 3 000 euros."
+      },
+      "phasing": null
+    },
+    "76d6fdd8f8b1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a585a8992b48": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 80,
+        "quote": "Adopter dès les premiers mois une loi d'urgence, dans l'esprit de la loi Notre-Dame, pour diviser les délais par deux, avec une instruction en guichet unique où le silence vaut accord. Mettre fin aux recours abusifs."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 80,
+        "quote": "Adopter dès les premiers mois une loi d'urgence, dans l'esprit de la loi Notre-Dame, pour diviser les délais par deux, avec une instruction en guichet unique où le silence vaut accord. Mettre fin aux recours abusifs."
+      }
+    },
+    "86161dce5b30": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dc349e13d2f7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "34a4aec6c274": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a353e7bf6d66": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3bafb803f69a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b1d28e758f60": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 86,
+        "quote": "Rendre les intérêts d'emprunt déductibles pour la résidence principale : 50 % avec un enfant mineur à charge, 75 % avec deux, 100 % à partir de trois. Instaurer la transférabilité des prêts immobiliers, pour qu'un ménage qui déménage conserve les conditions de son prêt initial."
+      },
+      "phasing": null
+    },
+    "20b23552caef": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 87,
+        "quote": "Instaurer un choc de transmission patrimoniale, pendant trois ans : don familial exonéré jusqu'à 150 000 euros par donateur pour un bénéficiaire de moins de 30 ans, et 100 000 euros pour un bénéficiaire de moins de 40 ans. Ces règles s'appliqueront aux dons de sommes d'argent comme aux donations immobilières."
+      },
+      "phasing": null
+    },
+    "7026724140fe": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b6d0da5d545e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "76c1120c4a18": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 90,
+        "quote": "Créer un statut du bailleur privé applicable à l'ensemble des revenus locatifs, nu comme meublé, ancien comme neuf, s'inspirant du rapport Daubresse-Cosson en allant plus loin : amortissement de la valeur du bâti à 4 % par an, taux bonifié pour les bailleurs pratiquant des loyers modérés, taux harmonisés entre neuf et ancien."
+      },
+      "phasing": null
+    },
+    "8ec99bd49836": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0cd65d7f6db3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d335ecf8f618": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3efa3f82eeb8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 94,
+        "quote": "Supprimer progressivement sur cinq ans l'exonération d'impôt sur les sociétés des bailleurs sociaux, et en redistribuer intégralement le produit aux bailleurs qui construisent et qui rénovent, sous forme d'aides à la pierre versées par le Fonds national des aides à la pierre."
+      }
+    },
+    "031606fd1a51": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f533d5da8646": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 96,
+        "quote": "Fusionner douze dispositifs en un Revenu familial de 240 euros par enfant, versé chaque mois à tous, dès le premier enfant, de la naissance à dix-huit ans. Le conditionner à une résidence régulière en France et à l'exercice d'une activité professionnelle depuis au moins cinq ans."
+      },
+      "phasing": null
+    },
+    "948ffac79d16": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 97,
+        "quote": "Doubler automatiquement le Revenu familial pour le troisième enfant mineur à charge. Les parents de trois enfants percevront 240 euros pour chacun des deux premiers et 480 euros pour le troisième, soit 960 euros par mois. Les parents de quatre enfants percevront 1 200 euros par mois, avec 240 euros pour le quatrième enfant."
+      },
+      "phasing": null
+    },
+    "a944bdb82b0c": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 100,
+        "quote": "Le parent qui y recourt sera indemnisé à 70 % de sa rémunération antérieure, dans la limite du plafond de la Sécurité sociale, conservera son contrat de travail et retrouvera à son retour son poste ou un emploi équivalent."
+      },
+      "phasing": null
+    },
+    "d40271dccc4d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d8b6ff619555": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 102,
+        "quote": "Supprimer le plafond de 500 000 euros du crédit d'impôt famille. Porter de 2 421 à 7 000 euros par an et par salarié le plafond d'exonération de cotisations sociales et d'impôt sur le revenu applicable à l'aide versée par l'employeur pour la garde d'enfant."
+      },
+      "phasing": null
+    },
+    "031fdec84fd5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bad658baf663": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 105,
+        "quote": "Si l'avancement des six premiers est satisfaisant, confirmer la commande de huit EPR2 supplémentaires dès les deux premières années du mandat."
+      }
+    },
+    "956ca90ad257": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "803ff64258b6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 107,
+        "quote": "Abroger immédiatement le volet électricité de la PPE 3. Déclarer infructueux les appels d'offres non attribués en photovoltaïque et en éolien en mer, et n'en plus lancer tant que la demande n'augmentera pas nettement."
+      }
+    },
+    "33a8897d1d43": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 108,
+        "quote": "Inscrire dans la loi qu'aucun réacteur en service ne peut être forcé à l'arrêt faute de demande. RTE calculera en temps réel le niveau de production minimum et déclenchera automatiquement une priorité de production en faveur du nucléaire. Élargir significativement les plages d'heures creuses et rendre l'écart de prix réellement incitatif."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "097d257c8413": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 109,
+        "quote": "Combinée à l'arrêt du subventionnement des renouvelables et à la protection du parc nucléaire, cette réforme permet de viser une baisse de la facture de 5 à 10 % à partir de 2030."
+      }
+    },
+    "d83695853eb9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 110,
+        "quote": "Abaisser immédiatement le coefficient d'énergie primaire du DPE (redevenu simple outil d'information)de 1,9 à 1,2, niveau déjà retenu par la Finlande."
+      }
+    },
+    "0d6119454166": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2045,
+        "page": 111,
+        "quote": "Accélérer le calendrier arrêté par le Conseil de politique nucléaire du 12 mars 2026 en relançant immédiatement, en complément des études d'ingénierie, les programmes de recherche expérimentale sur un démonstrateur. Viser la mise en service d'un premier réacteur de puissance en 2045, avec ses usines de fabrication et de retraitement des combustibles."
+      }
+    },
+    "1ce9099f35bf": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 112,
+        "quote": "S'opposer totalement à l'European Grid Package et exiger le respect strict des traités, qui reconnaissent à chaque État le droit souverain de déterminer son mix énergétique."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "dd439c70928b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fadadf1528ce": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 114,
+        "quote": "Demander au Président de la République de soumettre immédiatement au référendum, par l'article 89 de la Constitution, le projet de loi constitutionnelle relatif à l'équilibre des finances publiques adopté dans les mêmes termes par l'Assemblée nationale et le Sénat le 13 juillet 2011 ; élus, nous le ferions dans les cent jours"
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 114,
+        "quote": "Demander au Président de la République de soumettre immédiatement au référendum, par l'article 89 de la Constitution, le projet de loi constitutionnelle relatif à l'équilibre des finances publiques adopté dans les mêmes termes par l'Assemblée nationale et le Sénat le 13 juillet 2011 ; élus, nous le ferions dans les cent jours"
+      }
+    },
+    "a3dbf671eb56": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 115,
+        "quote": "197 Md€ d'économies en 2032, dont 146 Md€ pour le déficit et 51 Md€ rendus, pour un déficit sous 3 % en 2031 et 2,2 % en 2032, excédent primaire dès 2030"
+      }
+    },
+    "6b6e50ecb712": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d2f4cacdb7fc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fd631775bbc3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "abf6ec860c70": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "79ca09f1cbfc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 121,
+        "quote": "Former en deux ans plusieurs millions d'actifs à l'intelligence artificielle, avec un socle minimum de vingt heures, dans le privé comme dans le public."
+      }
+    },
+    "bf16e1f67bb1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7522bd51f84f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "61b150181c1d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0706d0c9171f": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 125,
+        "quote": "Demander au niveau européen des exceptions ciblées au droit de la concurrence pour permettre les rapprochements industriels nécessaires dans le cloud, les logiciels critiques, les data centers et les infrastructures de calcul. Dédier à l'IA un compartiment de la BPI, organisé en fonds de fonds."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "14c49a6a98ec": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 126,
+        "quote": "Porter la capacité réellement souveraine à environ 1 gigawatt d'ici 2030, puis engager la trajectoire vers environ 4 gigawatts dédiés à l'IA à l'horizon 2035-2038."
+      }
+    },
+    "a753afab8fa1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b55286251486": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "967d997524bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 129,
+        "quote": "Rendre aux services publics, grâce à l'intelligence artificielle, l'équivalent de 300 000 emplois à temps plein de temps de travail à l'horizon 2032. Ce gain sera partagé à parts égales : 150 000 agents redéployés du back-office vers le contact, le soin, l'enquête et le contrôle, et 150 000 départs à la retraite non remplacés. Aucun licenciement."
+      }
+    },
+    "8d7c0bec75e6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3a7dfdb4ef2b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 131,
+        "quote": "Appliquer à l'IA et au numérique le principe de Buy European First, en le ciblant sur les fonctions régaliennes et les couches critiques. Publier dès le début du mandat une liste des solutions critiques extra-européennes à remplacer en priorité sur le périmètre régalien, assortie d'un calendrier de substitution."
+      }
+    },
+    "64cb42fba719": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 132,
+        "quote": "Multiplier progressivement par cinq, sur le quinquennat, les moyens consacrés à l'IA de défense, en concentrant l'effort sur quatre priorités : la cybersécurité, les drones et systèmes autonomes, la robotisation et le calcul quantique."
+      }
+    },
+    "4c41c197e6bf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "30e06531fa32": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "18cbe6d6a819": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 148,
+        "quote": "Partir dès 63 ans sera un droit, et chacun connaîtra à l'avance le montant de sa pension selon l'âge qu'il choisit. À 65 ans, le taux plein sera garanti à tous, quels que soient les trimestres cotisés ou validés. Ces deux âges seront les mêmes pour les salariés du privé et pour les agents publics. Ils évolueront ensuite avec l'espérance de vie, selon une formule inscrite dans la loi."
+      },
+      "indexation": {
+        "value": "taux",
+        "page": 148,
+        "quote": "Chaque année de départ avant 65 ans réduit la pension d'environ 7 %, pour la retraite de base comme pour la complémentaire. Un départ à 63 ans donne ainsi droit à 86 % de la pension, un départ à 64 ans à 93 %, un départ à 65 ans ou plus à 100 %."
+      },
+      "phasing": {
+        "value": "echeance",
+        "year": 2031,
+        "page": 148,
+        "quote": "Pour un départ en 2027, le droit actuel s'applique. Ensuite, l'écart entre la pension calculée selon l'ancien système et celle calculée selon le nouveau est plafonné, dans un sens comme dans l'autre, à 3 % en 2028, 6 % en 2029 et 12 % en 2030, avant le plein régime en 2031."
+      }
+    },
+    "5746dab62e85": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5512df2000e1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b033fae2abf0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "87d3f3c8bdd5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9a2c937727f1": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 153,
+        "quote": "Le compte est alimenté par une cotisation de 1 % du salaire, dans la limite du plafond de la Sécurité sociale, versée pour moitié par le salarié et pour moitié par l'employeur, soit 6 milliards d'euros à l'horizon 2032."
+      },
+      "phasing": null
+    },
+    "14b60a71b481": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 154,
+        "quote": "Les versements volontaires garderont l'avantage fiscal du PER, avec une déduction portée à 50 000 euros par an et un crédit d'impôt de 30 % pour les non-imposables. La participation et l'intéressement iront par défaut sur le compte individuel de retraite, et la rente sera défiscalisée à hauteur de 25 %."
+      },
+      "phasing": null
+    },
+    "75ceffd4d6ca": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 4,
+        "quote": "Je soumettrai cette révision au peuple par référendum dès la rentrée 2027. Le référendum législatif de l'été 2028 portera ainsi sur l'expulsion des étrangers condamnés, sur les quotas de visas et de titres de séjour, et sur les conditions d'accès aux prestations sociales. Si le peuple me désavoue, je partirai."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 4,
+        "quote": "Je soumettrai cette révision au peuple par référendum dès la rentrée 2027. Le référendum législatif de l'été 2028 portera ainsi sur l'expulsion des étrangers condamnés, sur les quotas de visas et de titres de séjour, et sur les conditions d'accès aux prestations sociales. Si le peuple me désavoue, je partirai."
+      }
+    },
+    "14e503e23ee1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "705d2a52fceb": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 21,
+        "quote": "Trois actes immédiats : convocation du Parlement sur la loi cadre sécurité, lancement du référendum sur la maîtrise de l'immigration, et engagement du premier budget : baisse des charges sur le travail et relance des six EPR2."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 21,
+        "quote": "Trois actes immédiats : convocation du Parlement sur la loi cadre sécurité, lancement du référendum sur la maîtrise de l'immigration, et engagement du premier budget : baisse des charges sur le travail et relance des six EPR2."
+      }
+    },
+    "ef0844750160": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "72b9607c6677": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8955feb61b5e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a2d768be5142": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a6a77b5253cc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "57e93b22d82e": {
+      "legalRoute": {
+        "value": "decret",
+        "page": 135,
+        "quote": "Supprimer le droit du sol sous toutes ses formes, préserver le droit du sang, mettre fin aux déclarations de plein droit, instaurer une procédure unique d'acquisition par décret sous l'autorité du seul ministre de l'Intérieur, et durcir les conditions (dix ans de vie en France, casier vierge, autonomie financière, assimilation vérifiée)"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "9a75042ca805": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6662596586da": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "07640b4bbcf4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "32ebb3bc90ee": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 139,
+        "quote": "Appliquer immédiatement et intégralement le règlement européen retour y compris ses clauses optionnelles, maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux, porter les moyens de la lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an, et unifier le contentieux devant le juge administratif"
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 139,
+        "quote": "Appliquer immédiatement et intégralement le règlement européen retour y compris ses clauses optionnelles, maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux, porter les moyens de la lutte contre l'immigration irrégulière de 1,6 à environ 4 milliards d'euros par an, et unifier le contentieux devant le juge administratif"
+      }
+    },
+    "6d123536f022": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "288b2dda416d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "72df382ca495": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "82ff9474cb71": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a778c11245ff": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 144,
+        "quote": "Dès les cent premiers jours, l'accord franco-algérien de 1968 et les accords dits de gestion concertée seront dénoncés ou mis en renégociation"
+      }
+    },
+    "9888a1d13a83": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5a24294a5a2f": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 146,
+        "quote": "Doubler le coût du titre de séjour, porter la taxe de naturalisation à 1000 euros, rendre payantes les demandes de réexamen de l'asile, et affecter ces recettes aux moyens de l'instruction des titres et de l'éloignement"
+      },
+      "phasing": null
+    },
+    "394681ef213d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 147,
+        "quote": "Négocier un premier centre en Afrique de l'Est pour Mayotte et un deuxième pour la Guyane dans les cent premiers jours, avec trois publics prioritaires, une gestion sous contrôle financée sur le budget de l'éloignement, puis une montée en charge vers l'Hexagone"
+      }
+    }
+  }
+}
