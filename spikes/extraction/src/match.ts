@@ -9,10 +9,29 @@ export interface Quoted {
   quote: string;
 }
 
-/** Part des mots de la citation la plus courte présents dans l'autre (0 à 1). */
+/**
+ * Mots grammaticaux ignorés par l'appariement : sans ce filtre, une citation courte
+ * (« Développer l'apprentissage. ») partage « développer » et « l » avec n'importe quelle phrase
+ * qui commence par « développer le… » et dépasse le seuil (faux appariement relevé sur horizons-2026-11).
+ */
+const STOPWORDS = new Set(
+  (
+    "a à au aux avec ce ces cet cette d dans de des du elle en et il ils l la le les leur leurs lui " +
+    "m ma mes n ne nos notre on ou où par pas pour qu que qui s sa se ses son sur t ta tes ton un une vos votre y"
+  ).split(" "),
+);
+
+/** Mots porteurs de sens d'une citation (tous les mots si elle n'est faite que de mots grammaticaux). */
+function contentTokens(text: string): string[] {
+  const all = tokens(text);
+  const content = all.filter((t) => !STOPWORDS.has(t));
+  return content.length > 0 ? content : all;
+}
+
+/** Part des mots porteurs de sens de la citation la plus courte présents dans l'autre (0 à 1). */
 export function quoteOverlap(a: string, b: string): number {
-  const ta = tokens(a);
-  const tb = tokens(b);
+  const ta = contentTokens(a);
+  const tb = contentTokens(b);
   if (ta.length === 0 || tb.length === 0) return 0;
   const [short, long] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
   const pool = new Map<string, number>();

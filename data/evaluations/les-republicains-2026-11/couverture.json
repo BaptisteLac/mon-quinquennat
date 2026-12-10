@@ -34,6 +34,10 @@
     "La gestion est confiée aux partenaires sociaux, sur le modèle de l'Agirc-Arrco, avec des gestionnaires choisis par appel d'offres.": {
       "measureId": "m-9a2c937727f1",
       "note": "La fiche reprend la gestion par les partenaires sociaux."
+    },
+    "au calcul et à l'anglais": {
+      "measureId": "m-02c8c6640114",
+      "note": "La fiche sur le primaire reprend les heures des « éducations à » rendues au français, au calcul et à l'anglais. (Ajouté le 2026-12-10 : l'ancien appariement automatique reliait cet engagement à une autre mesure.)"
     }
   }
 }

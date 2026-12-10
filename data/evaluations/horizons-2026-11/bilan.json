@@ -5,7 +5,7 @@
   "seed": 2027,
   "readOn": "2026-11-26",
   "readers": {
-    "rappel": "Claude (session Claude Code, 2026-11-26), lecture des quatre pages tirées au sort pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction",
+    "rappel": "Claude (session Claude Code, 2026-11-26), lecture des quatre pages tirées au sort pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction ; complétée le 2026-12-10 par une seconde lecture indépendante des mêmes pages (session Claude Code, même modèle), qui a relevé 7 engagements de plus. Rappel calculé sur les 155 mesures de l'extraction, avant les corrections tirées de ces lectures (4 mesures ajoutées le 2026-11-26, 5 mesures et des citations ajoutées le 2026-12-10)",
     "precision": "Claude (session Claude Code, 2026-11-26), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction"
   },
   "checks": {
@@ -23,10 +23,10 @@
     }
   },
   "recall": {
-    "k": 59,
-    "n": 63,
-    "low": 0.8478060794692326,
-    "high": 0.975034786099515,
+    "k": 61,
+    "n": 70,
+    "low": 0.7733503128681549,
+    "high": 0.9308597800875773,
     "pages": 4
   },
   "precision": {

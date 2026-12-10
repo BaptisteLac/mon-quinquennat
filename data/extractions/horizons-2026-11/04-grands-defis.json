@@ -395,6 +395,14 @@
         {
           "page": 18,
           "quote": "La modernisation de l’octroi de mer et plus de concurrence sur les transports pour faire baisser la vie chère."
+        },
+        {
+          "page": 18,
+          "quote": "Non, il veut le moderniser."
+        },
+        {
+          "page": 18,
+          "quote": "faire jouer la concurrence sur les mobilités, pour les liaisons vers l’extérieur comme pour les transports en commun"
         }
       ],
       "precision": "partielle",
@@ -420,7 +428,7 @@
       "title": "Construire une nouvelle piste d'aéroport sur Grande-Terre et un deuxième hôpital à Mayotte",
       "summary": {
         "simple": "Mayotte aurait une nouvelle piste d'aéroport sur Grande-Terre et un deuxième hôpital complet à Combani.",
-        "normal": "Nouvelle piste d'aéroport sur Grande-Terre et deuxième hôpital de plein exercice à Combani (maternité, médecine, chirurgie) ; financements de l'eau garantis jusqu'en 2032."
+        "normal": "Nouvelle piste d'aéroport sur Grande-Terre, pensée avec le port de Longoni comme une plateforme logistique régionale, et deuxième hôpital de plein exercice à Combani (maternité, médecine, chirurgie) ; financements de l'eau garantis jusqu'en 2032."
       },
       "sources": [
         {
@@ -430,6 +438,14 @@
         {
           "page": 18,
           "quote": "Édouard Philippe veut d’abord garantir dans la durée, jusqu’en 2032, les financements de l’eau à Mayotte"
+        },
+        {
+          "page": 18,
+          "quote": "Édouard Philippe veut un deuxième hôpital de plein exercice à Combani, et non une simple extension du centre hospitalier de Mayotte : avec une maternité, des services de médecine et de chirurgie et les plateaux techniques nécessaires."
+        },
+        {
+          "page": 18,
+          "quote": "Il veut penser ce futur aéroport et le port de Longoni comme un seul projet : une plateforme logistique régionale pour développer le fret, les exportations et l’emploi."
         }
       ],
       "precision": "partielle",
@@ -466,6 +482,10 @@
         {
           "page": 18,
           "quote": "Un centre de retour français en Afrique de l’Est pour éloigner les étrangers en situation irrégulière à Mayotte."
+        },
+        {
+          "page": 18,
+          "quote": "Il demandera aussi que Frontex, l’agence européenne de garde-frontières aujourd’hui absente de Mayotte, aide à accélérer ces retours."
         }
       ],
       "precision": "partielle",
@@ -482,6 +502,14 @@
         {
           "page": 18,
           "quote": "Le SMIC mahorais atteint 87,5 % du niveau national : il veut accélérer la convergence jusqu’à l’égalité, de façon maîtrisée et financée"
+        },
+        {
+          "page": 18,
+          "quote": "Avec Édouard Philippe, le SMIC et les retraites de Mayotte rejoindront-ils ceux de l’Hexagone ? Oui, c’est l’objectif."
+        },
+        {
+          "page": 18,
+          "quote": "en accompagnant les petites entreprises qui craignent la hausse du coût du travail"
         }
       ],
       "precision": "partielle",
@@ -492,12 +520,16 @@
       "title": "Voter une loi de programmation économique pour les outre-mer",
       "summary": {
         "simple": "Une loi de programmation soutiendrait l'apprentissage, l'emploi et l'attractivité des outre-mer.",
-        "normal": "Loi de programmation économique pour les outre-mer (apprentissage, lutte contre le chômage, attractivité) ; adaptation de l'agriculture, protection des mangroves et des coraux, conférence régionale sur les sargasses."
+        "normal": "Loi de programmation économique pour les outre-mer, pour encourager l'apprentissage, la lutte contre le chômage et l'attractivité économique des territoires."
       },
       "sources": [
         {
           "page": 18,
           "quote": "Édouard Philippe veut une loi de programmation économique pour les outre-mer"
+        },
+        {
+          "page": 18,
+          "quote": "pour encourager l’apprentissage, la lutte contre le chômage et l’attractivité économique des territoires"
         }
       ],
       "precision": "floue",
@@ -549,6 +581,74 @@
         }
       ],
       "precision": "partielle",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Aider les outre-mer à adapter leur agriculture au changement climatique",
+      "summary": {
+        "simple": "Les agriculteurs des outre-mer seraient aidés à s'adapter au changement climatique, notamment pour stocker l'eau.",
+        "normal": "Aide aux territoires ultramarins pour adapter leur agriculture au changement climatique : stockage de l'eau, diffusion des nouvelles technologies pour tous les producteurs."
+      },
+      "sources": [
+        {
+          "page": 18,
+          "quote": "Il veut aider les territoires ultramarins à adapter leur agriculture au changement climatique, en favorisant le stockage de l’eau et la diffusion des nouvelles technologies pour tous les producteurs"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Intégrer les outre-mer dans leur région par des accords universitaires et économiques",
+      "summary": {
+        "simple": "Les outre-mer passeraient des accords universitaires et économiques avec les pays voisins.",
+        "normal": "Intégration des territoires ultramarins dans leur environnement régional par des accords universitaires et économiques, pour en faire des hubs régionaux."
+      },
+      "sources": [
+        {
+          "page": 18,
+          "quote": "faciliter leur intégration dans leur environnement régional, par des accords universitaires et économiques, pour en faire des hubs régionaux d’excellence"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "environnement",
+      "title": "Protéger l'environnement outre-mer : sargasses, mangroves, coraux, énergies renouvelables",
+      "summary": {
+        "simple": "Outre-mer, une conférence sur les sargasses serait relancée, les mangroves et les coraux protégés, et les énergies renouvelables développées.",
+        "normal": "Conférence régionale sur les sargasses relancée aux Antilles, plan de protection des mangroves et des coraux, développement des énergies renouvelables et de l'économie bleue."
+      },
+      "sources": [
+        {
+          "page": 18,
+          "quote": "Il veut enfin protéger l’environnement en outre-mer : relancer une conférence régionale sur les sargasses dans les Antilles, lancer un plan de protection des mangroves et des coraux, et développer les énergies renouvelables et l’économie bleue."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "transport",
+      "title": "Développer le train à La Réunion et en Guyane",
+      "summary": {
+        "simple": "Des projets de train seraient repensés et développés à La Réunion et en Guyane ; le financement n'est pas encore fixé.",
+        "normal": "Développement du ferroviaire à La Réunion et en Guyane en repensant les projets ; pas d'engagement sur le financement, notamment par la dotation ferroviaire nationale."
+      },
+      "sources": [
+        {
+          "page": 18,
+          "quote": "Édouard Philippe est convaincu qu’il est dans l’intérêt général de développer le ferroviaire à La Réunion et en Guyane, en repensant les projets."
+        },
+        {
+          "page": 18,
+          "quote": "Il ne s’engage pas encore sur la manière de le financer, notamment par la dotation ferroviaire nationale."
+        }
+      ],
+      "precision": "floue",
       "legalPath": "inconnu"
     }
   ]
