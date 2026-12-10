@@ -1,0 +1,272 @@
+{
+  "corpus": "renaissance-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction. Rappel et précision calculés sur les 176 mesures de l'extraction, avant les corrections tirées de ces lectures (4 mesures ajoutées depuis la page « Dette écologique » et date d'effet du droit à la climatisation corrigée, le 2026-12-10)",
+  "date": "2026-12-10",
+  "consigne": "Relever, page par page, chaque engagement de politique publique (ce que le candidat ferait ou ferait faire une fois élu), avec sa citation exacte. Exclus : constats, chiffres de diagnostic, rappels historiques, chiffrages de financement, slogans sans action identifiable, listes « Autres mesures » et « Dans les actualités » (renvois vers d'autres pages). Un engagement qui regroupe plusieurs actions séparables est découpé. La page « Dette écologique » est une page de chantier : ses orientations formulées comme des engagements (« nous devons… », « Je veux une France… ») sont relevées.",
+  "pages": [
+    {
+      "documentId": "renaissance-2026-12-programme-dette-ecologique",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "nous devons tripler notre rythme annuel de réduction des émissions entre maintenant et 2030 : passer de 1,8 % à 5 % par an",
+          "description": "nous devons tripler notre rythme annuel de réduction des émissions entre maintenant et 2030 : passer de 1,8 % à 5 % par an"
+        },
+        {
+          "quote": "En sortant notamment de notre dépendance aux énergies fossiles.",
+          "description": "En sortant notamment de notre dépendance aux énergies fossiles."
+        },
+        {
+          "quote": "une rénovation thermique massive pour que chaque foyer soit protégé des canicules comme du froid",
+          "description": "une rénovation thermique massive pour que chaque foyer soit protégé des canicules comme du froid"
+        },
+        {
+          "quote": "l’électrique développé massivement et accessible à tous",
+          "description": "l’électrique développé massivement et accessible à tous"
+        },
+        {
+          "quote": "une industrie décarbonée qui crée les emplois de demain sur notre territoire",
+          "description": "une industrie décarbonée qui crée les emplois de demain sur notre territoire"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-contrat-entreprise-lyceen-professionnel",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Dès l'entrée en première, chaque lycéen en enseignement professionnel signera un contrat avec une entreprise partenaire. Ce contrat lui garantira, dès l'obtention de son diplôme, une proposition d'emploi, une alternance ou une poursuite d'études supérieures.",
+          "description": "Dès l'entrée en première, chaque lycéen en enseignement professionnel signera un contrat avec une entreprise partenaire. Ce contrat lui garantira, dès l'obtention de son diplôme, une proposition d'emploi, une alternance ou une poursuite d'études supérieures."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-vingt-millions-salaries-ia",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA d'ici 2030",
+          "description": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA d'ici 2030"
+        },
+        {
+          "quote": "un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises",
+          "description": "un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises"
+        },
+        {
+          "quote": "une révision en profondeur de l'AI Act européen",
+          "description": "une révision en profondeur de l'AI Act européen"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-fonds-investissement-defense",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut créer des fonds pour investir dans les entreprises de la défense.",
+          "description": "Gabriel Attal veut créer des fonds pour investir dans les entreprises de la défense."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-faciliter-donations",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut faciliter les donations du vivant, notamment en direction des petits-enfants, des petits-neveux et des petites-nièces.",
+          "description": "Gabriel Attal veut faciliter les donations du vivant, notamment en direction des petits-enfants, des petits-neveux et des petites-nièces."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-deficit-sous-trois-pour-cent",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032",
+          "description": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032"
+        },
+        {
+          "quote": "un frein d’urgence de 20 milliards d’euros d’économies dès 2027",
+          "description": "un frein d’urgence de 20 milliards d’euros d’économies dès 2027"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-assurance-chomage-cinq-milliards",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies.",
+          "description": "Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies."
+        },
+        {
+          "quote": "elles doivent servir à diminuer les cotisations qui pèsent sur le travail, pour rapprocher le salaire net du salaire brut",
+          "description": "elles doivent servir à diminuer les cotisations qui pèsent sur le travail, pour rapprocher le salaire net du salaire brut"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-regle-d-or-constitution",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut inscrire une règle d'or d'équilibre budgétaire dans la Constitution. Il la soumettra aux Français par référendum",
+          "description": "Gabriel Attal veut inscrire une règle d'or d'équilibre budgétaire dans la Constitution. Il la soumettra aux Français par référendum"
+        },
+        {
+          "quote": "Dès les premières semaines du quinquennat, une loi de finances rectificative doit engager le redressement des comptes.",
+          "description": "Dès les premières semaines du quinquennat, une loi de finances rectificative doit engager le redressement des comptes."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-parquet-national-pedocriminalite",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut créer un parquet national de lutte contre la pédocriminalité, sur le modèle du Parquet national antiterroriste.",
+          "description": "Gabriel Attal veut créer un parquet national de lutte contre la pédocriminalité, sur le modèle du Parquet national antiterroriste."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-renseignement-ofmin",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN).",
+          "description": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN)."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-mesures-former-200000-professionnels-petite-enfance",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut former 200 000 professionnels de la petite enfance d'ici 2030.",
+          "description": "Gabriel Attal veut former 200 000 professionnels de la petite enfance d'ici 2030."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-preference-travail-constitution",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail ».",
+          "description": "Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail »."
+        },
+        {
+          "quote": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle",
+          "description": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-mesures-schengen-aucune-regularisation-massive-seul",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.",
+          "description": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-bouclier-tarifaire-eau",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal propose un bouclier tarifaire qui garantit aux familles un prix bas sur l'eau du quotidien",
+          "description": "Gabriel Attal propose un bouclier tarifaire qui garantit aux familles un prix bas sur l'eau du quotidien"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-premiere-economie-circulaire",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut faire de la France la première économie circulaire au monde, avec un objectif : couvrir à terme 30 % des besoins grâce à la réutilisation et au recyclage.",
+          "description": "Gabriel Attal veut faire de la France la première économie circulaire au monde, avec un objectif : couvrir à terme 30 % des besoins grâce à la réutilisation et au recyclage."
+        },
+        {
+          "quote": "Gabriel Attal propose donc de créer une véritable filière européenne de recyclage des métaux critiques, mais également de raffinage des terres rares.",
+          "description": "Gabriel Attal propose donc de créer une véritable filière européenne de recyclage des métaux critiques, mais également de raffinage des terres rares."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-nominations-hautes-fonctions",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut réformer les règles de nomination aux plus hautes fonctions de l'État pour restaurer la confiance.",
+          "description": "Gabriel Attal veut réformer les règles de nomination aux plus hautes fonctions de l'État pour restaurer la confiance."
+        },
+        {
+          "quote": "les responsables placés à la tête des administrations recevront un mandat clair, appliquer le programme choisi par les Français",
+          "description": "les responsables placés à la tête des administrations recevront un mandat clair, appliquer le programme choisi par les Français"
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-reforme-institutionnelle-referendum",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut soumettre au vote des Français une réforme institutionnelle qu'il présente comme la plus importante depuis 1958.",
+          "description": "Gabriel Attal veut soumettre au vote des Français une réforme institutionnelle qu'il présente comme la plus importante depuis 1958."
+        },
+        {
+          "quote": "Elle inscrit dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets.",
+          "description": "Elle inscrit dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets."
+        },
+        {
+          "quote": "Elle limite à dix-huit mois les recours administratifs.",
+          "description": "Elle limite à dix-huit mois les recours administratifs."
+        },
+        {
+          "quote": "Elle crée une nouvelle organisation territoriale qui renforce le pouvoir des maires.",
+          "description": "Elle crée une nouvelle organisation territoriale qui renforce le pouvoir des maires."
+        },
+        {
+          "quote": "Elle rend le pouvoir aux Français avec une consultation par référendum chaque année.",
+          "description": "Elle rend le pouvoir aux Français avec une consultation par référendum chaque année."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-saisir-avoirs-russes-geles",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal défend la saisie des avoirs russes gelés, pour que la Russie paie elle-même le coût de la guerre qu'elle mène. Cet argent financera le soutien à l'Ukraine et sa reconstruction.",
+          "description": "Gabriel Attal défend la saisie des avoirs russes gelés, pour que la Russie paie elle-même le coût de la guerre qu'elle mène. Cet argent financera le soutien à l'Ukraine et sa reconstruction."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-plafond-dix-huit-mois-procedures",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Un projet ne pourra plus faire l'objet que d'un seul recours, portant sur sa globalité et la décision deviendra définitive au bout de dix-huit mois au maximum.",
+          "description": "Un projet ne pourra plus faire l'objet que d'un seul recours, portant sur sa globalité et la décision deviendra définitive au bout de dix-huit mois au maximum."
+        }
+      ]
+    },
+    {
+      "documentId": "renaissance-2026-12-programme-mesures-delai-deux-mois-porteurs-projets",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets. En l'absence de réponse, le silence vaudra accord.",
+          "description": "Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets. En l'absence de réponse, le silence vaudra accord."
+        }
+      ]
+    }
+  ]
+}

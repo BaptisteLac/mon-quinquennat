@@ -1,0 +1,381 @@
+{
+ "measures": [
+  {
+   "theme": "institutions",
+   "title": "Supprimer un échelon de collectivité territoriale et les doublons administratifs",
+   "summary": {
+    "simple": "Un échelon de collectivité serait supprimé, ainsi que les compétences exercées en double.",
+    "normal": "« Big bang territorial » : suppression d'un échelon de collectivité territoriale et des doublons administratifs, et rôle du maire renforcé ; la réforme s'inscrit dans la réforme institutionnelle soumise au vote des Français."
+   },
+   "sources": [
+    {
+     "page": 76,
+     "quote": "Supprimer un échelon de collectivité pour lutter contre les doublons administratifs"
+    },
+    {
+     "page": 76,
+     "quote": "Un échelon de collectivité en moins et la fin des compétences exercées en double, principale source de surcoûts administratifs."
+    },
+    {
+     "page": 76,
+     "quote": "Gabriel Attal veut engager un véritable big bang territorial : supprimer un échelon de collectivité territoriale et faire disparaître définitivement les doublons administratifs."
+    },
+    {
+     "page": 76,
+     "quote": "La nouvelle organisation renforce le rôle du maire, l'élu le plus proche du quotidien des Français. Elle s'inscrit dans la réforme institutionnelle soumise au vote des Français"
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "fiscalite",
+   "title": "Aucune hausse d'impôts pendant les cinq ans du mandat",
+   "summary": {
+    "simple": "Aucun impôt n'augmenterait pendant le mandat ; plusieurs taxes décidées depuis la dissolution seraient supprimées.",
+    "normal": "Aucune hausse d'impôt pendant le quinquennat malgré 150 milliards d'euros d'économies ; retour sur plusieurs taxes décidées depuis la dissolution, poursuite de la baisse des impôts de production ; droits de succession et fiscalité de l'assurance-vie inchangés."
+   },
+   "sources": [
+    {
+     "page": 77,
+     "quote": "Aucune hausse d'impôts pendant 5 ans"
+    },
+    {
+     "page": 77,
+     "quote": "Aucune hausse d'impôts pendant les cinq ans du mandat : le redressement passe par les économies, pas par les impôts."
+    },
+    {
+     "page": 77,
+     "quote": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat, alors qu'il propose 150 milliards d'euros d'économies. Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution et poursuivre la baisse des impôts de production. Les droits de succession et la fiscalité de l'assurance-vie n'augmenteront pas non plus."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Supprimer 100 000 postes dans l'État et les collectivités, sans licenciement",
+   "summary": {
+    "simple": "L'État et les collectivités compteraient 100 000 postes de moins, par départs volontaires et non-remplacement.",
+    "normal": "Suppression de 100 000 postes dans l'État et les collectivités sans licenciement : départs volontaires avec prime de départ et non-remplacement d'une partie des départs à la retraite, recours massif à l'IA ; Éducation nationale, Armées, Justice et Intérieur épargnés."
+   },
+   "sources": [
+    {
+     "page": 78,
+     "quote": "Cent mille postes en moins dans l'État et les collectivités"
+    },
+    {
+     "page": 78,
+     "quote": "Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement."
+    },
+    {
+     "page": 78,
+     "quote": "Gabriel Attal propose de supprimer 100 000 postes dans l'État et les collectivités, sans aucun licenciement : la baisse passe par un plan de départs volontaires accompagné d'une prime de départ, combiné au non-remplacement d'une partie des fonctionnaires qui partent à la retraite."
+    },
+    {
+     "page": 78,
+     "quote": "Quatre ministères sont entièrement épargnés : l'Éducation nationale, les Armées, la Justice et l'Intérieur."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances",
+   "effects": [
+    {
+     "ticketLine": "salaire_net",
+     "section": "portefeuille",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "fonctionnaire"
+     },
+     "sentence": {
+      "simple": "L'État et les collectivités supprimeraient 100 000 postes par départs volontaires avec prime et non-remplacement, sans licenciement.",
+      "normal": "100 000 postes en moins dans l'État et les collectivités par départs volontaires avec prime et non-remplacement, sans licenciement ; Éducation nationale, Armées, Justice et Intérieur épargnés."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Ramener le déficit public sous 3 % du PIB avant 2032 avec 150 milliards d'euros d'économies",
+   "summary": {
+    "simple": "Le déficit public passerait sous 3 % du PIB avant 2032, grâce à 150 milliards d'euros d'économies.",
+    "normal": "Déficit public sous 3 % du PIB avant 2032 : 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales, avec un frein d'urgence de 20 milliards d'euros d'économies dès 2027."
+   },
+   "sources": [
+    {
+     "page": 79,
+     "quote": "Ramener le déficit sous 3% avant 2032"
+    },
+    {
+     "page": 79,
+     "quote": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032, première étape avant l'équilibre."
+    },
+    {
+     "page": 79,
+     "quote": "Repasser sous les 3 % avant 2032 exige 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales."
+    },
+    {
+     "page": 79,
+     "quote": "avec un frein d’urgence de 20 milliards d’euros d’économies dès 2027"
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Ramener la Sécurité sociale à l'équilibre en 2032",
+   "summary": {
+    "simple": "Les comptes de la Sécurité sociale seraient à l'équilibre en 2032.",
+    "normal": "Équilibre strict de la Sécurité sociale en 2032 ; maîtrise des dépenses sociales par une année blanche, une réforme de l'assurance chômage, une nouvelle réforme des retraites et un plan contre la dérive des arrêts maladie."
+   },
+   "sources": [
+    {
+     "page": 80,
+     "quote": "Équilibrer les comptes de la Sécurité sociale"
+    },
+    {
+     "page": 80,
+     "quote": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat."
+    },
+    {
+     "page": 80,
+     "quote": "Gabriel Attal fixe aux comptes sociaux une échéance plus rapprochée que ceux de l'État : l'équilibre strict de la Sécurité sociale en 2032"
+    },
+    {
+     "page": 80,
+     "quote": "année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites, plan d'action contre la dérive des arrêts maladie."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "travail",
+   "title": "Réformer l'assurance chômage dès le début du mandat pour 5 milliards d'euros d'économies",
+   "summary": {
+    "simple": "L'assurance chômage serait réformée pour économiser 5 milliards d'euros, rendus en baisse de cotisations.",
+    "normal": "Reprise dès le début du mandat de la réforme de l'assurance chômage interrompue par la dissolution : 5 milliards d'euros d'économies, au moins 100 000 emplois visés, économies affectées à la baisse des cotisations sur le travail ; le contenu des règles n'est pas détaillé."
+   },
+   "sources": [
+    {
+     "page": 81,
+     "quote": "Réformer l'assurance chômage et réaliser cinq milliards d'économies"
+    },
+    {
+     "page": 81,
+     "quote": "Une réforme de l'assurance chômage qui remet les Français dans l’emploi et dégage cinq milliards d'euros d'économies."
+    },
+    {
+     "page": 81,
+     "quote": "Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies. Elle doit permettre de créer au moins 100 000 emplois. Ces économies ne restent pas dans les caisses : elles doivent servir à diminuer les cotisations qui pèsent sur le travail, pour rapprocher le salaire net du salaire brut."
+    },
+    {
+     "page": 81,
+     "quote": "La réforme de l'assurance chômage engagée par Gabriel Attal lorsqu'il était Premier ministre n’a jamais été mise en oeuvre, interrompue par la dissolution."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "decret",
+   "schedule": {
+    "effectiveDate": "2027-05-14",
+    "dateOrigin": "estimee",
+    "estimationRule": "Annoncée « dès le début du mandat » : début du mandat retenu, le 14 mai 2027."
+   }
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Sanctuariser les budgets et les effectifs de l'Éducation, des Armées, de la Justice et de l'Intérieur",
+   "summary": {
+    "simple": "L'Éducation, les Armées, la Justice et l'Intérieur seraient épargnés par les économies.",
+    "normal": "Éducation nationale, Armées, Justice et Intérieur exclus de la baisse des effectifs et budgets sanctuarisés."
+   },
+   "sources": [
+    {
+     "page": 82,
+     "quote": "Sanctuariser les budgets et les effectifs du régalien et de l’éducation"
+    },
+    {
+     "page": 82,
+     "quote": "Exclure l'Éducation, les Armées, la Justice et l'Intérieur de l'effort d'économies et sanctuariser leurs budgets."
+    },
+    {
+     "page": 82,
+     "quote": "Gabriel Attal veut exclure quatre ministères de la baisse des effectifs demandée au reste de l'État : l'Éducation nationale, les Armées, la Justice et l'Intérieur."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Atteindre zéro déficit public en 2037, avec une loi de finances rectificative dès les premières semaines",
+   "summary": {
+    "simple": "Les comptes publics seraient à l'équilibre en 2037 ; un budget rectificatif serait présenté dès les premières semaines.",
+    "normal": "Équilibre de l'ensemble des comptes publics en 2037 ; loi de finances rectificative soumise au Parlement dans les toutes premières semaines ; loi de programmation sur dix ans."
+   },
+   "sources": [
+    {
+     "page": 83,
+     "quote": "Zéro déficit public en 2037"
+    },
+    {
+     "page": 83,
+     "quote": "Atteindre l'équilibre des comptes publics en dix ans, en 2037."
+    },
+    {
+     "page": 83,
+     "quote": "La trajectoire commence dès le début du quinquennat : une loi de finances rectificative doit être soumise au Parlement dans les toutes premières semaines."
+    },
+    {
+     "page": 83,
+     "quote": "Une loi de programmation sur dix ans donne aux ménages et aux entreprises la visibilité sur toute la durée de l'effort."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances",
+   "schedule": {
+    "effectiveDate": "2027-05-14",
+    "dateOrigin": "estimee",
+    "estimationRule": "Annoncée « dès le début du quinquennat » (loi de finances rectificative dans les premières semaines) : début du mandat retenu, le 14 mai 2027."
+   }
+  },
+  {
+   "theme": "prestations",
+   "title": "Année blanche en 2028, avec les petites retraites protégées",
+   "summary": {
+    "simple": "En 2028, une « année blanche » serait appliquée, les petites retraites étant protégées.",
+    "normal": "Parmi les économies sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées ; le contenu de l'année blanche et le seuil des petites retraites ne sont pas précisés."
+   },
+   "sources": [
+    {
+     "page": 83,
+     "quote": "L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées, réforme de l'assurance chômage, nouvelle réforme des retraites, plan contre la dérive des arrêts maladie."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances",
+   "schedule": {
+    "effectiveDate": "2028-01-01",
+    "dateOrigin": "annoncee",
+    "estimationRule": null
+   },
+   "effects": [
+    {
+     "ticketLine": "pension",
+     "section": "portefeuille",
+     "appliesTo": {
+      "field": "situationPro",
+      "op": "eq",
+      "value": "retraite"
+     },
+     "sentence": {
+      "simple": "En 2028, une « année blanche » est annoncée, les petites retraites étant protégées ; son effet sur ta pension n'est pas détaillé.",
+      "normal": "Année blanche en 2028 avec les petites retraites protégées ; le programme ne précise ni les prestations concernées ni le seuil des petites retraites : non calculé."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "institutions",
+   "title": "Inscrire une règle d'or budgétaire dans la Constitution par référendum",
+   "summary": {
+    "simple": "Une règle d'équilibre du budget serait inscrite dans la Constitution, après un référendum.",
+    "normal": "Règle d'or d'équilibre budgétaire inscrite dans la Constitution et soumise aux Français par référendum."
+   },
+   "sources": [
+    {
+     "page": 84,
+     "quote": "Inscrire une règle d'or budgétaire dans la Constitution"
+    },
+    {
+     "page": 84,
+     "quote": "Une règle d'or budgétaire inscrite dans la Constitution par référendum, pour qu'aucune majorité ne puisse s'affranchir de la trajectoire du budget."
+    },
+    {
+     "page": 84,
+     "quote": "Gabriel Attal veut inscrire une règle d'or d'équilibre budgétaire dans la Constitution. Il la soumettra aux Français par référendum"
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "referendum"
+  },
+  {
+   "theme": "institutions",
+   "title": "Faire démissionner un ministre qui ne tient pas son budget et le gouvernement après trois ans de dérive",
+   "summary": {
+    "simple": "Un ministre qui dépasse son budget quitterait ses fonctions ; après trois ans de dérive, le gouvernement démissionnerait.",
+    "normal": "Un ministre ou un directeur d'administration centrale qui ne tient pas son enveloppe quitte ses fonctions ; si la trajectoire budgétaire dérive trois années consécutives hors crise majeure, le Premier ministre et son gouvernement présentent leur démission."
+   },
+   "sources": [
+    {
+     "page": 85,
+     "quote": "Instaurer une responsabilité budgétaire du gouvernement et de l’administration"
+    },
+    {
+     "page": 85,
+     "quote": "Un Ministre ou un directeur d'administration qui ne tient pas son budget doit quitter ses fonctions et un gouvernement qui laisse dériver les comptes trois ans de suite doit démissionner."
+    },
+    {
+     "page": 85,
+     "quote": "si la trajectoire budgétaire dérive pendant trois années consécutives hors période de crise majeure, le Premier ministre et son gouvernement doivent présenter automatiquement leur démission."
+    },
+    {
+     "page": 85,
+     "quote": "Un Ministre ou un directeur d'administration centrale incapable de tenir l'enveloppe qui lui est allouée doit quitter immédiatement ses fonctions."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "fiscalite",
+   "title": "Ne pas augmenter la fiscalité sur l'héritage pendant le mandat",
+   "summary": {
+    "simple": "Les droits de succession n'augmenteraient pas pendant le mandat.",
+    "normal": "Engagement à ne pas augmenter la fiscalité sur l'héritage pendant le mandat."
+   },
+   "sources": [
+    {
+     "page": 86,
+     "quote": "Aucune hausse d'impôt sur l'héritage"
+    },
+    {
+     "page": 86,
+     "quote": "Ne pas augmenter la fiscalité sur l'héritage pendant le mandat."
+    },
+    {
+     "page": 86,
+     "quote": "Gabriel Attal s'engage à ne pas augmenter la fiscalité sur l'héritage."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "loi_de_finances"
+  },
+  {
+   "theme": "finances_publiques",
+   "title": "Ne pas ponctionner l'épargne des ménages pour rembourser la dette",
+   "summary": {
+    "simple": "L'épargne des Français ne serait pas utilisée pour rembourser la dette.",
+    "normal": "Aucune ponction sur l'épargne des ménages pour rembourser la dette ; redressement par 150 milliards d'euros d'économies d'ici 2032 sur l'État, les retraites, l'assurance chômage, les arrêts maladie et les collectivités."
+   },
+   "sources": [
+    {
+     "page": 87,
+     "quote": "Préserver l’épargne des Français de la dette"
+    },
+    {
+     "page": 87,
+     "quote": "Aucune ponction sur l'épargne des ménages pour rembourser la dette : le redressement passe par la baisse des dépenses."
+    },
+    {
+     "page": 87,
+     "quote": "Le redressement passe par la réduction des dépenses : 150 milliards d'euros d'économies d'ici 2032, sur le fonctionnement de l'État sur les retraites, l'assurance chômage, les arrêts maladie et les indemnités journalières, mais aussi des collectivités."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  }
+ ]
+}

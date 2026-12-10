@@ -31,6 +31,10 @@ describe("baisse de cotisations", () => {
     expect(baisseCotisationsSalaire([4380], { gainAnnuelReference: 500 }, 2190).low).toBeCloseTo(83.33, 2);
     expect(baisseCotisationsSalaire([0], { gainAnnuelReference: 500 }, 2190)).toEqual({ low: 0, high: 0 });
   });
+  it("accepte un gain annoncé par mois au salaire de référence (« 250 € nets de plus par mois » au médian)", () => {
+    expect(baisseCotisationsSalaire([2190], { gainMensuelReference: 250 }, 2190)).toEqual({ low: 250, high: 250 });
+    expect(baisseCotisationsSalaire([1095], { gainMensuelReference: 250 }, 2190)).toEqual({ low: 125, high: 125 });
+  });
   it("reprend une fourchette annoncée sans salaire de référence, par salarié", () => {
     expect(baisseCotisationsSalaire([1800, 1500], { gainMensuelBas: 250, gainMensuelHaut: 400 }, null)).toEqual({ low: 500, high: 800 });
   });

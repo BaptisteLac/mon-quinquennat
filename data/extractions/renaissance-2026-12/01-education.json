@@ -1,0 +1,1034 @@
+{
+ "measures": [
+  {
+   "theme": "education",
+   "title": "Plan Voltaire : trente minutes d'esprit critique par jour à l'école",
+   "summary": {
+    "simple": "Chaque jour, les élèves auraient trente minutes consacrées à l'esprit critique.",
+    "normal": "Rituel scolaire quotidien de trente minutes consacré à l'esprit critique, au décryptage de l'information et à l'argumentation, dès le plus jeune âge."
+   },
+   "sources": [
+    {
+     "page": 13,
+     "quote": "Plan Voltaire : trente minutes d'esprit critique par jour"
+    },
+    {
+     "page": 13,
+     "quote": "Trente minutes consacrées chaque jour à l'esprit critique, au décryptage de l'information et à l'argumentation, dès le plus jeune âge."
+    },
+    {
+     "page": 13,
+     "quote": "Il propose un « plan Voltaire » : chaque jour, un rituel scolaire de trente minutes consacrées au développement de l'esprit critique."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "subMeasures": [
+    {
+     "text": "Trois exercices principaux : prendre du recul sur l'actualité, remonter aux sources, argumenter son opinion",
+     "source": {
+      "page": 13,
+      "quote": "Trois exercices y tiennent la place principale : prendre du recul sur l'actualité, remonter aux sources, argumenter son opinion de manière critique."
+     }
+    }
+   ],
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Tes enfants auraient chaque jour trente minutes d'exercices d'esprit critique à l'école.",
+      "normal": "Rituel quotidien de trente minutes : prendre du recul sur l'actualité, remonter aux sources, argumenter."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Garantir le remplacement des enseignants absents par l'autonomie des établissements",
+   "summary": {
+    "simple": "Les établissements organiseraient eux-mêmes le remplacement des professeurs absents.",
+    "normal": "Garantie de remplacement des professeurs absents : au collège et au lycée, le chef d'établissement organise les remplacements de courte durée avec les professeurs, puis cette autonomie est étendue au primaire ; des postes de remplaçants sont recréés."
+   },
+   "sources": [
+    {
+     "page": 14,
+     "quote": "Garantir le remplacement des enseignants absents"
+    },
+    {
+     "page": 14,
+     "quote": "Garantir le remplacement des professeurs absents en donnant aux établissements l'autonomie d'organiser eux-mêmes la continuité des cours."
+    },
+    {
+     "page": 14,
+     "quote": "Au collège et au lycée, le chef d'établissement construit une organisation qui garantit les remplacements de courte durée, avec la participation des professeurs. Il veut ensuite étendre cette autonomie au primaire."
+    },
+    {
+     "page": 14,
+     "quote": "Gabriel Attal veut les consacrer à réduire le nombre d’élèves par classe et à recréer des postes de remplaçants."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Les absences courtes des professeurs de tes enfants seraient remplacées par l'établissement.",
+      "normal": "Remplacement des absences courtes organisé par chaque établissement, au collège et au lycée puis au primaire."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Généraliser la méthode de Singapour en mathématiques",
+   "summary": {
+    "simple": "Les mathématiques seraient enseignées partout avec la méthode de Singapour.",
+    "normal": "Généralisation de la méthode de Singapour (du concret à l'abstrait) à l'enseignement des mathématiques."
+   },
+   "sources": [
+    {
+     "page": 15,
+     "quote": "Généraliser la méthode de Singapour en mathématiques"
+    },
+    {
+     "page": 15,
+     "quote": "Généraliser à l'enseignement des mathématiques la méthode de Singapour, qui fait passer l'élève du concret à l'abstrait."
+    },
+    {
+     "page": 15,
+     "quote": "L'élève manipule d'abord des objets concrets, représente ensuite le problème par un schéma, souvent sous forme de barres, avant de passer à l'écriture des nombres et des opérations."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Tes enfants apprendraient les mathématiques avec la méthode de Singapour.",
+      "normal": "Méthode de Singapour généralisée : objets concrets, puis schémas, puis nombres et opérations."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Rétablir le redoublement comme décision pédagogique ordinaire",
+   "summary": {
+    "simple": "Le redoublement redeviendrait une décision ordinaire pour un élève qui n'a pas les acquis.",
+    "normal": "Le redoublement redevient une décision pédagogique ordinaire, avec davantage de cordes de rappel, notamment en CP."
+   },
+   "sources": [
+    {
+     "page": 16,
+     "quote": "Rétablir le redoublement"
+    },
+    {
+     "page": 16,
+     "quote": "Le redoublement doit redevenir une décision pédagogique ordinaire, là où le passage automatique laisse des élèves avancer sans les acquis."
+    },
+    {
+     "page": 16,
+     "quote": "Il veut aller plus loin, avec davantage de cordes de rappel, notamment en CP, là où se jouent la lecture et le calcul."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Un enfant sans les bases pourrait redoubler, notamment en CP.",
+      "normal": "Redoublement rétabli comme décision pédagogique ordinaire, avec des cordes de rappel notamment en CP."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Créer un barème national des sanctions scolaires",
+   "summary": {
+    "simple": "Une même faute entraînerait la même sanction dans tous les établissements.",
+    "normal": "Barème national fixant la sanction applicable à chaque manquement, le même d'un établissement à l'autre."
+   },
+   "sources": [
+    {
+     "page": 17,
+     "quote": "Un barème national des sanctions scolaires"
+    },
+    {
+     "page": 17,
+     "quote": "Un barème national pour fixer la sanction applicable à chaque manquement, pour que la même faute n'ait pas des suites opposées d'un établissement à l'autre."
+    },
+    {
+     "page": 17,
+     "quote": "La sanction ne repose plus sur une décision individuelle : elle applique un cadre national clair, le même d'un établissement à l'autre, le même pour tous, connu des équipes pédagogiques comme des familles."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Les sanctions à l'école de tes enfants suivraient un barème national.",
+      "normal": "Barème national des sanctions scolaires, connu des équipes et des familles."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Créer un conseil de discipline dès l'école primaire",
+   "summary": {
+    "simple": "L'école primaire aurait un conseil de discipline pour les comportements les plus graves.",
+    "normal": "Conseil de discipline étendu à l'école primaire (aujourd'hui réservé au collège et au lycée), devant l'élève et sa famille."
+   },
+   "sources": [
+    {
+     "page": 18,
+     "quote": "Un conseil de discipline dès l'école primaire"
+    },
+    {
+     "page": 18,
+     "quote": "Un conseil de discipline dès l'école primaire, pour que les comportements les plus graves soient sanctionnés devant l'élève et sa famille."
+    },
+    {
+     "page": 18,
+     "quote": "Gabriel Attal propose de créer un conseil de discipline dès l'école primaire, alors qu'il est aujourd'hui réservé au collège et au lycée."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10"
+      ]
+     },
+     "sentence": {
+      "simple": "Un conseil de discipline existerait dès l'école primaire.",
+      "normal": "Conseil de discipline à l'école primaire pour les comportements les plus graves, devant l'élève et sa famille."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Augmenter les enseignants de 200 € nets par mois dès 2027, jusqu'à 500 € en milieu de carrière",
+   "summary": {
+    "simple": "Les enseignants gagneraient 200 € nets de plus par mois dès 2027, jusqu'à 500 € en milieu de carrière.",
+    "normal": "Revalorisation de 200 € nets par mois pour les professeurs dès la rentrée 2027, atteignant 500 € nets par mois en milieu de carrière, financée notamment par des économies sur les dépenses sociales."
+   },
+   "sources": [
+    {
+     "page": 20,
+     "quote": "200 à 500 euros nets de plus par mois pour les enseignants"
+    },
+    {
+     "page": 20,
+     "quote": "Une revalorisation de 200 euros nets par mois pour les enseignants dès 2027, qui peut atteindre 500 euros nets en milieu de carrière."
+    },
+    {
+     "page": 20,
+     "quote": "Gabriel Attal propose une nouvelle revalorisation de 200 euros nets par mois pour les professeurs dès la rentrée 2027 ; une revalorisation qui atteindra 500 euros nets par mois pour les enseignants en milieu de carrière. Elle doit être financée notamment par des économies sur les dépenses sociales."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi_de_finances",
+   "schedule": {
+    "effectiveDate": "2027-09-01",
+    "dateOrigin": "annoncee",
+    "estimationRule": null
+   }
+  },
+  {
+   "theme": "education",
+   "title": "Intégrer la maîtrise de l'IA aux savoirs fondamentaux enseignés à l'école",
+   "summary": {
+    "simple": "L'école enseignerait l'usage de l'intelligence artificielle comme lire, écrire et compter.",
+    "normal": "L'usage des outils d'IA rejoint le socle des savoirs fondamentaux, au même titre que lire, écrire et compter ; la formation se poursuit en entreprise."
+   },
+   "sources": [
+    {
+     "page": 21,
+     "quote": "Intégrer la maîtrise de l'IA aux savoirs fondamentaux"
+    },
+    {
+     "page": 21,
+     "quote": "Savoir lire, écrire, compter et prompter : l'IA rejoint le socle des savoirs fondamentaux."
+    },
+    {
+     "page": 21,
+     "quote": "Gabriel Attal propose que l'École enseigne l'usage des outils d'IA comme elle enseigne les trois apprentissages de base."
+    },
+    {
+     "page": 21,
+     "quote": "La formation se poursuit ensuite dans l'entreprise."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Tes enfants apprendraient à se servir de l'intelligence artificielle à l'école.",
+      "normal": "Usage des outils d'IA enseigné comme un savoir fondamental."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Créer une année passerelle pour les élèves sans le niveau en fin de CM2",
+   "summary": {
+    "simple": "Les élèves sans le niveau en fin de CM2 suivraient une année de rattrapage avant la sixième.",
+    "normal": "Année passerelle consacrée à la lecture, à l'écriture et au calcul, avec un accompagnement renforcé, pour les élèves qui n'atteignent pas le niveau du certificat d'études en fin de CM2 ; ils rejoignent ensuite la sixième."
+   },
+   "sources": [
+    {
+     "page": 22,
+     "quote": "Une année passerelle pour les élèves en difficulté"
+    },
+    {
+     "page": 22,
+     "quote": "Une année de rattrapage des fondamentaux, avec un accompagnement renforcé, pour les élèves qui n'ont pas le niveau en fin de CM2."
+    },
+    {
+     "page": 22,
+     "quote": "Les élèves qui n'atteignent pas le niveau ne sont ni sanctionnés ni écartés du collège : ils suivent une année passerelle consacrée à la lecture, à l'écriture et au calcul, puis rejoignent la sixième."
+    },
+    {
+     "page": 22,
+     "quote": "Gabriel Attal veut rétablir un certificat d'études à la fin du CM2, nécessaire pour pouvoir rentrer au collège."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10"
+      ]
+     },
+     "sentence": {
+      "simple": "Si ton enfant n'a pas le niveau en fin de CM2, il suivrait une année de rattrapage avant la sixième.",
+      "normal": "Année passerelle (lecture, écriture, calcul) avant la sixième pour les élèves sans le niveau en fin de CM2."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Rétablir un certificat d'études en fin de CM2, nécessaire pour entrer au collège",
+   "summary": {
+    "simple": "Un examen en fin de CM2 vérifierait la lecture, l'écriture et le calcul avant le collège.",
+    "normal": "Certificat d'études rétabli en fin de CM2, nécessaire pour entrer au collège ; les élèves qui échouent suivent une année passerelle."
+   },
+   "sources": [
+    {
+     "page": 23,
+     "quote": "Rétablir un certificat d'études en fin de CM2"
+    },
+    {
+     "page": 23,
+     "quote": "Un examen en fin de CM2 pour vérifier la lecture, l'écriture et le calcul avant l'entrée au collège."
+    },
+    {
+     "page": 22,
+     "quote": "Gabriel Attal veut rétablir un certificat d'études à la fin du CM2, nécessaire pour pouvoir rentrer au collège."
+    },
+    {
+     "page": 23,
+     "quote": "Les élèves qui échouent ne sont pas sanctionnés, ils sont accompagnés : ils suivent une année passerelle pour reprendre les fondamentaux."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10"
+      ]
+     },
+     "sentence": {
+      "simple": "Ton enfant passerait un examen en fin de CM2 avant d'entrer au collège.",
+      "normal": "Certificat d'études en fin de CM2 (lecture, écriture, calcul) ; en cas d'échec, année passerelle."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège",
+   "summary": {
+    "simple": "Le collège aurait de nouveau des groupes de niveau en français et en mathématiques dès 2027.",
+    "normal": "Groupes de niveau rétablis dès 2027 et généralisés en français et en mathématiques au collège, inscrits dans la loi de programmation pour l'École."
+   },
+   "sources": [
+    {
+     "page": 24,
+     "quote": "Rétablir les groupes de niveau au collège"
+    },
+    {
+     "page": 24,
+     "quote": "Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège."
+    },
+    {
+     "page": 24,
+     "quote": "Gabriel Attal veut rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège."
+    },
+    {
+     "page": 24,
+     "quote": "La mesure doit être inscrite dans la loi de programmation pour l'École, votée dès 2027, pilotée par un Ministre maintenu cinq ans en poste."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi",
+   "schedule": {
+    "effectiveDate": "2027-12-31",
+    "dateOrigin": "estimee",
+    "estimationRule": "Année annoncée par le programme (2027) sans date précise : fin de l'année annoncée retenue."
+   },
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Au collège, tes enfants seraient en groupes de niveau en français et en mathématiques.",
+      "normal": "Groupes de niveau en français et en mathématiques au collège, rétablis dès 2027."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Nommer un seul ministre de l'Éducation pour cinq ans et voter une loi de programmation pour l'École",
+   "summary": {
+    "simple": "Un même ministre de l'Éducation resterait en poste pendant tout le quinquennat.",
+    "normal": "Ministre de l'Éducation nationale nommé pour cinq ans, numéro deux du Gouvernement, pilotant une loi de programmation pour l'École votée dès 2027."
+   },
+   "sources": [
+    {
+     "page": 25,
+     "quote": "Un seul ministre de l'Éducation pendant cinq ans"
+    },
+    {
+     "page": 25,
+     "quote": "Un seul ministre de l'Éducation nationale pendant tout le quinquennat, pour que les réformes aillent jusqu'au bout."
+    },
+    {
+     "page": 25,
+     "quote": "Gabriel Attal veut nommer un ministre de l'Éducation nationale pour cinq ans, numéro deux du Gouvernement. Il pilote une loi de programmation pour l'École, votée dès 2027, qui fixe les objectifs et les moyens pour toute la durée du mandat."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "education",
+   "title": "Rendre le brevet obligatoire pour entrer au lycée, avec une prépa Lycée en cas d'échec",
+   "summary": {
+    "simple": "Sans le brevet, un élève ne passerait pas en seconde et suivrait une année de consolidation.",
+    "normal": "Le brevet devient la condition d'entrée en seconde générale, technologique ou professionnelle ; les élèves qui ne l'obtiennent pas rejoignent une prépa Lycée, classe de consolidation en petits effectifs."
+   },
+   "sources": [
+    {
+     "page": 26,
+     "quote": "Le brevet obligatoire pour entrer au lycée"
+    },
+    {
+     "page": 26,
+     "quote": "Sans le brevet, pas de passage en seconde : la prépa Lycée, une année de consolidation, avec un accompagnement renforcé, prend le relais."
+    },
+    {
+     "page": 26,
+     "quote": "Gabriel Attal veut rétablir cette mesure du choc des savoirs, abandonnée depuis : le brevet devient la condition d'entrée en seconde générale, technologique ou professionnelle."
+    },
+    {
+     "page": 26,
+     "quote": "Ils rejoignent une prépa Lycée, une classe de consolidation centrée sur les savoirs fondamentaux, en petits effectifs, pour revenir l'année suivante dans la voie choisie."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Ton enfant devrait avoir le brevet pour entrer au lycée ; sinon, il suivrait une prépa Lycée.",
+      "normal": "Brevet obligatoire pour entrer en seconde ; en cas d'échec, une prépa Lycée d'un an."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Former tous les enseignants à l'intelligence artificielle",
+   "summary": {
+    "simple": "Tous les professeurs seraient formés à l'intelligence artificielle.",
+    "normal": "Formation de la totalité des enseignants à l'intelligence artificielle, comme outil de travail et comme sujet d'enseignement."
+   },
+   "sources": [
+    {
+     "page": 27,
+     "quote": "Former 100 % des enseignants à l'intelligence artificielle"
+    },
+    {
+     "page": 27,
+     "quote": "Former tous les enseignants à l'intelligence artificielle, comme outil de travail et comme sujet d'enseignement."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Fournir à chaque élève un tuteur d'IA gratuit, souverain et validé par l'Éducation nationale",
+   "summary": {
+    "simple": "Chaque élève aurait gratuitement un tuteur d'intelligence artificielle validé par l'Éducation nationale.",
+    "normal": "Tuteur d'IA gratuit, sécurisé, souverain et validé par l'Éducation nationale pour chaque élève, commandé à des entreprises privées."
+   },
+   "sources": [
+    {
+     "page": 28,
+     "quote": "Un tuteur numérique souverain et gratuit pour chaque élève"
+    },
+    {
+     "page": 28,
+     "quote": "Un tuteur d'intelligence artificielle gratuit, sécurisé, souverain et validé par l'Éducation nationale pour chaque élève."
+    },
+    {
+     "page": 28,
+     "quote": "L'État ne le développera pas lui-même : il le commandera à des entreprises privées, pour faire émerger des champions français de l'IA."
+    },
+    {
+     "page": 28,
+     "quote": "Il réexplique une notion mal comprise, propose des exercices adaptés au niveau de l'élève et repère ses lacunes pour l'aider à progresser."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Tes enfants recevraient gratuitement un tuteur d'intelligence artificielle validé par l'Éducation nationale.",
+      "normal": "Tuteur d'IA gratuit et souverain : explications, exercices adaptés, repérage des lacunes."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Fermer les cent collèges qui concentrent le plus de difficultés",
+   "summary": {
+    "simple": "Les cent collèges les plus en difficulté seraient fermés et leurs élèves accueillis ailleurs.",
+    "normal": "Fermeture des 100 collèges qui concentrent le plus de difficultés ; leurs élèves sont accueillis dans d'autres établissements, pour la mixité sociale et la réussite scolaire."
+   },
+   "sources": [
+    {
+     "page": 29,
+     "quote": "Fermer les cent collèges qui concentrent le plus de difficultés"
+    },
+    {
+     "page": 29,
+     "quote": "Fermer les cent collèges qui concentrent le plus de difficultés et accueillir les élèves dans d'autres établissements qui leur offrent plus de chances de réussir."
+    },
+    {
+     "page": 29,
+     "quote": "Gabriel Attal veut fermer les 100 collèges qui concentrent le plus fortement ces difficultés. Leurs élèves sont accueillis dans d'autres établissements, avec un double objectif : la mixité sociale et la réussite scolaire."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Différencier un quart du temps scolaire en 4e et en 3e",
+   "summary": {
+    "simple": "En 4e et en 3e, un quart du temps scolaire serait adapté au niveau et au projet de chaque élève.",
+    "normal": "Un quart du temps scolaire différencié en 4e et en 3e : davantage de matières professionnelles et technologiques pour certains, approfondissement de disciplines pour d'autres."
+   },
+   "sources": [
+    {
+     "page": 30,
+     "quote": "Aménager les cours au collège selon les besoins de chaque élève"
+    },
+    {
+     "page": 30,
+     "quote": "Différencier un quart du temps scolaire en 4e et en 3e, selon le niveau et le projet de chaque élève."
+    },
+    {
+     "page": 30,
+     "quote": "Certains élèves suivent davantage de matières professionnelles et technologiques, d'autres approfondissent certaines disciplines."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "En 4e et en 3e, un quart des cours de ton enfant serait adapté à son niveau et à son projet.",
+      "normal": "Un quart du temps scolaire différencié en 4e et en 3e."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Moins de vingt élèves par classe en moyenne en primaire d'ici cinq ans",
+   "summary": {
+    "simple": "Les classes du primaire compteraient moins de vingt élèves en moyenne d'ici cinq ans.",
+    "normal": "Les moyens libérés par la baisse démographique restent à l'École pour ramener les classes du primaire à moins de vingt élèves en moyenne d'ici cinq ans, en commençant par l'éducation prioritaire et le CP-CE1-CE2."
+   },
+   "sources": [
+    {
+     "page": 31,
+     "quote": "Moins de vingt élèves par classe en moyenne en primaire d'ici cinq ans"
+    },
+    {
+     "page": 31,
+     "quote": "Utiliser les moyens libérés par la baisse démographique pour réduire le nombre d’élèves par classe."
+    },
+    {
+     "page": 31,
+     "quote": "Gabriel Attal veut que les moyens libérés par la démographie restent à l'École et servent à ramener les classes du primaire à moins de vingt élèves en moyenne d'ici cinq ans. L'effort doit commencer par les réseaux d'éducation prioritaire et le CP-CE1-CE2, où se jouent les apprentissages fondamentaux."
+    }
+   ],
+   "precision": "precise",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10"
+      ]
+     },
+     "sentence": {
+      "simple": "En primaire, tes enfants seraient dans des classes de moins de vingt élèves en moyenne d'ici cinq ans.",
+      "normal": "Moins de vingt élèves par classe en moyenne en primaire d'ici cinq ans, d'abord en éducation prioritaire et en CP-CE1-CE2."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Créer un corps professionnel pour les accompagnants d'élèves en situation de handicap (AESH)",
+   "summary": {
+    "simple": "Les accompagnants d'élèves en situation de handicap auraient un statut avec une carrière.",
+    "normal": "Création d'un corps professionnel pour les AESH : perspectives de carrière et de revalorisation, formation, promotions et évolutions vers d'autres fonctions de l'Éducation nationale."
+   },
+   "sources": [
+    {
+     "page": 32,
+     "quote": "Un véritable corps professionnel pour les AESH"
+    },
+    {
+     "page": 32,
+     "quote": "Un véritable corps professionnel pour les accompagnants d'élèves en situation de handicap, qui n'existe pas aujourd'hui : pour créer des parcours professionnels, mieux former et mieux accompagner les élèves."
+    },
+    {
+     "page": 32,
+     "quote": "Ce statut leur ouvre des perspectives de carrière et de revalorisation, de formation, des promotions et des évolutions vers d'autres fonctions au sein de l'Éducation nationale."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "loi"
+  },
+  {
+   "theme": "education",
+   "title": "Poursuivre la revalorisation des AESH",
+   "summary": {
+    "simple": "La rémunération des accompagnants d'élèves en situation de handicap augmenterait de nouveau.",
+    "normal": "Poursuite de la revalorisation des AESH, financée par les moyens libérés par la baisse du nombre d'élèves ; le montant n'est pas précisé."
+   },
+   "sources": [
+    {
+     "page": 33,
+     "quote": "Revaloriser les AESH"
+    },
+    {
+     "page": 33,
+     "quote": "Poursuivre la revalorisation des accompagnants d'élèves en situation de handicap."
+    },
+    {
+     "page": 33,
+     "quote": "Les moyens libérés par la baisse du nombre d'élèves doivent servir à mieux rémunérer les professeurs et les personnels comme les AESH."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Réduire la durée initiale des études et tourner l'enseignement supérieur vers l'emploi",
+   "summary": {
+    "simple": "Les études seraient plus courtes et plus tournées vers l'emploi, pour travailler plus tôt.",
+    "normal": "Enseignement supérieur davantage tourné vers l'emploi, valorisation des métiers manuels, techniques et industriels et réduction de la durée initiale des études."
+   },
+   "sources": [
+    {
+     "page": 34,
+     "quote": "Entrer plus tôt dans la vie active"
+    },
+    {
+     "page": 34,
+     "quote": "Un enseignement supérieur qui mène vers l’emploi, réduire la durée initiale des études et valoriser les métiers manuels, techniques et industriels."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Ouvrir le recrutement des professeurs aux professionnels du privé en reprenant leur ancienneté",
+   "summary": {
+    "simple": "Des salariés du privé pourraient devenir professeurs sans repartir du bas de la grille.",
+    "normal": "Recrutement de professeurs ouvert aux professionnels du secteur privé, avec reprise de leur ancienneté pour qu'ils ne débutent pas en bas de la grille salariale."
+   },
+   "sources": [
+    {
+     "page": 35,
+     "quote": "Ouvrir le recrutement des professeurs aux professionnels du privé"
+    },
+    {
+     "page": 35,
+     "quote": "Aller chercher les professionnels du secteur privé qui veulent, à un moment de leur carrière, servir l'Éducation nationale."
+    },
+    {
+     "page": 35,
+     "quote": "Il faudra accompagner ce mouvement en reprenant leur ancienneté pour qu’ils ne débutent pas tout en bas de la grille salariale."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Adapter tous les établissements scolaires au changement climatique en cinq ans",
+   "summary": {
+    "simple": "Toutes les écoles, collèges et lycées seraient adaptés au changement climatique en cinq ans.",
+    "normal": "Poursuite et amplification du plan Edurenov de rénovation thermique ; cinq ans donnés au gouvernement pour adapter l'ensemble des établissements scolaires au changement climatique."
+   },
+   "sources": [
+    {
+     "page": 36,
+     "quote": "Adapter toutes les écoles au changement climatique en cinq ans"
+    },
+    {
+     "page": 36,
+     "quote": "Donner cinq ans au gouvernement pour adapter au changement climatique l'ensemble des établissements scolaires."
+    },
+    {
+     "page": 36,
+     "quote": "Il veut le poursuivre et l'amplifier. Élu Président de la République, il donnera cinq ans à son gouvernement pour adapter l'ensemble des établissements scolaires au changement climatique."
+    },
+    {
+     "page": 36,
+     "quote": "Ministre de l'Éducation nationale, Gabriel Attal a lancé en 2023 Edurenov, un plan de 2 milliards d'euros pour la rénovation thermique des bâtiments scolaires."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "L'école de tes enfants serait adaptée aux fortes chaleurs d'ici cinq ans.",
+      "normal": "Tous les établissements scolaires adaptés au changement climatique en cinq ans."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Cours fondamentaux le matin et sport, culture et arts à partir de 15 heures",
+   "summary": {
+    "simple": "Les cours fondamentaux auraient lieu le matin et en début d'après-midi, puis sport et culture à partir de 15 heures.",
+    "normal": "Concertation avec les professeurs et les personnels de direction pour réorganiser la journée : cours fondamentaux le matin et en début d'après-midi, sport, culture, arts plastiques et musique à partir de 15 heures."
+   },
+   "sources": [
+    {
+     "page": 37,
+     "quote": "Revoir l’organisation des journées scolaires"
+    },
+    {
+     "page": 37,
+     "quote": "Les cours fondamentaux le matin et en début d'après-midi, puis du sport, de la culture, des arts plastiques et de la musique à partir de 15 heures."
+    },
+    {
+     "page": 37,
+     "quote": "Gabriel Attal propose d'ouvrir une concertation avec les professeurs et les personnels de direction sur une véritable révolution du temps scolaire."
+    }
+   ],
+   "precision": "partielle",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "3_10",
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Après 15 heures, tes enfants feraient du sport, de la culture, des arts plastiques ou de la musique.",
+      "normal": "Journée scolaire réorganisée : fondamentaux le matin et en début d'après-midi, sport et culture à partir de 15 heures, après concertation."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Un contrat avec une entreprise partenaire pour chaque lycéen professionnel dès la première",
+   "summary": {
+    "simple": "Chaque lycéen professionnel signerait un contrat avec une entreprise qui lui garantit une suite après le diplôme.",
+    "normal": "Dès l'entrée en première, chaque lycéen professionnel signe un contrat avec une entreprise partenaire qui lui garantit, une fois diplômé, une proposition d'emploi, une alternance ou une poursuite d'études."
+   },
+   "sources": [
+    {
+     "page": 38,
+     "quote": "Un contrat avec une entreprise pour chaque lycéen professionnel"
+    },
+    {
+     "page": 38,
+     "quote": "Dès l'entrée en classe de première, chaque lycéen professionnel signe un contrat avec une entreprise partenaire qui lui garantit, une fois diplômé, une proposition d'emploi, une alternance ou une poursuite d'études."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Si ton enfant est en lycée professionnel, il signerait dès la première un contrat avec une entreprise.",
+      "normal": "Contrat avec une entreprise partenaire dès la première : proposition d'emploi, alternance ou poursuite d'études garantie après le diplôme."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Faire évoluer Parcoursup pour mieux accompagner les lycéens",
+   "summary": {
+    "simple": "Parcoursup serait conservé et accompagnerait davantage et plus tôt les lycéens.",
+    "normal": "Parcoursup évolue pour accompagner davantage, et plus tôt, les élèves dans leurs choix."
+   },
+   "sources": [
+    {
+     "page": 39,
+     "quote": "Faire de Parcoursup un vrai outil d'accompagnement"
+    },
+    {
+     "page": 39,
+     "quote": "Faire évoluer Parcoursup pour qu'il accompagne davantage les lycéens dans leurs choix."
+    },
+    {
+     "page": 39,
+     "quote": "Gabriel Attal veut faire évoluer la plateforme pour qu'elle accompagne davantage - et bien plus tôt - les élèves."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  },
+  {
+   "theme": "education",
+   "title": "Remplacer une partie du contrôle continu du bac par des épreuves terminales",
+   "summary": {
+    "simple": "Le bac compterait plus d'épreuves finales nationales et moins de contrôle continu.",
+    "normal": "Davantage d'épreuves terminales sur sujets nationaux et copies anonymisées à la place d'une partie du contrôle continu, et exigence du bac relevée."
+   },
+   "sources": [
+    {
+     "page": 40,
+     "quote": "Plus d'épreuves terminales au bac pour lui rendre sa valeur"
+    },
+    {
+     "page": 40,
+     "quote": "Remplacer une partie du contrôle continu par des épreuves terminales, pour fonder la sélection dans le supérieur sur une base nationale et objective."
+    },
+    {
+     "page": 40,
+     "quote": "Gabriel Attal veut substituer au contrôle continu davantage d'épreuves terminales, comme des partiels (sur des sujets nationaux et avec des copies anonymisées)."
+    },
+    {
+     "page": 40,
+     "quote": "Il veut aussi relever l'exigence du bac, pour qu'il retrouve sa valeur."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu",
+   "effects": [
+    {
+     "ticketLine": "ecole",
+     "section": "vie",
+     "appliesTo": {
+      "field": "enfantsAgeBand",
+      "op": "in",
+      "value": [
+       "11_17"
+      ]
+     },
+     "sentence": {
+      "simple": "Le bac de tes enfants compterait plus d'épreuves finales nationales.",
+      "normal": "Plus d'épreuves terminales nationales et anonymisées au bac, moins de contrôle continu."
+     }
+    }
+   ]
+  },
+  {
+   "theme": "education",
+   "title": "Créer un parcours d'orientation avec mentorat, tutorat et stages",
+   "summary": {
+    "simple": "Les lycéens seraient accompagnés dans leur orientation par des mentors, des tuteurs et des stages.",
+    "normal": "Parcours d'orientation qui ne repose pas sur une plateforme seule : mentors, tuteurs et stages pour découvrir les métiers."
+   },
+   "sources": [
+    {
+     "page": 41,
+     "quote": "Un véritable parcours d'orientation pour les élèves"
+    },
+    {
+     "page": 41,
+     "quote": "Un parcours d'orientation avec de l'humain : du mentorat, du tutorat et des stages."
+    },
+    {
+     "page": 41,
+     "quote": "Les lycéens seront accompagnés par des mentors et des tuteurs. Ils découvriront les métiers par des stages, pour choisir leur voie en connaissant ses débouchés."
+    }
+   ],
+   "precision": "floue",
+   "legalPath": "inconnu"
+  }
+ ]
+}
