@@ -1,0 +1,240 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "61aabe3f900f": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 9,
+        "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "3b17b3e7c663": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 9,
+        "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "3d3e9fd85023": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b4f90a7cd3a7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b573252f5d58": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 10,
+        "quote": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "ba0c9c54f2dc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 10,
+        "quote": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+      }
+    },
+    "e6e85b257251": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cdc201cb33a8": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 11,
+        "quote": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+      },
+      "phasing": null
+    },
+    "b35e63c67c6f": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 11,
+        "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d7ea698ed76a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 13,
+        "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+      },
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 13,
+        "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+      }
+    },
+    "ee84f7262f81": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 14,
+        "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+      },
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 14,
+        "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+      }
+    },
+    "a45559731c6f": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 14,
+        "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+      },
+      "phasing": null
+    },
+    "22ed2623c675": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 14,
+        "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours"
+      }
+    },
+    "2ce3e9512081": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 14,
+        "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans"
+      },
+      "phasing": null
+    },
+    "1b897ec3ad31": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7ef9570feab7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 16,
+        "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+      }
+    },
+    "797c69c20f8d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f79da04bff15": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c3fc26470caf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f34814915c9c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2d18563da7ad": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1a45b788c604": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b4c4397467e4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f5d7115c639a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a8f80037a54e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f1a2f1283e59": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb94fd8d674c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "39a551bca2a8": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 19,
+        "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "75e1d90d9f38": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 19,
+        "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+      }
+    },
+    "0109321c9e01": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3944e5dc782a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "63e69e7238dc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1869c70372e2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}

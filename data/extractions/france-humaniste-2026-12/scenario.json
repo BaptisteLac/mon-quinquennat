@@ -1,0 +1,1590 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "5c8a3ae3657b": {
+      "legalRoute": {
+        "value": "loi_organique",
+        "page": 8,
+        "quote": "Proposition 1. En fixant par loi organique une règle pluriannuelle pour les déficits définissant une trajectoire de déficits pour les cinq années de la législature, obligeant les lois de finances annuelles à la conformité à la trajectoire et à la sincérité, sous la censure du Conseil Constitutionnel et grâce à des stabilisateurs automatiques en cas d’inaction du gouvernement lors d’un dérapage conjoncturel. En cas de nécessité une supermajorité des 3/5e doit rester capable de déroger à la trajectoire initiale."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "53f0c83105f2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2031,
+        "page": 8,
+        "quote": "Proposition 2. En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c’est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale. Nous avons su le faire en 2005-2007 et à l’époque la dette de la France était en dessous de ceux de l’Allemagne. À tous ceux qui présentent leur plan il faut demander : où sont vos ressources, baisses de dépenses, augmentations de recettes ; mais aussi quelles sont vos hypothèses de croissance."
+      }
+    },
+    "2c1cc2955bff": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bc6beb3fa1f9": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 8,
+        "quote": "Proposition 4. En fixant un prix au carbone en France, et autant que possible, dans le monde. C’est le sens d’un encadrement fiscal du prix des produits fossiles, pour atteindre un signal prix durable et incitatif au changement. Le prix du carburant sera plafonné à 2,50 euros par litre, par une réduction des accises en cas de dépassement et maintenu à 1,75 euros par litre par une augmentation respective de l’accise lorsqu’il baissera en dessous. Le prix du gaz sera encadré entre un plancher égal au prix de l’électricité et un plafond égal au double du prix de l’électricité."
+      },
+      "phasing": null
+    },
+    "18cb70a16379": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 8,
+        "quote": "Proposition 5. En inscrivant l’objectif de la neutralité carbone en 2050 et de la limitation de l’empreinte carbone collective à 2t éqCO2 par habitant dans la Constitution dans le cadre d’une mise à jour de la Charte de l’Environnement. Des objectifs sur lesquels sont alignées les mesures environnementales du projet 2027."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "a1d96f7f0c3f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0d01a968306d": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 8,
+        "quote": "Proposition 7. En clarifiant la comptabilité carbone nationale, pour adosser à la loi pluriannuelle de finances publiques une loi de programmation pluriannuelle de l’énergie et une trajectoire carbone effective qu’il reviendra au Haut Conseil des Finances Publiques de mesurer et publier, en intégrant le Haut Conseil pour le Climat."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d9f9b7bbb9b5": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 8,
+        "quote": "En prenant comme indicateur cette valeur tutélaire du carbone, actuellement autour de 200 euros, cela signifie une augmentation chaque année de l’ordre de 4,5 milliards d’euros du budget d’atténuation et d’adaptation de la France en mobilisant l’ensemble des leviers, notamment la taxe d’encadrement du prix du carbone et les investissements du Fonds France."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 8,
+        "quote": "En prenant comme indicateur cette valeur tutélaire du carbone, actuellement autour de 200 euros, cela signifie une augmentation chaque année de l’ordre de 4,5 milliards d’euros du budget d’atténuation et d’adaptation de la France en mobilisant l’ensemble des leviers, notamment la taxe d’encadrement du prix du carbone et les investissements du Fonds France."
+      }
+    },
+    "6277f653e682": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 8,
+        "quote": "Proposition 9. En corrigeant les inégalités de succession par une réforme de l’héritage, d’abord. Liberté de transmission pour les petits, solidarité pour les gros. En exonérant jusqu’à un million d’euros les successions en ligne directe puis en assurant une forte progressivité à partir d’un million puis de cinq millions, de 50 à 60 %, on peut, à l’heure de la Grande transmission de 9 000 milliards d’actifs d’ici 2040, assurer une plus grande égalité."
+      },
+      "phasing": null
+    },
+    "c2ff14f238b3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a2715de2cf27": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2dbc4311aad5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "163170fd7298": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d352cb639bd8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "65089128755d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 9,
+        "quote": "Proposition 15. Nommer un gouvernement provisoire de la République dès la passation de pouvoir. Sur la base d’un nombre resserré de ministères et composé de personnalités expérimentées, légitimes auprès des citoyens et diverses conscientes de l’urgence républicaine, représentatives du pays dans toutes ses composantes, il aura pour mission de préparer la reprise en main progressive de nos institutions jusqu’à l’investiture d’un gouvernement majoritaire ou de nouvelles élections législatives capables de rétablir un fonctionnement stable et régulier de la démocratie."
+      }
+    },
+    "3179f84000af": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "36d5231b3e98": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "021180d77ab1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 10,
+        "quote": "Proposition 18. Décupler des capacités de traitement des tribunaux par l’accélération du programme de recrutement de magistrats, en sous-effectif chronique, pour viser en dix ans le rattrapage de la moyenne européenne de magistrats par nombre d’habitants ; par le développement de juges de paix bénévoles, sur liste d’honorabilité et titulaires de formations juridiques universitaires, pour le traitement de litiges de proximité ou de masse."
+      }
+    },
+    "56a8f7b165f3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4344175e7748": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "700ff87e2424": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "29c721aa84bb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fc7c1ca50375": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9a07cfe5f1eb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "313bc31937e6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dde60b18f538": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "22e5028f7f96": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ddff98b418a4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c771e2fa5020": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b7b107eee2f7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e27bd3996d64": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "854899146f27": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c4941c8d941c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bddb7b640fd4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c0917767b404": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7d26d9703282": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9e353667b329": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9eeb9a60a878": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0238d06205a5": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 11,
+        "quote": "Proposition 39. Créer un consortium européen de modèles frontières pour une Intelligence artificielle souveraine, sûre et sobre pour répondre au double risque de la vassalisation par des puissances étrangères et de la domination par des puissances de marché. Il s’agit de maintenir l’Europe en pointe des efforts vers l’Intelligence générale artificielle et de l’auto-amélioration récursive."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "4bd38dbc37ba": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 11,
+        "quote": "Proposition 40. Faire du quantique un axe majeur de notre stratégie de souveraineté. La France dispose déjà d’acteurs de premier plan et d’un écosystème quantique parmi les plus avancés d’Europe. Nous devons consolider cette avance dans les technologies quantiques, les infrastructures, les algorithmes et les applications industrielles, en mutualisant les achats de semiconducteurs dédiés au quantique et en créant un marché européen du quantique avec nos partenaires européens."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "ab37276f98f3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "26b71ed20f73": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "749d70161c4d": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 11,
+        "quote": "Proposition 43. Engager la procédure auprès de nos partenaires européens pour obtenir la transparence sur les consommations énergétiques et le contenu carbone des modèles d’IA étrangers et soumettre la proposition d’un assujettissement au Mécanisme d’Ajustement Carbone aux Frontières."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5ad8eac141b9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d5dca6fe5089": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "787b1d39a232": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "66debaafb731": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 12,
+        "quote": "Proposition 47. Éteindre l’ensemble des privilèges fiscaux, des niches sociales et fiscales, par paliers et sur cinq ans dans le cadre d’une loi d’extinction de « Nuit du Quatre Août » qui prévoit une conférence fiscale permanente pour évaluer en temps réel l’impact des suppressions de niches. Cela représente des paliers de l’ordre de 35 milliards d’euros par an qui seront affectés par tiers à la compensation des effets de la fin des niches, à la mise en œuvre de politiques publiques plus effectives et au comblement du déficit public."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 12,
+        "quote": "Proposition 47. Éteindre l’ensemble des privilèges fiscaux, des niches sociales et fiscales, par paliers et sur cinq ans dans le cadre d’une loi d’extinction de « Nuit du Quatre Août » qui prévoit une conférence fiscale permanente pour évaluer en temps réel l’impact des suppressions de niches. Cela représente des paliers de l’ordre de 35 milliards d’euros par an qui seront affectés par tiers à la compensation des effets de la fin des niches, à la mise en œuvre de politiques publiques plus effectives et au comblement du déficit public."
+      }
+    },
+    "1d31273f0339": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4836c6205c0c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb7d4971767a": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 13,
+        "quote": "Proposition 50. Pérenniser l’effort de la Loi de Programmation Militaire en dépit du contexte budgétaire difficile et préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense, conditionné dans son déroulement dans le temps à l’évolution de la croissance et à la restauration de la crédibilité et de la sincérité des comptes publics."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "190d73acd1b7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2253e267c228": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "170899e4ba00": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 13,
+        "quote": "Proposition 53. Conduire une diplomatie migratoire ambitieuse visant à augmenter fortement la réadmission de personnes sous OQTF par les pays d’origine à travers la conclusion de traités bilatéraux d’équilibre, articulant la délivrance réciproque de visas et de laissez-passer consulaires, en priorisant l’expulsion des personnes sous OQTF considérées comme représentant un Trouble à l’Ordre Public et organisant l’investissement dans les politiques de retour volontaire, en lien avec les pays d’accueil, sous forme d’aides à l’investissement local de ceux qui reviennent."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "298be7afbe61": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e095bd864313": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3f828d9cc270": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 13,
+        "quote": "Décider d’une politique migratoire informée et durable grâce à un Livre Blanc de l’immigration résultat d’une conférence de consentement d’un an, enchaînant une conférence d’experts, une conférence sociale des partenaires sociaux, une convention citoyenne et un débat parlementaire pour déboucher ensuite sur une loi de programmation pluriannuelle de l’immigration visant à la prévision des besoins par grandes catégories et à l’anticipation des besoins sur les demandes d’asile, avec des objectifs annuels glissants par catégorie (travail, regroupement familial, étudiants) publiés et évalués."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "203c50772f22": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "437b35ab952b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ee1c1c86cca7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b561bfeeb393": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "903aba4f30af": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b83b389c2341": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "67849aa2433d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6a8713735681": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0b8ed8ada7e9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bbaea065e497": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "347fbd394296": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "84ae0bee3706": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 14,
+        "quote": "Proposition 68. Déployer une politique de lutte générale contre les violences faites aux femmes et aux enfants, adossée à une loi de programmation pluriannuelle prévoyant un budget de 3 milliards d’euros par an jusqu’en 2032, prévoyant un dispositif d’évaluation systématique du danger et du risque de féminicide, déclenchant une protection en 24h et un logement en 72h, un protocole systématique de repérage des violences dans le suivi gynécologique et de grossesse et un programme de reconnaissance du contrôle coercitif,"
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 14,
+        "quote": "Proposition 68. Déployer une politique de lutte générale contre les violences faites aux femmes et aux enfants, adossée à une loi de programmation pluriannuelle prévoyant un budget de 3 milliards d’euros par an jusqu’en 2032, prévoyant un dispositif d’évaluation systématique du danger et du risque de féminicide, déclenchant une protection en 24h et un logement en 72h, un protocole systématique de repérage des violences dans le suivi gynécologique et de grossesse et un programme de reconnaissance du contrôle coercitif,"
+      }
+    },
+    "8ee61fa9068e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3505e11aedc6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "13ee36966a11": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "876cd32fd0ad": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b94158e18923": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "541822623d93": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "13cf7af4b93c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "651d4aecb125": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8e0f77a55194": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e738fb53dd00": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "69b1d6b46eea": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b4d891fae00e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4149de60cdc9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ca530464f560": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 16,
+        "quote": "Proposition 82. Co-construire dans le cadre d’une nouvelle loi programme de développement économique, social et environnemental pour les outre-mer d’une durée de 15 ans des stratégies assurant une large autonomie de mise en œuvre, en partenariat avec les services de l’État."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "2283a22beac3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df355b97f891": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "815a96cbce46": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "61c1bb9653a4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6c5384dea4ef": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 87. Conclure un Pacte de souveraineté européen pour créer un conseil de sécurité européen avec les États membres volontaires et en principe l’Allemagne, l’Espagne, l’Italie et la Pologne, cinq pays réunissant 2/3 de la population de l’UE et composant 2/3 de son PIB. Ces cinq membres du conseil de sécurité s’engageront à voter en commun sur les enjeux de souveraineté européenne, à opposer leur veto (minorité de blocage) si deux d’entre eux en font la demande, et disposeront ainsi en commun d’une voix prépondérante pour orienter l’action européenne."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "6792b078d75c": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 88. Réformer l’Organisation du Traité de l’Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l’Alliance, au sein duquel les États membres assureraient leur coordination, dans le cadre d’un état-major européen et assurer une interopérabilité de maîtrise strictement européenne pour toute mission sur le sol européen pour casser les chaines de dépendance actuelles."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "28e1b4746d3c": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 89. Déployer une DARPA européenne avec un pilotage pluriannuel autonome à partir des dispositifs limités existants pour faire de l’Europe un territoire d’innovation duale articulant les différents domaines de rupture (Intelligence Artificielle, drones, quantique, spatial, biotech, nanotech)."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "ce795860e95f": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 90. Augmenter graduellement l’extension et le niveau du Mécanisme d’Ajustement Carbone aux Frontières (MACF) pour assurer une maîtrise de l’empreinte carbone européenne et favoriser l’installation d’industries décarbonées sur le territoire de l’UE."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 17,
+        "quote": "Proposition 90. Augmenter graduellement l’extension et le niveau du Mécanisme d’Ajustement Carbone aux Frontières (MACF) pour assurer une maîtrise de l’empreinte carbone européenne et favoriser l’installation d’industries décarbonées sur le territoire de l’UE."
+      }
+    },
+    "9021fae4e7d1": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 91. Défendre un « Buy European Act » pour permettre l’orientation de la commande publique en fonction de critères de souveraineté et de durabilité."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "1ce6b1f03ba6": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 17,
+        "quote": "Proposition 92. Proposer à nos partenaires une Europe de la culture construite autour d’un statut européen de l’artiste, avec portabilité intégrale des droits sociaux et reconnaissance du temps de création comme temps de travail, grâce auquel la mobilité au-delà des frontières ne doit jamais précariser ; autour également d’une mise en valeur et d’une protection commune du patrimoine historique et culturel, comme bien commun de l’Europe."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "1c04aac3a5d7": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 93. Soumettre aux Nations Unies un traité universel de sécurité de l’IA visant à créer une Agence Internationale de l’Intelligence Artificielle sur le modèle de l’Agence Internationale à l’Energie Atomique, disposant de pouvoirs de surveillance, d’inspection et de régulation. « Un téléphone rouge technologique » doit imposer une notification obligatoire des incidents graves, avec un vocabulaire commun, une alerte précoce et un mécanisme ouvert aux puissances moyennes doit permettre de diffuser les alertes obligatoires sur tout risque majeur des modèles frontières."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "44943f81a3e4": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 94. Porter le projet d’une Déclaration universelle des droits cognitifs, au Palais de Chaillot, le 10 décembre 2028, dans le cadre des Nations Unies et de l’Unesco, en complément de la déclaration universelle des droits de l’homme de 1948, identifiant et garantissant les droits cognitifs et attentionnels fondamentaux."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2028,
+        "page": 18,
+        "quote": "Proposition 94. Porter le projet d’une Déclaration universelle des droits cognitifs, au Palais de Chaillot, le 10 décembre 2028, dans le cadre des Nations Unies et de l’Unesco, en complément de la déclaration universelle des droits de l’homme de 1948, identifiant et garantissant les droits cognitifs et attentionnels fondamentaux."
+      }
+    },
+    "5229c29b0f6f": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 95. Avancer de nouvelles solutions pour débloquer les négociations climatiques en soutenant un modèle d’organisation internationale d’exportation et d’importation d’énergies fossiles, associant producteurs et consommateurs et fixant les niveaux annuels individuels de production avec une réduction cohérente avec la trajectoire de réduction des émissions de gaz à effet de serre pour respecter l’objectif de 1,5-2 °C de réchauffement d’ici la fin du siècle, y compris par des mécanismes de compensations financières."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "7903a10a3b9d": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 96. Porter un projet de Traité de l’Espace qui poursuive l’accord universel de 1967 en en déclinant les principes de non-militarisation et de non-appropriation de l’espace exoatmosphérique et des corps célestes, aujourd’hui contestés par des législations et juridictions nationales. Il s’agit de définir les corps célestes et leurs ressources comme biens communs de l’humanité."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d75d16e6af9c": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 97. Retrouver l’initiative sur les enjeux de la paix et de la sécurité internationale en proposant dès 2027 une conférence de mise en œuvre de la paix en Palestine, avec l’appui de nos partenaires européens, en conditionnant le maintien des clauses de l’Accord d’Association UE-Israël aux avancées concrètes."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 18,
+        "quote": "Proposition 97. Retrouver l’initiative sur les enjeux de la paix et de la sécurité internationale en proposant dès 2027 une conférence de mise en œuvre de la paix en Palestine, avec l’appui de nos partenaires européens, en conditionnant le maintien des clauses de l’Accord d’Association UE-Israël aux avancées concrètes."
+      }
+    },
+    "b9bd642836bc": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 98. Prendre l’initiative, dans le cadre du Conseil de sécurité européen, d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine et proposer un cadre durable de rapprochement entre l’Ukraine et l’Union Européenne créant des jalons et des seuils pour la mise en œuvre d’une adhésion à droits graduels."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "bad26c0c71fe": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "123ed09eb40b": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 18,
+        "quote": "Proposition 100. Prendre le leadership sur les enjeux de protection des droits humains dans le monde en accueillant avant la mi-mandat une conférence dédiée à la lutte contre les violences faites aux femmes et aux enfants (apartheid de genre, femmes et enfants armes de guerre, dérives de l’adoption internationale, risques migratoires accrus, précarisation amplifiée sous l’effet du réchauffement climatique, violences politiques et institutionnelles/déficit d’accès aux responsabilités)."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "345e860ad510": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fbd428636118": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "db0bdbf47e46": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6f7425799be9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "45a1c6ffe1e4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dcfa9bf2761d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cfd78303f690": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 19,
+        "quote": "Proposition 107. Planifier avec les régions et les communes une montée en charge sur le quinquennat pour produire 500 000 logements par an, sans toujours construire à neuf, en favorisant la densification du bâti dans les zones en tension, en réorientant les aides à la pierre vers l’adaptation de l’offre de logements, notamment en lançant des chantiers nationaux de production de 100 000 logements sociaux par an."
+      }
+    },
+    "949f4aff82b1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "639e1d4d3a2f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e7ad8391d7f7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "00fd6c1f8633": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e4870f0c4281": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 19,
+        "quote": "Proposition 112. Proposer des cartes-mobilité distribuées par les maires des communes de moins de 3 500 habitants sur critères de ressources et de besoins, à hauteur de 100 euros par carte, soit l’équivalent d’un plein d’essence, en partenariat avec les stations essence du bassin de vie."
+      },
+      "phasing": null
+    },
+    "c6ae54570e3c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "defc54b4f446": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8f47a53f01bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "29ed0cd0ca33": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d351d39809c4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c3521e4d4994": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "edf9319a81b1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f7a495d1805d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a1bd0fc31422": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "06b4ce6e0810": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7ca34a1a0b7f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ef690d86a4be": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5b7dfeb8ce34": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "69b2cbd9c258": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "24695b1334c1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4cf787d9c226": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2890566642b0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "924222155ed2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "464b286d02f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fccf04ef48a0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9b2111bfe952": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d11a5c5fcfa0": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 22,
+        "quote": "Proposition 134. Adopter une loi-cadre contre la pauvreté et les exclusions qui, sur le modèle de la loi d’orientation de 1998, organise une stratégie d’accompagnement global et décloisonné (logement, emploi, santé, droits) construit avec les personnes concernées, évalue chaque politique publique selon ses effets sur les 10 % les plus pauvres, et rétablit dès 2028 les crédits de l’insertion par l’activité économique."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "f6e63795ee60": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cd266a0674c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5c9b05a95dc2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ff32597a08b7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd1aca8847fa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 22,
+        "quote": "Proposition 139. Garantir l’accessibilité des bâtiments des services publics essentiels d’ici 2029 et de tous les bâtiments publics d’ici 2035 et intégrer la mobilité des personnes handicapées dans les schémas d’aménagement du territoire, de transport et d’urbanisme et dans la commande publique."
+      }
+    },
+    "69ff8d352591": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6783c42a2d86": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e3fcc30b4860": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e5ede38251d8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3684a5e7bb3d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7eaf8f48bebc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "86381d87f1e0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ceafbec89aa2": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 23,
+        "quote": "Proposition 147. Offrir un accès à l’autonomie aux jeunes entre 18 et 25 ans en finançant des bourses d’autonomie-jeunesse pluriannuelles de 400 euros mensuels, sur projet personnel d’études ou d’entreprise, remboursables à taux zéro et sous condition de revenus sur l’imposition ultérieure sur les revenus."
+      },
+      "phasing": null
+    },
+    "45b8dbc391c4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a52fdec57c2a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "868d3a0f17fe": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2ead6dbd9dfc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 23,
+        "quote": "Proposition 151. Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans et accompagner l’évolution des EHPAD par la formation de leurs professionnels à l’accompagnement de la fin de vie."
+      }
+    },
+    "e291a90cf128": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 23,
+        "quote": "Proposition 152. Généraliser la possibilité d’une prise en charge palliative de qualité pour toutes les personnes en fin de vie qu’elles soient à domicile ou en institutions, à travers un plan national de développement des soins palliatifs incluant une campagne d’information des citoyens, de sensibilisation et de formation du corps médical, des soignants et des bénévoles, au moins une unité de soins palliatifs et une maison d’accompagnement dans chaque département d’ici 2030, la formation des professionnels des EHPAD aux soins palliatifs."
+      }
+    },
+    "c001c907ea07": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 24,
+        "quote": "Proposition 153. Inscrire une Charte des droits sociaux dans la Constitution et y sanctuariser un périmètre réservé aux partenaires sociaux dans le domaine du droit du travail et des relations sociales, pour aller au-delà de l’article L1 du code du travail introduit il y a vingt ans et consolider la démocratie sociale dans notre pays. Ce périmètre doit intégrer notamment la durée du travail et la fixation des salaires, y compris la revalorisation annuelle du SMIC."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "2b0e1dd0650c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd1804d2a6ee": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ea48054691a4": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 24,
+        "quote": "Proposition 156. Inviter les partenaires sociaux à une Conférence sociale sur la qualité de vie au travail, notamment sur les questions du travail des seniors, de l’entrée dans l’emploi, de la qualité du management."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "e254502560c7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 24,
+        "quote": "Proposition 157. Fixer l’objectif “zéro accident du travail mortel” en 2032, dans le cadre d’un des cinq chantiers présidentiels."
+      }
+    },
+    "627b44b96db0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5e437dd36534": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5e10ac28a70e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "60923a954c1d": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 24,
+        "quote": "convention citoyenne tirée au sort chargée de proposer des éléments de législation complémentaires ; débat parlementaire jusqu’en avril 2028, moment d’organisation d’un référendum."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2028,
+        "page": 24,
+        "quote": "convention citoyenne tirée au sort chargée de proposer des éléments de législation complémentaires ; débat parlementaire jusqu’en avril 2028, moment d’organisation d’un référendum."
+      }
+    },
+    "c2186bd38a39": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "223e57aacd7a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bcf991e1d53c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e474d251e410": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c92bec356700": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f80f0dec5607": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 25,
+        "quote": "Proposition 167. Soumettre une loi d’orientation et de programmation pour l’infrastructure du lien social 2028-2032, co-construite avec les associations, les acteurs de l’ESS et les collectivités, qui fixe une trajectoire de crédits quinquennale pour la vie associative, l’engagement, l’ESS et les lieux du lien, crée un comité interministériel commun,"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "40766c050209": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0d37e6ac2a40": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7fd0ad17a387": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4d3648d37565": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ed63c2305a12": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 25,
+        "quote": "Proposition 172. Ouvrir les successions au lien social affinitaire en exonérant les successions et donations à des personnes extérieures à la famille, sans lien de subordination professionnelle, à hauteur de 100 000 euros par personne, quand aujourd’hui, le fisc punit l’amitié par des droits de succession de 60 % et un abattement très faible."
+      },
+      "phasing": null
+    },
+    "615a69209785": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 25,
+        "quote": "Proposition 173. Organiser des États généraux du sport du futur dès la fin 2027 intégrant notamment un bilan public, indépendant et exhaustif de l’après-Paris 2024 et un état des lieux de la préparation des JOP Alpes 2030, une stratégie pour faire du sport un enjeu stratégique et sociétal à l’ère du choc démographique, du changement climatique et de l’IA, un véritable secteur économique et pour rapprocher son budget de celui de la culture, un plan humaniste de prise en compte des carrières d’athlètes, de la sélection précoce aux doubles parcours et aux reconversions,"
+      }
+    },
+    "3085b6388996": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 25,
+        "quote": "Proposition 174. Une loi d’orientation et de programmation pour le droit à la pratique sportive 2028-2032 qui prévoira notamment un « savoir-bouger » garanti à chaque enfant à la fin du CM2, un plan « adolescentes en mouvement », une politique nationale contre la sédentarité, un plan d’accessibilité de tous les équipements publics d’ici 2032, une extension des missions des Maisons Sport-Santé en collaboration avec les établissements scolaires, les Maisons des Arts et les Maisons du Lien."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "35d78e1434f2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ec1fdb05b392": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "751a0cc9452c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5f8c28d428b6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "88530414f852": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e340d77eea79": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 27,
+        "quote": "Proposition 180. Nous déploierons un grand plan “Sororité” de niveau présidentiel, dédié à l’égalité femmes-hommes visant à consacrer dans la constitution, dès l’article 1, l’égalité réelle entre les sexes ainsi que la reconnaissance d’obligations positives plus larges pesant sur l’État pour vaincre les inégalités existantes et parvenir à une égalité réelle."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "7504c1056b5b": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 27,
+        "quote": "Proposition 181. Ouvrir une négociation interprofessionnelle et des négociations de branches pour revaloriser les métiers à prédominance féminine, singulièrement ceux du soin, de l’éducation, du lien et de la transition."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "8d24dfc7c9c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7c7f2aaf73ba": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8bfdec627b20": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 27,
+        "quote": "Proposition 184. Viser 50 % de filles dans les nouvelles formations d’ingénieurs et du numérique ouvertes d’ici 2035."
+      }
+    },
+    "4b81a0a2a5d9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2028,
+        "page": 27,
+        "quote": "Proposition 185. Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028 et étendre l’obligation aux entreprises de 250 salariés et aux établissements publics, avec obligation de mettre en œuvre la directive européenne de 2023 sur la transparence des salaires."
+      }
+    },
+    "abd36c3dcc1d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "94b18915dde3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c904f1c51917": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 29,
+        "quote": "Proposition 188. Dans le cadre de la baisse de la démographie scolaire, sanctuariser le budget de l’éducation en termes réels jusqu’à l’équilibrage des comptes publics puis affirmer un principe de stabilisation de la part de la dépense d’éducation dans le PIB. Cela doit permettre d’augmenter la dépense par élève de l’ordre de 20 % à l’horizon de dix ans."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "81cd58717dcc": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 29,
+        "quote": "Proposition 189. Revaloriser les métiers pédagogiques d’au moins 10 % et organiser une conférence sociale des métiers pédagogiques pour engager la transformation des cadres du métier, en profitant d’une plus grande disponibilité du bâti scolaire pour assurer des permanences éducatives, la diversification des tâches éducatives au cours de l’année et au cours d’une carrière pour articuler des équipes pédagogiques multidisciplinaires et fortement autonomes."
+      },
+      "phasing": null
+    },
+    "ea22987a1bf7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a95bf734f3a0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1272300f886d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "afa2c08947a0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "709f8c64f12d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5e0c6a04f1b1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "398520e9c848": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c99d5e06e62b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d235ad047c6d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fa4d670a039b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9b893011d99d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": null,
+        "page": 29,
+        "quote": "Proposition 200. Faire remonter le niveau en mathématiques et en compréhension de l’écrit, où les résultats dans les études PISA montrent une chute préoccupante, en en faisant une priorité nationale et un chantier présidentiel, avec pour objectif clair de remonter l’évaluation de 20 points l’équivalent d’une année de scolarité, à la fin du quinquennat."
+      }
+    },
+    "ee9d165763c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3c882c3c1491": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5498c8c4cbc0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "18ce6ed5aa2a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cdc6f1204843": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e242f83c52e5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8d762c40e0a9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "96b89a605e98": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e044310254cb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "256188f2c69c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "acf314835842": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9bfdb4fe4033": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1f53335f0e46": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "771d17e71baa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "abc1487a0e4a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "da748f5cb506": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "43022a98bdaa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cfabe8f61b00": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e0a84c893823": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 31,
+        "quote": "Proposition 219. Réduire de moitié l’usage des phytosanitaires d’ici 2030 et restaurer haies, bandes enherbées et mares ; principe d’un « excédent naturel »"
+      }
+    },
+    "86a815132376": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "56817175f5e3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f5565aa9de00": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8bd15d7b9c9e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": null,
+        "page": 31,
+        "quote": "Proposition 223. Créer un statut d’exploitations familiales visant à maintenir 400 000 exploitations agricoles familiales à la fin du quinquennat. Ce statut entrainera des critères de taille et une contractualisation des services environnementaux et collectifs rémunérés par la collectivité. Il sera appuyé par une foncière publique et des dispositifs de prêts."
+      }
+    },
+    "615885d6f84d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ffd8e74f2866": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": null,
+        "page": 31,
+        "quote": "Proposition 225. Créer un fonds national de transition agricole, alimenté notamment par le Fonds France, visant à financer la conversion à l’agriculture biologique pour atteindre 20 % des exploitations agricoles en bio d’ici la fin du quinquennat, notamment pour financer les trois années critiques où les rendements baissent avant que les prix de vente ne progressent (avances remboursables, prêts à taux nul et garanties, accessibles par un guichet unique)."
+      }
+    },
+    "243d72a42878": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8b6a66c951a2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f7f2129b38a5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "89210d9c1425": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e2adaeab3780": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "87fa6f863328": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2031,
+        "page": 32,
+        "quote": "Proposition 231. Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036 et rendre les dividendes directement aux Français à travers l’abondement des livrets personnels auprès du Fonds France, dans le cadre de la retraite par capitalisation publique."
+      }
+    },
+    "173f75f86e52": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fee5d60285e7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6d37f0cf575d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7d6513d42946": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "468ce67573c4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0efb4a2869af": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c79072912c47": {
+      "legalRoute": {
+        "value": "negociation_sociale",
+        "page": 32,
+        "quote": "Proposition 238. Défendre le rôle des PME dans le tissu économique français à travers un cadre de simplification administrative négocié avec les organisations représentatives, des dispositifs ciblés de soutien à la trésorerie et aux fonds propres et l’accès facilité à la commande publique."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5ce0ce9092cd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb9480d9fbc6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f92286f312a5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd00d205bfdc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c963d53adda8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f4db1f524a6c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1183a7e57770": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 33,
+        "quote": "Proposition 245. Instaurer une taxation à l’acte sur les contenus générés par IA à vocation culturelle et de divertissement, pour abonder un fonds de financement de la création humaine. Ce mécanisme doit être pensé à l’échelle européenne pour avoir une portée maximale."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "dbf50bbad9ef": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 33,
+        "quote": "Proposition 246. Créer un statut des artistes assurant aux créateurs un revenu garanti de 1 000 euros par mois, des droits et des moyens de poursuivre leur travail créatif dans le cadre de chambres des artistes départementales, régionales et nationales, toutes disciplines artistiques confondues, avec des instances démocratiquement élues. Elles auront vocation à structurer les relations des artistes avec les collectivités territoriales et le Ministère de la Culture et disposeront de moyens propres sous forme de cotisations et de budgets pluriannuels de fonctionnement."
+      },
+      "phasing": null
+    },
+    "231dde6fc25c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8ec4ec10f5d8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1142db383170": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "98eaca12db68": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 34,
+        "quote": "Proposition 250. Nous déploierons une stratégie “Grands réseaux” en partenariat avec l’Union Européenne pour financer la modernisation et l’adaptation des principales infrastructures : électricité et bornes publiques de recharge (dont régulation de l’interopérabilité des offres commerciales), eau potable, communications, gaz pour planifier son démantèlement ordonné ou sa reconversion, lorsque ce sera possible : avec pour levier financier le Fonds France et les contributions du niveau européen."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "9e94e47da2cf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "08236101f391": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3cd201c54a1e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8646b96d5436": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3ee026237bd8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4e747f8f37a0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "aa840f296638": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fcde17d2bbb0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}
