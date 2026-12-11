@@ -149,7 +149,7 @@ for (const f of (await readdir(extractionDir)).filter((f) => f.endsWith(".json")
   outputChars += (await stat(resolve(extractionDir, f))).size;
 }
 const tok = (chars: number) => chars / CHARS_PER_TOKEN;
-const extractIn = 2 * (tok(corpusChars) + corpus.units.length * tok(await promptChars("extract-v1.md"))); // extractions A et B
+const extractIn = 2 * (tok(corpusChars) + corpus.units.length * tok(await promptChars("extract-v2.md"))); // extractions A et B
 const extractOut = 2 * tok(outputChars);
 const measureChars = JSON.stringify(published).length / published.length;
 const crossIn = published.length * (tok(measureChars) + tok(await promptChars("crosscheck-v1.md")));
@@ -192,7 +192,7 @@ Lecteur : ${verdictsFile.lecteur}. Consigne : ${verdictsFile.consigne}
 ${verdicts.filter((v) => v.sens === "incorrect" || v.parametres === "faux").map((v) => `- ${v.id} : sens ${v.sens}, paramètres ${v.parametres}${v.note ? ` — ${v.note}` : ""}`).join("\n") || "- aucun"}
 
 ## Coût d'une extraction par l'API (estimation ≈)
-Volumes réels : corpus ${corpusChars.toLocaleString("fr-FR")} caractères (${corpus.units.length} pages), sorties d'extraction ${outputChars.toLocaleString("fr-FR")} caractères, ${published.length} mesures. Hypothèses : ≈ ${CHARS_PER_TOKEN} caractères par jeton ; deux extractions indépendantes (A et B), chaque page envoyée avec le prompt \`extract-v1\` ; relecture croisée de chaque mesure (\`crosscheck-v1\`, ≈ 200 jetons de sortie) ; tarifs de \`src/cost.ts\` (USD par million de jetons), sans cache.
+Volumes réels : corpus ${corpusChars.toLocaleString("fr-FR")} caractères (${corpus.units.length} pages), sorties d'extraction ${outputChars.toLocaleString("fr-FR")} caractères, ${published.length} mesures. Hypothèses : ≈ ${CHARS_PER_TOKEN} caractères par jeton ; deux extractions indépendantes (A et B), chaque page envoyée avec le prompt \`extract-v2\` ; relecture croisée de chaque mesure (\`crosscheck-v1\`, ≈ 200 jetons de sortie) ; tarifs de \`src/cost.ts\` (USD par million de jetons), sans cache.
 
 | Modèle | Coût par programme | Avec l'API Batch (−50 %) |
 |---|---|---|

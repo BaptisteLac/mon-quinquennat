@@ -79,9 +79,14 @@ Reporter chiffres, coûts, exemples d'erreurs et décision dans [`RESULTATS.md`]
 - **Coût extrapolé** proportionnellement au nombre de caractères (`--all` donne le coût réel). Tarifs Anthropic dans `src/cost.ts`, relevés le 2026-10-06 ; les autres via `PRICE_<MODELE>`, le taux de change via `EUR_PER_USD`.
 - **Accès réseau** : la collecte doit pouvoir joindre le site du candidat. Dans un environnement cloud Claude Code, ajouter son domaine aux domaines autorisés (`npm run collect` passe alors par le proxy de l'environnement grâce à `NODE_USE_ENV_PROXY=1`) ; dans GitHub Actions (pipeline), l'accès est ouvert.
 
+## Attributs de scénario (« Et si… »)
+Chaque mesure peut porter `scenario` : voie juridique, évolution du montant, rythme, chacun avec sa citation exacte ou `null`. Extraction en session : `data/extractions/<corpus>/scenario.json` (par clé de mesure, comme `relecture.json`, couvrant tout le corpus) ; `npm run scenario-candidates -- --corpus <id>` liste les citations d'une mesure qui contiennent un mot fondateur, pour le repassage d'un programme déjà extrait. À l'ingestion, le contrôle « attributs cités » retire tout attribut dont la citation est introuvable ou ne contient pas le mot attendu (`packages/schema/src/scenario-cues.ts`). Pour réingérer un programme extrait en v1 : `npm run ingest -- --corpus <id> --prompt-version extract-v1`.
+
 ## Fichiers
 ```
-prompts/extract-v1.md       prompt d'extraction (versionné, empreinte stockée dans chaque exécution)
+prompts/extract-v2.md       prompt d'extraction (versionné, empreinte stockée dans chaque exécution) ;
+                            v2 ajoute les attributs de scénario (voie juridique, indexation, rythme), chacun cité
+prompts/extract-v1.md       version précédente (programmes extraits avant le 2026-12-10)
 prompts/crosscheck-v1.md    prompt de relecture croisée
 src/                        code testé (vitest) : collecte, texte HTML et PDF, corpus, contrôles,
                             appariement, indicateurs, rapport

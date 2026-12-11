@@ -21,3 +21,11 @@ Aucune.
 ## En attente (0)
 
 Aucune.
+
+## Attributs de scénario (164 mesures)
+
+- `legalRoute` : 24 cité(s) (accord_international 13, loi 8, negociation_sociale 2, referendum 1), 140 non précisé(s)
+- `indexation` : 5 cité(s) (montant_en_euros 4, taux 1), 159 non précisé(s)
+- `phasing` : 9 cité(s) (immediat 3, echeance 3, progressif 3), 155 non précisé(s)
+
+Retirés par le contrôle « attributs cités » : 0

@@ -21,6 +21,8 @@ export const CHECK_LABELS: Record<Check, string> = {
   double_extraction: "Deux lectures indépendantes trouvent les mêmes chiffres.",
   vraisemblance: "Le résultat est vraisemblable sur des profils de référence.",
   neutralite: "Le résumé est neutre, rédigé sur le même modèle pour tous.",
+  attributs_cites:
+    "Chaque attribut de scénario (voie juridique, évolution du montant, rythme) a sa citation exacte, qui contient le mot qui le fonde ; sinon il est retiré.",
 };
 
 /** Contrôles passés par chacune des mesures publiées, dans l'ordre du pipeline. */

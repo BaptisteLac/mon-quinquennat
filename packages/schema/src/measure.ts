@@ -342,10 +342,108 @@ export const ContextFact = z.object({
   dataSourceId: z.string(),
 });
 
+/* ------------------------------------------------------------------ */
+/* 5 bis. Scénarios « Et si… » : axes communs et attributs cités        */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Axes des scénarios (liste fermée) : le même réglage s'applique à tous les programmes.
+ * Pas d'axe propre à un candidat, pas d'étiquette « optimiste » ou « pessimiste ».
+ * Les règles d'axe sont du code testé ; elles lisent seulement les attributs cités ci-dessous.
+ */
+export const ScenarioAxis = z.enum([
+  /** « Tel qu'annoncé » ou « à la première loi de finances qui suit » : lit `phasing` (et `schedule`). */
+  "calendrier",
+  /** « Majorité absolue » ou « sans majorité » : lit `legalRoute`. */
+  "majorite",
+  /** Prévisions publiques d'inflation : lit `indexation`. */
+  "inflation",
+  /** Scénarios du Conseil d'orientation des retraites : lit `indexation` des mesures de retraite. */
+  "retraites",
+]);
+export type ScenarioAxis = z.infer<typeof ScenarioAxis>;
+
+/** Voie juridique écrite dans le programme (« par référendum », « dès la loi de finances »). */
+export const LegalRoute = z.enum([
+  "decret",
+  "ordonnance",
+  "loi",
+  "loi_organique",
+  "loi_de_finances",
+  "loi_de_financement_secu",
+  "revision_constitutionnelle",
+  "referendum",
+  /** Décision ou accord européen ou international (traité, règle de l'UE, ONU). */
+  "accord_international",
+  "negociation_sociale",
+]);
+export type LegalRoute = z.infer<typeof LegalRoute>;
+
+/** Comment un montant évolue dans le temps, d'après le texte. */
+export const Indexation = z.enum([
+  /** Montant en euros écrit, sans règle d'évolution écrite. */
+  "montant_en_euros",
+  /** Taux ou part en pourcentage : suit de lui-même l'assiette. */
+  "taux",
+  /** Indexé ou revalorisé sur les prix, l'inflation. */
+  "indexe_prix",
+  /** Indexé ou revalorisé sur les salaires ou le SMIC. */
+  "indexe_salaires",
+  /** Gel, désindexation, sous-indexation, « année blanche ». */
+  "gel",
+]);
+export type Indexation = z.infer<typeof Indexation>;
+
+/** Rythme de mise en œuvre, d'après le texte. */
+export const Phasing = z.enum([
+  /** « Dès », « le premier jour », « dans les cent jours ». */
+  "immediat",
+  /** « Progressivement », « par étapes », « chaque année ». */
+  "progressif",
+  /** Une échéance : « d'ici 2030 », « en 2029 », « à la fin du quinquennat ». */
+  "echeance",
+]);
+export type Phasing = z.infer<typeof Phasing>;
+
+/**
+ * Attributs de scénario d'une mesure, extraits du programme. Chacun a sa citation exacte, ou vaut `null` :
+ * « non précisé par le programme ». Jamais déduit, jamais complété : une règle d'axe qui a besoin d'une
+ * valeur absente applique sa règle par défaut, écrite et identique pour tous.
+ */
+export const ScenarioAttributes = z
+  .object({
+    /** Version du prompt d'extraction qui a produit ces attributs. */
+    promptVersion: z.string().min(1),
+    legalRoute: z.object({ value: LegalRoute, source: SourceQuote }).strict().nullable(),
+    indexation: z.object({ value: Indexation, source: SourceQuote }).strict().nullable(),
+    phasing: z
+      .object({
+        value: Phasing,
+        /** Année écrite dans la citation (« d'ici 2030 »), sinon null. */
+        year: z.number().int().min(2026).max(2100).nullable(),
+        source: SourceQuote,
+      })
+      .strict()
+      .nullable(),
+  })
+  .strict();
+export type ScenarioAttributes = z.infer<typeof ScenarioAttributes>;
+export type ScenarioAttributeName = "legalRoute" | "indexation" | "phasing";
+
+/** Attributs que lit chaque axe. */
+export const AXIS_ATTRIBUTES: Record<ScenarioAxis, readonly ScenarioAttributeName[]> = {
+  calendrier: ["phasing"],
+  majorite: ["legalRoute"],
+  inflation: ["indexation"],
+  retraites: ["indexation"],
+};
+
 /**
  * Contrôles automatiques. Les programmes officiels font foi : les contrôles vérifient que l'extraction
  * ne change ni les phrases (citation exacte), ni les chiffres (chiffres fidèles), ni le sens (relecture du sens).
  * `relecture_croisee`, `double_extraction`, `vraisemblance` et `neutralite` sont facultatifs.
+ * `attributs_cites` vérifie les attributs de scénario (citation exacte et mot attendu) ; il ne compte pas
+ * dans le score : un attribut qui échoue est retiré (« non précisé »), la mesure reste publiée.
  */
 export const CheckId = z.enum([
   "format",
@@ -356,6 +454,7 @@ export const CheckId = z.enum([
   "double_extraction",
   "vraisemblance",
   "neutralite",
+  "attributs_cites",
 ]);
 
 export const Measure = z.object({
@@ -381,6 +480,8 @@ export const Measure = z.object({
     "inconnu",
   ]),
   schedule: Schedule,
+  /** Absent : mesure pas encore passée à l'extraction des attributs de scénario. */
+  scenario: ScenarioAttributes.optional(),
   effects: z.array(Effect),
 
   /** Une hausse de TVA qui finance une baisse d'impôt : on relie les deux pour que le ticket montre qui paie. */

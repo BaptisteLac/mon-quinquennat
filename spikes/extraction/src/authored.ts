@@ -5,7 +5,7 @@
  */
 import { z } from "zod";
 import { START_OF_TERM } from "./figures.js";
-import { LlmMeasure } from "./llm-schema.js";
+import { LlmMeasure, LlmScenario } from "./llm-schema.js";
 
 /** Règle unique pour tous les candidats quand le programme ne donne pas de date. */
 export const DEFAULT_SCHEDULE = {
@@ -56,6 +56,8 @@ export const AuthoredMeasure = z
     legalPath: s.legalPath.default("inconnu"),
     schedule: s.schedule.default(DEFAULT_SCHEDULE),
     effects: z.array(AuthoredEffect).default([]),
+    /** Le plus souvent absent : les attributs de scénario d'une session sont dans scenario.json (voir plus bas). */
+    scenario: s.scenario,
   })
   .strict();
 
@@ -65,6 +67,19 @@ export const AuthoredFile = z.object({ measures: z.array(AuthoredMeasure) }).str
 export function toLlmMeasure(m: z.infer<typeof AuthoredMeasure>): LlmMeasure {
   return LlmMeasure.parse(m);
 }
+
+/**
+ * data/extractions/<corpus>/scenario.json : attributs de scénario des mesures d'un corpus, par clé de mesure
+ * (comme relecture.json), extraits en session avec le prompt `promptVersion`. Un fichier séparé ne touche
+ * pas aux extractions déjà relues. Quand il existe, il couvre toutes les mesures du corpus.
+ */
+export const ScenarioFile = z
+  .object({
+    promptVersion: z.string().min(1),
+    measures: z.record(z.string(), LlmScenario.strict()),
+  })
+  .strict();
+export type ScenarioFile = z.infer<typeof ScenarioFile>;
 
 export const MeaningReviews = z.record(
   z.string(),

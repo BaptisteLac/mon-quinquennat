@@ -1,0 +1,1199 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "d5cf72c76688": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "18bebdd3e610": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3e78f367776f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3f45891aa6bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e3a432551236": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "64c2751413f4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d990d115a2a3": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 20,
+        "quote": "Une revalorisation de 200 euros nets par mois pour les enseignants dès 2027, qui peut atteindre 500 euros nets en milieu de carrière."
+      },
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 20,
+        "quote": "Une revalorisation de 200 euros nets par mois pour les enseignants dès 2027, qui peut atteindre 500 euros nets en milieu de carrière."
+      }
+    },
+    "1e7e1955f977": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fd5694ca1109": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fc359b1f5bd7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b4cf16bbcea2": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 24,
+        "quote": "La mesure doit être inscrite dans la loi de programmation pour l'École, votée dès 2027, pilotée par un Ministre maintenu cinq ans en poste."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 24,
+        "quote": "Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège."
+      }
+    },
+    "7476487332ac": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 25,
+        "quote": "Gabriel Attal veut nommer un ministre de l'Éducation nationale pour cinq ans, numéro deux du Gouvernement. Il pilote une loi de programmation pour l'École, votée dès 2027, qui fixe les objectifs et les moyens pour toute la durée du mandat."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 25,
+        "quote": "Gabriel Attal veut nommer un ministre de l'Éducation nationale pour cinq ans, numéro deux du Gouvernement. Il pilote une loi de programmation pour l'École, votée dès 2027, qui fixe les objectifs et les moyens pour toute la durée du mandat."
+      }
+    },
+    "44acc1920f83": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9ec3cebf4949": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3da406df3b54": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8ff74c5ed51c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2bbd251565f2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "996ce3f9ac87": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 31,
+        "quote": "Moins de vingt élèves par classe en moyenne en primaire d'ici cinq ans"
+      }
+    },
+    "5fa69f6a1d3a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "26a0814a9fb8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d590643d757d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cc41d0b84ba3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e985801f6076": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 36,
+        "quote": "Adapter toutes les écoles au changement climatique en cinq ans"
+      }
+    },
+    "14d6c5791094": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "69aa29a88300": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8b2d973be27b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b5095ba5f131": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1a37a63df662": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6f28f371b61e": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 45,
+        "quote": "Le salaire médian s'établit aujourd'hui à 2 200 € nets par mois. Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises."
+      },
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 45,
+        "quote": "Le salaire médian s'établit aujourd'hui à 2 200 € nets par mois. Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises."
+      }
+    },
+    "b6702bd0b341": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1125ea70e183": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "16bdd2c55db2": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 48,
+        "quote": "Gabriel Attal veut rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite. La moitié reste immédiatement disponible pour le salarié."
+      },
+      "phasing": null
+    },
+    "27e5358b70eb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a4aa98e8b903": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 50,
+        "quote": "Gabriel Attal veut lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie."
+      }
+    },
+    "297751d9aa79": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8761f2849aee": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fbaa0efaad01": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e90e4b68a895": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9c6587d33f95": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 55,
+        "quote": "Diviser par deux les accidents du travail en dix ans"
+      }
+    },
+    "0d52f0384e7f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd1e137c80b4": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 43,
+        "quote": "À la naissance de chaque enfant, l’État ouvrira un plan d’épargne retraite de 1 000 euros. Les parents et les grands-parents pourront l’abonder jusqu’à ses 18 ans, avec un avantage fiscal."
+      },
+      "phasing": null
+    },
+    "eb6d2f48af75": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 44,
+        "quote": "Vingt millions de salariés formés à l'intelligence artificielle d'ici 2030, pour que la transformation des métiers ne se fasse pas contre ceux qui les exercent."
+      }
+    },
+    "5d6ec516067a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "484165dc697e": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 57,
+        "quote": "Une loi qui fixe dès 2027, pour dix ans, les règles fiscales, économiques et énergétiques, afin que ménages et entreprises sachent à quoi s'en tenir."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 57,
+        "quote": "Une loi qui fixe dès 2027, pour dix ans, les règles fiscales, économiques et énergétiques, afin que ménages et entreprises sachent à quoi s'en tenir."
+      }
+    },
+    "e01c0827bed1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1323d40b3090": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "62f7e50c4741": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "032adbc1ace7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df1a089d93c7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5d32df1536bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bf41677e4476": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "953a556313a1": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 65,
+        "quote": "Refuser le traité Mercosur en l'état, faute de garanties sur les normes sanitaires et environnementales."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c38de1c9aa1d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 66,
+        "quote": "Dès les premiers mois du mandat, Gabriel Attal veut simplifier drastiquement les règles de la commande publique pour les TPE et PME afin de libérer l'innovation. Ce chantier va de pair avec une revue complète des programmes d'armement et un nouveau Livre blanc de la défense."
+      }
+    },
+    "db40aa17d7d3": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 67,
+        "quote": "Un plan d'épargne retraite de 1 000 euros ouvert par l'État à la naissance de chaque enfant, que parents et grands-parents peuvent abonder avec des avantages fiscaux."
+      },
+      "phasing": null
+    },
+    "8163cfb21c83": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e2da7a069b59": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "532d985cc63e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "007ba77d0e25": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 71,
+        "quote": "Une loi de programmation pour le logement qui fixe un cadre stable sur cinq ans, d'abord pour la rénovation énergétique."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "6ee0ff49bb1f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fb866d223a49": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "67db2ad335a8": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 74,
+        "quote": "Étendre automatiquement à toute l'Europe l'interdiction de marchés publics prononcée dans un pays contre une entreprise chinoise trop subventionnée."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "71d6d50494a9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0f36b53026c2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "10338c91545a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b478a1cf2e29": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1f5944d48348": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 79,
+        "quote": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032, première étape avant l'équilibre."
+      }
+    },
+    "c38fa3666262": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2032,
+        "page": 80,
+        "quote": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat."
+      }
+    },
+    "2a223c09e20f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 81,
+        "quote": "Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies. Elle doit permettre de créer au moins 100 000 emplois. Ces économies ne restent pas dans les caisses : elles doivent servir à diminuer les cotisations qui pèsent sur le travail, pour rapprocher le salaire net du salaire brut."
+      }
+    },
+    "c95d8324466c": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 82,
+        "quote": "Exclure l'Éducation, les Armées, la Justice et l'Intérieur de l'effort d'économies et sanctuariser leurs budgets."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d34a30b48f4d": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 83,
+        "quote": "La trajectoire commence dès le début du quinquennat : une loi de finances rectificative doit être soumise au Parlement dans les toutes premières semaines."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2037,
+        "page": 83,
+        "quote": "Atteindre l'équilibre des comptes publics en dix ans, en 2037."
+      }
+    },
+    "1ce36f3487f1": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "gel",
+        "page": 83,
+        "quote": "L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées, réforme de l'assurance chômage, nouvelle réforme des retraites, plan contre la dérive des arrêts maladie."
+      },
+      "phasing": {
+        "value": "echeance",
+        "year": 2028,
+        "page": 83,
+        "quote": "L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées, réforme de l'assurance chômage, nouvelle réforme des retraites, plan contre la dérive des arrêts maladie."
+      }
+    },
+    "20cd2c16dc3e": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 84,
+        "quote": "Gabriel Attal veut inscrire une règle d'or d'équilibre budgétaire dans la Constitution. Il la soumettra aux Français par référendum"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5f8fafb3714a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6b06df38e76c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "98b01b6088fb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "50610099857a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bfb27203c9b4": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 89,
+        "quote": "Gabriel Attal veut instaurer la comparution immédiate pour les mineurs récidivistes, en menant à son terme la loi sur la justice des mineurs interrompue par la dissolution de 2024."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "ec72a704e7bc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "381d23d13912": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "06c6976b834c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "67d7c00533c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3f2d259f26f0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3e205413f19a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1a5545cf70d6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb401de16e7c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "10eadac325f6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a8437ccdf68b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0863435771c8": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 100,
+        "quote": "Construire de nouvelles places de prison par une loi d'exception, en finir avec les blocages qui retardent les chantiers de dix ans."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "e6d5807918be": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c498810510f5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "97615c3d4e00": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 103,
+        "quote": "Le Conseil constitutionnel a censuré une partie de ces dispositions : Gabriel Attal veut faire évoluer le cadre constitutionnel pour qu'elles s'appliquent."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5494e2733997": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e65dd4a82c12": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "46ae9874bc31": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "01ea44921d6c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "00e6717a1a99": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "385947391988": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ed049a28c0e0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "20ecbe829f31": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 113,
+        "quote": "Gabriel Attal veut que la loi impose une procédure d'urgence : saisi d'une demande d'évacuation, le juge administratif statue sous 48 heures maximum."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "162bf0f6e7e6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3b43d96256bf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df61c211c371": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5a5b952a543a": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 108,
+        "quote": "Soumettre directement aux Français, par référendum, l'interdiction des réseaux sociaux avant quinze ans."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "9e48910e5d82": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3d53ea6f1236": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b6670d052a48": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "184daba8b69f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f30bba6a5d0a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd5a52fc7c65": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e0150cbeffc2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 122,
+        "quote": "Former 200 000 professionnels de la petite enfance d'ici 2030 pour ouvrir de nouvelles places d'accueil."
+      }
+    },
+    "4f8111f02ed4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 180,
+        "quote": "Ce droit doit protéger les Français dès l'été prochain"
+      }
+    },
+    "61fda66fbaac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8ac576b20331": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "98dacbc4a1fb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "da15a22eed0b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "aa0927fb0b94": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 125,
+        "quote": "Gabriel Attal propose que, tous les deux ans, les partenaires sociaux identifient les besoins de l'économie. Le Parlement votera ensuite des quotas limitatifs, fixés par métier, par origine géographique et par nationalité."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d97fb52e0580": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 126,
+        "quote": "Inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "1041f063e087": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ebfc50d27550": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "46a7be7ef490": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b1b4f1c5426e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6fa08d0452da": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "512bbc7393d2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ddb108590d81": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 137,
+        "quote": "Mille milliards de litres d'eau économisés par an d'ici 2035 en réparant les 500 réseaux de distribution qui fuient le plus."
+      }
+    },
+    "2b3cef19da6e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "54749c718f37": {
+      "legalRoute": {
+        "value": "decret",
+        "page": 139,
+        "quote": "Gabriel Attal veut lever les freins réglementaires à la réutilisation des eaux usées. Une eau déjà collectée, déjà traitée, déjà payée sert une deuxième fois, pour l'irrigation ou le nettoyage, au lieu d'être rendue au milieu naturel."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c9075d0a22e3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "597e76fb2930": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 141,
+        "quote": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, grâce au nucléaire et aux renouvelables."
+      }
+    },
+    "c2f3d417e830": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d2829bc1be69": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9d0d14e476ea": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0d0195c1c344": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0bf8b75cf306": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "23e2be929b9a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6b3bfdf9ffe9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "56e9b4846589": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 144,
+        "quote": "Un plan Messmer II pour ramener la part des énergies fossiles de près de 60 % à 30 % en 2035, avec une électricité décarbonée, abondante et moins chère."
+      }
+    },
+    "27703f897d07": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 145,
+        "quote": "Doubler les subventions à la géoénergie, pour les porter à 160 millions d'euros par an dès 2027."
+      }
+    },
+    "59e2f4d6d1b8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2035,
+        "page": 146,
+        "quote": "Multiplier par cinq les capacités de production en géoénergie d’ici 2035"
+      }
+    },
+    "8dcd921a6d51": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7401fe6d3aaf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "372b4dec4d43": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 149,
+        "quote": "Développer la recherche sur la fusion nucléaire au niveau européen"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "2b377b51a163": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9b84af688681": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f756c0dbd291": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5b49154197c7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0c486087246a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4b97a7f19fa3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "612866fb27f9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 156,
+        "quote": "Deux cents milliards d'euros pour l'intelligence artificielle et l'innovation d'ici dix ans, à parts égales entre financement public et privé."
+      }
+    },
+    "170316ef3001": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 157,
+        "quote": "Une politique commune de l'intelligence artificielle, financée par le budget européen et par l'endettement commun, sur le modèle de la PAC."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "9664689462ad": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 158,
+        "quote": "L'objectif est de porter cette part à 20 %, par une politique IA commune adossée au budget européen et à un endettement commun."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "cdfb8cc6783a": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 159,
+        "quote": "Créer une Agence européenne pour les projets de recherche avancée de défense"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "4ec486bcfd43": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bed59dbbfcf8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "750910c5eedd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "56e010bef34e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6bcef3df63ae": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f965761e50a3": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 165,
+        "quote": "La réforme s'accompagne d'un « spoil system à la française » : les responsables placés à la tête des administrations recevront un mandat clair, appliquer le programme choisi par les Français. Ce changement passe par la Constitution."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "8c1ecec251eb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8ba13fdd7371": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 167,
+        "quote": "Soumettre une réforme institutionnelle par référendum"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "78545aba1690": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f9ac20c4ac3c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "601beeaf8bd3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "755ce1995a10": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 184,
+        "quote": "Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "c17af03f5e76": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "056f3bdabbc1": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 170,
+        "quote": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 170,
+        "quote": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs."
+      }
+    },
+    "6332634d7354": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 171,
+        "quote": "Gabriel Attal veut défendre à Bruxelles une politique agricole commune ambitieuse, avec des moyens renforcés et une part plus grande consacrée aux transformations et aux investissements d'avenir."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "7307272f23a3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 172,
+        "quote": "Publier dès 2027 un nouveau Livre blanc de la défense, avec une revue complète des programmes d'équipement."
+      }
+    },
+    "a1b5e04c5eb6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 173,
+        "quote": "Un audit complet des programmes d'armement, de leurs surcoûts et de leurs retards, dès les premiers mois du mandat."
+      }
+    },
+    "9c8a6319c66f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "07e36472972e": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 175,
+        "quote": "Un bouclier européen capable d'intercepter les missiles et les drones russes, construit avec une coalition de pays volontaires."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "4ffc6cf8888e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "097f99efe82c": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 177,
+        "quote": "Engager une fusion économique, technologique et écologique avec un noyau dur de pays européens volontaires."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 177,
+        "quote": "Gabriel Attal veut engager ce chantier dès le premier jour de son mandat, avec un noyau de quelques pays"
+      }
+    },
+    "b475a48e3e2a": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 178,
+        "quote": "Saisir les avoirs russes gelés en Europe pour financer le soutien à l'Ukraine et sa reconstruction."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "85882d2e9faa": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 179,
+        "quote": "Ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni pour préparer son retour, dans une Europe des coalitions."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "274bdfb3f88d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 3,
+        "quote": "Je fixe pour notre système éducatif un objectif simple : reprendre en dix ans l’une des premières places du classement PISA."
+      }
+    },
+    "55ceff4f4f50": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ff26dcb82fbf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 8,
+        "quote": "Pour respecter nos engagements climatiques, nous devons tripler notre rythme annuel de réduction des émissions entre maintenant et 2030 : passer de 1,8 % à 5 % par an."
+      }
+    },
+    "d6f612e97fd1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d9896d514eca": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1f4e3ee07178": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}

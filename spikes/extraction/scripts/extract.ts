@@ -21,7 +21,7 @@ import { parsePageRanges } from "../src/pdf.js";
 import { runPipeline } from "../src/pipeline.js";
 import { RunFile, sha256 } from "../src/run.js";
 
-const PROMPT_VERSION = "extract-v1";
+const PROMPT_VERSION = "extract-v2";
 const CROSSCHECK_PROMPT_VERSION = "crosscheck-v1";
 const EFFORTS = ["low", "medium", "high", "xhigh", "max"] as const;
 

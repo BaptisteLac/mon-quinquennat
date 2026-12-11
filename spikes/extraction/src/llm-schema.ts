@@ -7,7 +7,17 @@
  * Champs laissés au code, jamais au LLM : identifiants, document source, contexte chiffré,
  * chiffrages, liens de financement, vérification (`review`).
  */
-import { Measure, ProfileField, ReformLever, Theme, TicketLine, type Condition } from "@mon-quinquennat/schema";
+import {
+  Indexation,
+  LegalRoute,
+  Measure,
+  Phasing,
+  ProfileField,
+  ReformLever,
+  Theme,
+  TicketLine,
+  type Condition,
+} from "@mon-quinquennat/schema";
 import { z } from "zod";
 import type { Quoted } from "./match.js";
 
@@ -59,6 +69,24 @@ const LlmComputation = z.object({
 
 const LlmTwoLevels = z.object({ simple: z.string(), normal: z.string() });
 
+/**
+ * Attributs de scénario (prompt extract-v2) : chacun avec sa citation, ou null si le programme ne le dit pas.
+ * Vérifiés par le contrôle « attributs cités » ; un attribut qui échoue est retiré, jamais corrigé.
+ */
+export const LlmScenario = z.object({
+  legalRoute: z.object({ value: LegalRoute, page: LlmQuote.shape.page, quote: LlmQuote.shape.quote }).nullable(),
+  indexation: z.object({ value: Indexation, page: LlmQuote.shape.page, quote: LlmQuote.shape.quote }).nullable(),
+  phasing: z
+    .object({
+      value: Phasing,
+      year: z.number().int().nullable().describe("Année écrite dans la citation, sinon null"),
+      page: LlmQuote.shape.page,
+      quote: LlmQuote.shape.quote,
+    })
+    .nullable(),
+});
+export type LlmScenario = z.infer<typeof LlmScenario>;
+
 export const LlmMeasure = z.object({
   theme: Theme,
   title: z.string(),
@@ -82,14 +110,16 @@ export const LlmMeasure = z.object({
       sentence: LlmTwoLevels.nullable(),
     }),
   ),
+  /** null : extraction faite avec un prompt sans attributs de scénario (extract-v1). */
+  scenario: LlmScenario.nullable().default(null),
 });
 export type LlmMeasure = z.infer<typeof LlmMeasure>;
 
 export const LlmExtraction = z.object({ measures: z.array(LlmMeasure) });
 export type LlmExtraction = z.infer<typeof LlmExtraction>;
 
-/** Brouillon : une `Measure` complète, sauf la vérification. */
-export const MeasureDraft = Measure.omit({ review: true });
+/** Brouillon : une `Measure` complète, sauf la vérification et les attributs de scénario (ajoutés après leur contrôle). */
+export const MeasureDraft = Measure.omit({ review: true, scenario: true });
 export type MeasureDraft = z.infer<typeof MeasureDraft>;
 
 /** Placeholder explicite : la source de l'hypothèse d'une estimation est choisie par un humain, jamais par le LLM. */

@@ -34,6 +34,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -57,12 +63,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -97,6 +107,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -120,12 +136,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -160,6 +180,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -183,12 +209,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -223,6 +253,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -246,12 +282,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -285,6 +325,12 @@
         "effectiveDate": "2028-01-01",
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -330,12 +376,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -370,6 +420,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -393,12 +449,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -432,6 +492,12 @@
         "effectiveDate": "2028-01-01",
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -472,12 +538,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -512,6 +582,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -535,12 +611,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -575,6 +655,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -598,12 +684,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -638,6 +728,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -661,12 +757,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -701,6 +801,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -724,12 +830,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -764,6 +874,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -787,12 +903,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -827,6 +947,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -850,12 +976,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -890,6 +1020,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -913,12 +1049,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -953,6 +1093,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -976,12 +1122,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1016,6 +1166,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1039,12 +1195,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1079,6 +1239,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1102,12 +1268,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1142,6 +1312,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1165,12 +1341,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1205,6 +1385,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1228,12 +1414,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1268,6 +1458,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1291,12 +1487,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1331,6 +1531,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1354,12 +1560,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1
@@ -1394,6 +1604,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1417,12 +1633,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-11-03T14:50:06.111Z"
+          "at": "2026-12-10T17:06:14.226Z"
         }
       },
       "version": 1

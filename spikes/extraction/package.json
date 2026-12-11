@@ -13,7 +13,8 @@
     "ingest": "tsx scripts/ingest.ts",
     "veille": "tsx scripts/veille.ts",
     "watch": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/watch.ts",
-    "evaluate": "tsx scripts/evaluate.ts"
+    "evaluate": "tsx scripts/evaluate.ts",
+    "scenario-candidates": "tsx scripts/scenario-candidates.ts"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.87",

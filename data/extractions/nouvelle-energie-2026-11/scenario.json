@@ -1,0 +1,1479 @@
+{
+  "promptVersion": "extract-v2",
+  "measures": {
+    "28da48ebd139": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6c2fcec877f6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "67a96bd6f41f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fa9e080bf44b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "07f9677e21e6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0f8a07b72183": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0c7fbe49e105": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6c171d4c9c72": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d224584b1f63": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e3ec63676935": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df1eadc3ca10": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "99100ecef085": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "29a17fdb6c68": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f9f3c376fa79": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1766e5425a01": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6717713dcf48": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "62757ba25ca7": {
+      "legalRoute": {
+        "value": "accord_international",
+        "page": 4,
+        "quote": "La négociation d’un Traité de démocratisation de l’Europe permettra de revoir la répartition des compétences entre les institutions européennes, et de renforcer les prérogatives des institutions ayant la plus forte légitimité démocratique : le Conseil Européen et le Parlement."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "f361a7f6bf41": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "40b5eb944337": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "88e40f595914": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b01c3b621140": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "68cd7ee2e2b8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4ec86d3b9c88": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f96b765f9bdc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e6821bdf03e1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "51d6769cbf1e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0339c43ae302": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "09baa575a131": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c43a912d7811": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5c36686649c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cac47cd53a08": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 16,
+        "quote": "Le principe de précaution doit être supprimé de la constitution et remplacé par un principe de responsabilité."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "723fb1ab4c8c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "70b07ad4329d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "292afd3ae0d2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9dd1526ae0f6": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 5,
+        "quote": "conserver un socle de pension minimale par répartition pour tous les retraités, attribué à tous sans condition dès l’âge de 65 ans, complété par un minimum-vieillesse à hauteur de 1000 euros par mois."
+      },
+      "phasing": null
+    },
+    "befbb59aa25e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 5,
+        "quote": "La transition entre le système actuel et le nouveau se fera par tranches successives, soit environ 8 tranches, pour atteindre un montant de capitalisation évalué à 116 milliards d’euros, soit environ 40% du montant total des retraites."
+      }
+    },
+    "e40d2bc4b629": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "47dfbdd162a0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "342ce4e68e35": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1beee1dba200": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 6,
+        "quote": "Pour garantir son effectivité et son efficacité ce plan doit être déployé sur 10 ans."
+      }
+    },
+    "e8dabe65a073": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "83e28af495fd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "59aec5ff50c5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f0c3ddda9110": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "30feef8fbae8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "49b683740def": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3d3522e9ff66": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0eb97d8c06e3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "17dab9658aec": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5807fea79331": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c6c3f98f7a79": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "30eeba6d1b8e": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 6,
+        "quote": "La condition pour réaliser cette révolution de la politique d’immigration est de se libérer des contraintes imposées par les juges nationaux en vertu des traités internationaux signés par la France. Cela peut passer par une révision constitutionnelle, par des renégociations de traités internationaux, voire par d’autres dispositifs juridiques à imaginer. Un référendum sera nécessaire."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "0f7d0bc69baf": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fff4921ab3ad": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "095719b062a5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 7,
+        "quote": "La carte scolaire sera assouplie progressivement puis supprimée, en liaison avec une plus grande autonomie des programmes et des pédagogies."
+      }
+    },
+    "49402038b0fc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a6fc9af5bab5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b598ea3c36da": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 9,
+        "quote": "Nous proposons un droit réel au libre choix de l’école, garanti par la transparence des résultats et l’instauration progressive d’un chèque-éducation : un financement public équivalent, que la famille choisisse l’enseignement public ou privé."
+      }
+    },
+    "b6ecc4e9c30e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "60154514e246": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8d9d3970bdcb": {
+      "legalRoute": {
+        "value": "referendum",
+        "page": 61,
+        "quote": "nous organiserons un référendum sur l’organisation des pouvoirs publics et la création des Provinces. Celles-ci résulteront la fusion des régions et des départements en une cinquantaine d’entités avec un vrai pouvoir normatif local, une véritable autonomie fiscale, des compétences exclusives et non plus des compétences partagées"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "7f4a009cd49a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0904873220c8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "02c60afdf76e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e4a94869a93d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b0dce82a7493": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b4be75be8660": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "18d2a4935311": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3e7b89ca602c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "313d2afaacfe": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4ffe2553768f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fa7e205918eb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d5e266982fbe": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4f181d2f30e3": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 9,
+        "quote": "Nous proposons une augmentation de 20 % des rémunérations en cinq ans, conditionnée à une réorganisation profonde : autonomie accrue, présence renforcée dans l’établissement, formation continue obligatoire, évaluation régulière."
+      },
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 9,
+        "quote": "Nous proposons une augmentation de 20 % des rémunérations en cinq ans, conditionnée à une réorganisation profonde : autonomie accrue, présence renforcée dans l’établissement, formation continue obligatoire, évaluation régulière."
+      }
+    },
+    "da83ce3c5dbd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 9,
+        "quote": "Un corps unique d’enseignants contractuels, recrutés sur concours national, sera progressivement mis en place, avec des missions élargies et des perspectives de carrière attractives."
+      }
+    },
+    "a965a1afbc1d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "16a8679cdbb5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ef879f5f4094": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8b891df65ce5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6094a1a58b45": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "73619bf00d60": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c41626230e33": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3b5377cc798c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3916a22d1471": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7224b54a574e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9ef15e983e53": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b0131b69914a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a6ba5c8dfd28": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 33,
+        "quote": "Revaloriser les rémunérations des soignants par les économies issues de la débureaucratisation, en fonction de l’expérience et des responsabilités, avec un objectif chiffré de progression salariale sur 5 ans."
+      }
+    },
+    "2c40cde716d1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "echeance",
+        "year": 2030,
+        "page": 11,
+        "quote": "Nous voulons doubler le nombre d’étudiants en médecine d’ici 2030, supprimer Parcoursup, simplifier la LAS/PASS, autoriser l’exercice sous supervision dès la 5e année, et ouvrir tous les lieux de stage, publics comme privés."
+      }
+    },
+    "7cd60ac9f7e6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df2b80165e66": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3d6e73f785c3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "16031a983f62": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4e01a1d763ea": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "16398f7a7064": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "011abcc5b73a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "993b90946b22": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0e22f806e39c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b5ca6e749be8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "daf04523af1c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6bb6879d80eb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b2f448b68c00": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3220045c44f8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c26ef0bab5a7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a3d949cdb5aa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b75b89bad79e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ae277d4fd290": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "38ecd8a5c3eb": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 13,
+        "quote": "Inscrire la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l’intérêt national"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "8e61cb304504": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "01b2e6c5d71d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3a69aebc3e7b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b2beb448e356": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7c3b991ea514": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "28996cb06b27": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3b56ed44b621": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6fd3e611b9ba": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d5f0866dadd0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7fa194f81085": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a48e1f8f665f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "54519a196563": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dd21f63e6db5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9a3906b2904b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "29b64f60772f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "23151d55a0e9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6e91566b3607": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "94d1b6f3e05d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "f18924808b51": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c798b1e5fcfd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fbafdc8e0ff2": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "36ec99499884": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "02c702203a21": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "db77ce879a95": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "13099ab668a9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b3c7ad7cfbb7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fa57bdafdba4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "320b7928d632": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "fad8aaffbfe6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bad48e24fb74": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "be4d8e7859aa": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0a2a9d378a61": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 35,
+        "quote": "Instaurer une loi pluriannuelle de santé, sur le modèle des lois de programmation militaire ou de sécurité intérieure : vision stratégique à 3-5 ans, priorités sanitaires, moyens correspondants, engagement de suivi annuel et ajustements."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "e7e3d5fa4ab3": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e8f6ddf03382": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "653b719b0661": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df35e9d2329d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a7b948864a70": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "52a3a51db715": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cf1da76c5832": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "59b7e427466a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7803ceb440d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3869c9d3f20e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "33e3e65f6a6e": {
+      "legalRoute": {
+        "value": "ordonnance",
+        "page": 61,
+        "quote": "Ces ordonnances instaureront une règle simple : toute nouvelle norme imposera la suppression de deux normes de rang équivalent."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "904050b3fe95": {
+      "legalRoute": {
+        "value": "ordonnance",
+        "page": 61,
+        "quote": "Ces ordonnances supprimeront la moitié des 1 200 agences et opérateurs dont le coût et la redondance ne se justifient pas (480 000 agents)"
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "a353f046b4d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "2f00936950da": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5e43f46ed237": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 61,
+        "quote": "Dans les cent premiers jours : réforme de la haute fonction publique. Suppression de l’Institut National du Service Public, qui a remplacé l’ENA sans rien changer au problème de l’énarchie, qui sera remplacée par des voies d’accès diversifiées valorisant les profils opérationnels et les expériences de terrain."
+      }
+    },
+    "e2c1d1e3f631": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0b18620dd60c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "389321bee121": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0f32f125bea9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "55ecac48c641": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 60,
+        "quote": "Le premier jour : le Premier ministre devra nommer un gouvernement composé de douze ministres, pour décider plus vite et assumer davantage."
+      }
+    },
+    "b6ef9b7c8e21": {
+      "legalRoute": {
+        "value": "ordonnance",
+        "page": 60,
+        "quote": "Dans les trente premiers jours, je chargerai le Premier ministre de déposer une loi d’habilitation pour transformer l’État par ordonnances."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d7a3488389bb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e3cf25e31e65": {
+      "legalRoute": {
+        "value": "ordonnance",
+        "page": 61,
+        "quote": "Ces ordonnances incluront enfin un principe de compétitivité : toute nouvelle norme devra être accompagnée d’une évaluation de son impact sur la croissance. Si cet impact est négatif, la norme ne pourra être adoptée sans compensation explicite et réelle."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "cf01ceabbc9e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "808f0eb4b2f4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7fba4bd1732b": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0a70e99c9768": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ee02f0c1916e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "31d8b2e26cbb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "54d802fab506": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0df7afdc0e86": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5f7520dcaf89": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "78f9ca2e5930": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "52b8a159db8f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ba72de6449ae": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d1c27ce1cc33": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "880bdbe625de": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 47,
+        "quote": "Règle législative explicite : l’ABF ne peut s’opposer à des travaux d’isolation dès lors que des solutions adaptées au bâti ancien existent sur le marché. La conformité au DPE prime sur l’avis esthétique de l’ABF."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d031d33bbb43": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "01e814d3e44c": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 44,
+        "quote": "Clarifier par la loi la notion d’« extension de l’urbanisation » pour exclure les opérations de densification en tissu urbain constitué. Créer un rescrit urbanistique littoral : position opposable en trois mois avant dépôt du permis."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "0c4872c1cfc8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "edd1afcc1104": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c45099ae75ee": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e273681b720e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4b090acd3d52": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b38b4c79d9d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "752823d0d396": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 45,
+        "quote": "Relever le seuil à 50 euros. En deçà, transmission automatique à la DGFiP par les établissements financiers, sans obligation déclarative pour le contribuable."
+      },
+      "phasing": null
+    },
+    "411896be731a": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 46,
+        "quote": "Clarifier par la loi la répartition SDIS/SAMU sur un critère unique : le type d’urgence désigne immédiatement l’opérateur compétent."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "d8a32a7a88af": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cb0108bbcbfd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "49ffaf30d56f": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "e84b56e7bbb6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "57b665bbf92c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1f5156307546": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "06d65b602fe8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8d80273b1c19": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9219efcc8762": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "97f71ac4a0b9": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c5dc3c4630ec": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "676c179e9899": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ec474b66ccbc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bb20349b79d8": {
+      "legalRoute": {
+        "value": "decret",
+        "page": 48,
+        "quote": "Créer par décret simple un statut de « cabinet de télémédecine » exemptant les médecins en téléconsultation exclusive des obligations de salle d’attente et des normes d’accessibilité de locaux non destinés à accueillir du public."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "332fbeb505c8": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9f008a134241": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 51,
+        "quote": "Rendre l’obligation juridiquement opposable par loi d’application universelle, au-delà du principe déclaratif."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "97cfa5983a28": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4e4ad4010dda": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "67bf8fd7e2dc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0a5f69b923c0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6077776578ac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "70e3618e2e9c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ee114a2902ab": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "35c7fc7497d5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4f7e1ecc4afc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7d11b245b664": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "680d1cf4f3d7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1bebda02074c": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "8168c377b2b2": {
+      "legalRoute": {
+        "value": "revision_constitutionnelle",
+        "page": 71,
+        "quote": "Nous y mettrons fin en révisant l’article 55 de la constitution. Demain, quand le Parlement aura clairement décidé de s’en écarter sur un point précis, c’est la loi française qui s’appliquera, et non l’interprétation de la CEDH."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "5d97237ca399": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "83381d4b3cb0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "1212aa038033": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b7206fd927c6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "progressif",
+        "year": null,
+        "page": 125,
+        "quote": "80 milliards d’euros dès la première année, au moins 200 milliards en trajectoire"
+      }
+    },
+    "cf53edec4641": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "df42fc65cb36": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "gel",
+        "page": 132,
+        "quote": "Les pistes citées sont le plafonnement de certains revenus sociaux et la désindexation des retraites au-delà d’un seuil, de l’ordre de 2 000 euros mensuels."
+      },
+      "phasing": null
+    },
+    "6c65b91996c9": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 79,
+        "quote": "L’alignement de la CSG des actifs sur celle des inactifs, qu’il situe de mémoire à 9,2 % et 6,6 %, serait financé par la réduction d’un tiers, puis de moitié, des organismes qu’il juge inutiles."
+      },
+      "phasing": null
+    },
+    "01ec4bebd625": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "226d32f41f6d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "9f6015380a2e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 115,
+        "quote": "David Lisnard propose de suspendre pendant six mois l’obligation des certificats d’économies d’énergie sur les carburants, soit selon lui 17 centimes par litre, une baisse immédiate pour tous et sans incidence budgétaire."
+      }
+    },
+    "721636d3d499": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "875fd4a279ed": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0bf8c2e78a6e": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 114,
+        "quote": "« Alléger les impôts de production, ramener l’impôt sur les sociétés à 20 % avec une part variable laissée aux collectivités locales entre 0 et 5 % »"
+      },
+      "phasing": null
+    },
+    "97db7d2bbb68": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "montant_en_euros",
+        "page": 116,
+        "quote": "l’engagement que le plus faible salaire à temps plein dépasse d’au moins 500 euros le revenu d’assistance le plus élevé"
+      },
+      "phasing": null
+    },
+    "d9cf86b5a249": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "0f602d8b6a5a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "33aef47bd21a": {
+      "legalRoute": null,
+      "indexation": {
+        "value": "taux",
+        "page": 119,
+        "quote": "David Lisnard veut libérer totalement la transmission des entreprises des droits de succession et juge confiscatoire la fiscalité de l’héritage. Son livre estime qu’un débat sur sa suppression « ne serait pas incongru » et propose au minimum un barème fortement allégé, un taux marginal ramené à 20 % et des abattements unifiés, quel que soit le lien de parenté."
+      },
+      "phasing": null
+    },
+    "02a4274f91cb": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a726bacfc511": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "929f05e713c5": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4806edae0a40": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "5a55900462f4": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3e21d4f885cd": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "cdb07e4b6dd7": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "a4a0c0ec76ac": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "6d2db3fff45a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "dfbae5ef65dc": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "c8a070f6e483": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "bff0a81abac6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7891f0b16dc1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": 2027,
+        "page": 154,
+        "quote": "Je vous confirme ma position et la mesure que nous systématiserons à l’échelle nationale immédiatement en 2027 : l’expulsion des délinquants des HLM."
+      }
+    },
+    "f74e23657d81": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "50b528ea2562": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "ebcdec10f25d": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "b8a6903f3515": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "55d6265203af": {
+      "legalRoute": {
+        "value": "loi_de_finances",
+        "page": 158,
+        "quote": "Interrogé sur l’état des finances publiques, il affirme qu’il faut augmenter le budget de la défense et que c’est incontournable."
+      },
+      "indexation": null,
+      "phasing": null
+    },
+    "df1967facde0": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "55a9cd70c05a": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "121514135330": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "53f65dcf082e": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "d6c09aa05cb1": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "4081facb513f": {
+      "legalRoute": {
+        "value": "loi",
+        "page": 191,
+        "quote": "David Lisnard s’engage à supprimer les zones à faibles émissions par une loi dès son arrivée au pouvoir, après la censure d’une première suppression pour cavalier législatif."
+      },
+      "indexation": null,
+      "phasing": {
+        "value": "immediat",
+        "year": null,
+        "page": 191,
+        "quote": "David Lisnard s’engage à supprimer les zones à faibles émissions par une loi dès son arrivée au pouvoir, après la censure d’une première suppression pour cavalier législatif."
+      }
+    },
+    "7a8ec391aca6": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "3acd74d8a6ab": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    },
+    "7b8f7ffd55ec": {
+      "legalRoute": null,
+      "indexation": null,
+      "phasing": null
+    }
+  }
+}
