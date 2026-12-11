@@ -1,0 +1,240 @@
+{
+  "corpus": "place-publique-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction, et lecture faite après l'extraction (le corpus ne compte que 25 pages, dont 20 tirées)",
+  "date": "2026-12-10",
+  "consigne": "Relever, page par page, chaque engagement de politique publique (ce que le candidat ferait ou ferait faire une fois élu), avec sa citation exacte. Exclus : constats, chiffres de diagnostic, rappels historiques, chiffrages de financement, slogans sans action identifiable, annonces de publications à venir, exemples illustratifs de la page 23 (personnages fictifs). Un engagement qui regroupe plusieurs actions séparables est découpé ; un engagement répété sur une autre page est relevé à chaque fois.",
+  "pages": [
+    {
+      "documentId": "place-publique-2026-12-revolution-ecologique",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 2,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 5,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 6,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 8,
+      "engagements": [
+        {
+          "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution",
+          "description": "Déclarer l'état d'urgence écologique et l'inscrire dans la Constitution"
+        },
+        {
+          "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités",
+          "description": "Loi de programmation écologique"
+        },
+        {
+          "quote": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public.",
+          "description": "200 milliards d'euros d'investissement public sur le quinquennat"
+        },
+        {
+          "quote": "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032.",
+          "description": "Objectifs : neutralité carbone en 2050, dette stabilisée en 2032"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 10,
+      "engagements": [
+        {
+          "quote": "le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %",
+          "description": "Livret A doublé et fusionné avec le LDDS, rémunéré à 2,5 %"
+        },
+        {
+          "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen.",
+          "description": "Grand emprunt européen pour la transition"
+        },
+        {
+          "quote": "Sans attendre un accord, nous mobiliserons l’ensemble des financements européens disponibles.",
+          "description": "Mobiliser les financements européens disponibles"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 11,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 12,
+      "engagements": [
+        {
+          "quote": "nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes.",
+          "description": "Chèque énergie 500 € / 200 €"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 13,
+      "engagements": [
+        {
+          "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport",
+          "description": "Leasing social"
+        },
+        {
+          "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour",
+          "description": "Pompes à chaleur à 1 € par jour"
+        },
+        {
+          "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours",
+          "description": "5 000 lignes de covoiturage"
+        },
+        {
+          "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans",
+          "description": "Pass Mobilité Durable Jeunes"
+        },
+        {
+          "quote": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises.",
+          "description": "Report modal vers le ferroviaire et les mobilités douces"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 14,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 16,
+      "engagements": [
+        {
+          "quote": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité",
+          "description": "Moratoire sur les hausses de taxes sur l'électricité"
+        },
+        {
+          "quote": "nous garantirons que son prix n’augmente pas plus vite que l’inflation.",
+          "description": "Prix de l'électricité limité à l'inflation"
+        },
+        {
+          "quote": "nous multiplierons les heures creuses en journée pour les consommateurs et les TPE bénéficiant du TRVE.",
+          "description": "Heures creuses en journée"
+        },
+        {
+          "quote": "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique",
+          "description": "Batteries et plan industriel"
+        },
+        {
+          "quote": "Data centers : nous maîtriserons les installations de centres de données en veillant à leur impact sur l’environnement, au partage local de la valeur et imposerons la récupération de la chaleur fatale produite",
+          "description": "Centres de données"
+        },
+        {
+          "quote": "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire",
+          "description": "Fin du dumping, MACF, mesures miroirs"
+        },
+        {
+          "quote": "Nous tiendrons nos engagements internationaux de solidarité financière à l’égard des pays du Sud",
+          "description": "Solidarité financière avec les pays du Sud"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 17,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 18,
+      "engagements": [
+        {
+          "quote": "Droit à la fraîcheur : nous lancerons, avec les collectivités, un plan national garantissant l’accès de toutes et tous à la fraîcheur en été",
+          "description": "Droit à la fraîcheur"
+        },
+        {
+          "quote": "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées",
+          "description": "Rénovation des écoles"
+        },
+        {
+          "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes.",
+          "description": "Conditions de travail et chaleur"
+        },
+        {
+          "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile.",
+          "description": "1 Md € pour la sécurité civile"
+        },
+        {
+          "quote": "Nous adapterons les conditions d’indemnisation des sinistrés en créant un fonds d’indemnisation dédié permettant d’avancer le paiement des dommages aux sinistrés.",
+          "description": "Fonds d'indemnisation des sinistrés"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 19,
+      "engagements": [
+        {
+          "quote": "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances",
+          "description": "Loi de programmation écologique (rappel)"
+        },
+        {
+          "quote": "L’écologie inscrite dans la Constitution : l’habitabilité de la planète devient une valeur juridique cardinale, comme l’égalité ou la liberté.",
+          "description": "Écologie dans la Constitution (rappel)"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 20,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 21,
+      "engagements": [
+        {
+          "quote": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe.",
+          "description": "Flottes de l'État électriques"
+        },
+        {
+          "quote": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels.",
+          "description": "Ministres en train"
+        },
+        {
+          "quote": "Des collectivités locales, avec lesquelles nous engagerons le dialogue et auxquelles nous redonnerons les moyens de leur action, y compris en matière d’ingénierie.",
+          "description": "Moyens des collectivités"
+        },
+        {
+          "quote": "Des salariés, en renforçant leur pouvoir dans les entreprises pour construire et accompagner les transformations nécessaires.",
+          "description": "Pouvoir des salariés"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 22,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 23,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 24,
+      "engagements": []
+    }
+  ]
+}

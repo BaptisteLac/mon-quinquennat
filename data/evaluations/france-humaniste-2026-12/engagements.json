@@ -1,0 +1,671 @@
+{
+  "corpus": "france-humaniste-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement ; même modèle que l'extraction, lecture faite après l'extraction",
+  "date": "2026-12-10",
+  "consigne": "Relever, page par page, chaque engagement de politique publique (ce que le candidat ferait ou ferait faire une fois élu), avec sa citation exacte : chaque proposition numérotée, plus les engagements des textes d'introduction formulés comme des actions. Un engagement qui regroupe plusieurs actions séparables est découpé. Exclus : constats et diagnostics, rappels historiques, lettre et conclusion du candidat sans action identifiable, aperçus des propositions sur la page d'accueil (renvois tronqués vers les chapitres, déjà relevés dans les chapitres).",
+  "pages": [
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 2,
+      "engagements": []
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 3,
+      "engagements": []
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau",
+      "page": 4,
+      "engagements": []
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-1",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "En fixant par loi organique une règle pluriannuelle pour les déficits définissant une trajectoire de déficits pour les cinq années de la législature, obligeant les lois de finances annuelles à la conformité à la trajectoire et à la sincérité, sous la censure du Conseil Constitutionnel et grâce à des stabilisateurs automatiques en cas d’inaction du gouvernement lors d’un dérapage conjoncturel.",
+          "description": "Proposition 1"
+        },
+        {
+          "quote": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 (à 2,9 %) car c’est le niveau auquel nous stabiliserons le ratio de dettes par rapport à la richesse nationale.",
+          "description": "Proposition 2"
+        },
+        {
+          "quote": "En constituant une commission d’enquête exceptionnelle sur la dégradation des comptes publics depuis dix ans.",
+          "description": "Proposition 3"
+        },
+        {
+          "quote": "En fixant un prix au carbone en France, et autant que possible, dans le monde.",
+          "description": "Proposition 4"
+        },
+        {
+          "quote": "Le prix du gaz sera encadré entre un plancher égal au prix de l’électricité et un plafond égal au double du prix de l’électricité.",
+          "description": "Proposition 4 (action séparable)"
+        },
+        {
+          "quote": "En inscrivant l’objectif de la neutralité carbone en 2050 et de la limitation de l’empreinte carbone collective à 2t éqCO2 par habitant dans la Constitution dans le cadre d’une mise à jour de la Charte de l’Environnement.",
+          "description": "Proposition 5"
+        },
+        {
+          "quote": "En produisant une électricité abondante, bon marché, souveraine et décarbonée.",
+          "description": "Proposition 6"
+        },
+        {
+          "quote": "En clarifiant la comptabilité carbone nationale, pour adosser à la loi pluriannuelle de finances publiques une loi de programmation pluriannuelle de l’énergie et une trajectoire carbone effective qu’il reviendra au Haut Conseil des Finances Publiques de mesurer et publier, en intégrant le Haut Conseil pour le Climat.",
+          "description": "Proposition 7"
+        },
+        {
+          "quote": "En investissant dans la décarbonation des usages, au prix de la tonne évitée.",
+          "description": "Proposition 8"
+        },
+        {
+          "quote": "En corrigeant les inégalités de succession par une réforme de l’héritage, d’abord.",
+          "description": "Proposition 9"
+        },
+        {
+          "quote": "le surcroît de droits de succession annuel sera affecté, à parts égales, à des comptes bloqués pour chaque naissance de l’année.",
+          "description": "Proposition 9 (action séparable)"
+        },
+        {
+          "quote": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016, dans le cadre d’un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches, tout en maintenant la vitalité économique du pays en exonérant les biens professionnels nécessaires à l’activité.",
+          "description": "Proposition 10"
+        },
+        {
+          "quote": "En fixant une règle de transparence sociale sur les lois de finances, qui incombera au Haut Conseil des Finances Publiques réformé, et qui consistera avec l’aide des instituts statistiques nationaux, à déterminer l’impact social de la loi de finances, décile de population par décile de population.",
+          "description": "Proposition 11"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-2",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Créer quatre conseils réguliers, complétant le conseil des ministres, entourant le président, dotés d’un secrétaire permanent pour assurer le suivi de l’action dans les domaines vitaux de la continuité et de l’unité nationales :",
+          "description": "Proposition 12"
+        },
+        {
+          "quote": "Étendre le domaine réservé du Président de la République aux enjeux de l’Outre-mer, de la culture, ainsi que de l’Intelligence Artificielle parce que ces domaines relèvent du long terme et sont décisifs pour la sauvegarde de notre identité française, dont le Président de la République a la garde.",
+          "description": "Proposition 13"
+        },
+        {
+          "quote": "Installer cinq chantiers présidentiels avec un pilotage à l’Élysée et des équipes interministérielles dédiées, soumis à un objectif de résultat et un rapport annuel sur des défis précis de notre pays :",
+          "description": "Proposition 14"
+        },
+        {
+          "quote": "Nommer un gouvernement provisoire de la République dès la passation de pouvoir.",
+          "description": "Proposition 15"
+        },
+        {
+          "quote": "S’adresser solennellement au Parlement réuni en Congrès à Versailles à la première date possible pour fixer le cadre de l’action, les priorités du débat législatif tel qu’issu du débat présidentiel et la méthode pour chercher une majorité parlementaire capable d’investir un gouvernement.",
+          "description": "Proposition 16"
+        },
+        {
+          "quote": "Organiser des référendums réguliers pour renouer le lien entre la nation et ses institutions représentatives qui s’est défait depuis l’échec du référendum de 2005, mais les référendums à 50 %+1 déchirent le pays.",
+          "description": "Proposition 17"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-4",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Créer un consortium européen de modèles frontières pour une Intelligence artificielle souveraine, sûre et sobre pour répondre au double risque de la vassalisation par des puissances étrangères et de la domination par des puissances de marché.",
+          "description": "Proposition 39"
+        },
+        {
+          "quote": "Faire du quantique un axe majeur de notre stratégie de souveraineté.",
+          "description": "Proposition 40"
+        },
+        {
+          "quote": "Créer une autorité de sûreté de l’Intelligence Artificielle à partir des bases jetées par l’INESIA ainsi qu’un Centre d’Etudes de l’IA visant, sur le modèle du CEA, à fédérer les ressources de recherche et de développement liées à l’intelligence artificielle en France.",
+          "description": "Proposition 41"
+        },
+        {
+          "quote": "mettre en place un véritable protocole de sécurité et de responsabilité pour les IA de pointe",
+          "description": "Proposition 41 (action séparable)"
+        },
+        {
+          "quote": "Fixer un principe de transparence sur les coûts énergétiques des tokens consommés par les modèles d’IA avec obligation de communication au consommateur final.",
+          "description": "Proposition 42"
+        },
+        {
+          "quote": "Engager la procédure auprès de nos partenaires européens pour obtenir la transparence sur les consommations énergétiques et le contenu carbone des modèles d’IA étrangers et soumettre la proposition d’un assujettissement au Mécanisme d’Ajustement Carbone aux Frontières.",
+          "description": "Proposition 43"
+        },
+        {
+          "quote": "Lancer un plan de simplification et de personnalisation des démarches administratives grâce à l’IA.",
+          "description": "Proposition 44"
+        },
+        {
+          "quote": "Obliger les fournisseurs de modèles d’IA à offrir une allocation universelle de tokens, forfaitaire, comme symbole de l’adoption maîtrisée par l’ensemble de la société.",
+          "description": "Proposition 45"
+        },
+        {
+          "quote": "Définir une stratégie volontariste d’adoption de l’IA dans l’administration et démultiplier la formation de tous les fonctionnaires à l’utilisation de l’IA.",
+          "description": "Proposition 46"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-8",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.",
+          "description": "Proposition 74"
+        },
+        {
+          "quote": "Abaisser le droit de vote à 16 ans pour créer un temps d’apprentissage civique, dans le cadre de l’éducation nationale et des maisons du lien locales pour offrir des modules de débat électoral et de formation aux enjeux civiques dans le cadre de l’éducation civique.",
+          "description": "Proposition 75"
+        },
+        {
+          "quote": "Formuler le principe de l’obligation de vote, sans sanctions, assorti d’une reconnaissance et d’une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection.",
+          "description": "Proposition 76"
+        },
+        {
+          "quote": "Redonner de la liberté aux collectivités territoriales par une autonomie fiscale renforcée, en leur affectant entièrement la nouvelle taxe sur le foncier nu, avec une capacité de modulation des taux par les territoires.",
+          "description": "Proposition 77"
+        },
+        {
+          "quote": "Rendre du pouvoir d’agir aux communes en mettant à leur service un délégué déconcentré dédié par commune, le « sous-préfet aux champs », en recréant les Directions Départementales de l’Equipement, en revitalisant des administrations déconcentrées de proximité et de soutien au niveau des sous-préfectures, maillage de base de l’administration, en ouvrant le corps préfectoral rétabli aux élus locaux sur liste d’aptitude et en passant d’une logique de contrôle ex ante à une logique de responsabilité ex post pour l’action des maires dans le cadre de leur compétence générale.",
+          "description": "Proposition 78"
+        },
+        {
+          "quote": "Nourrir un dialogue régulier et structuré entre les Maires et l’Élysée par la création d’un Conseil des communes mensuel, par rotation départementale, et l’organisation annuelle d’une Assemblée générale des Maires consultée sur l’ensemble des enjeux législatifs et budgétaires impactant la vie communale.",
+          "description": "Proposition 79"
+        },
+        {
+          "quote": "Confier l’aménagement du territoire, y compris la délivrance de permis d’installation d’activités, aux régions, en lien avec le Haut Commisariat au Plan et l’Assemblée du Futur, appuyées par une DATAR régionale pour assurer la transformation économique et écologique autour d’objectifs régionaux de réaménagement du territoire, de contractualisations pluriannuelles renforcées, de mobilisation de la formation professionnelle.",
+          "description": "Proposition 80"
+        },
+        {
+          "quote": "Créer des jumelages de communes urbaines et périurbaines avec des communes rurales avec une programmation d’activités commune, d’échanges et d’accueil.",
+          "description": "Proposition 81"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-9",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Co-construire dans le cadre d’une nouvelle loi programme de développement économique, social et environnemental pour les outre-mer d’une durée de 15 ans des stratégies assurant une large autonomie de mise en œuvre, en partenariat avec les services de l’État.",
+          "description": "Proposition 82"
+        },
+        {
+          "quote": "Nommer à l’Élysée un secrétaire général aux outre-mer qui aura une capacité d’arbitrage sur tous les dossiers ultramarins.",
+          "description": "Proposition 83"
+        },
+        {
+          "quote": "Créer trois préfets maritimes dans les trois bassins Atlantique, Océan Indien et Pacifique, à Fort-de-France, Saint-Denis-de-La-Réunion et Papeete, pour une organisation efficace de l’action de l’État en mer, pour lutter par exemple contre les trafics de drogue et l’immigration illégale.",
+          "description": "Proposition 84"
+        },
+        {
+          "quote": "Affirmer la possibilité de l’évolution institutionnelle comme un outil au service de l’efficacité de l’action publique et du développement des territoires.",
+          "description": "Proposition 85"
+        },
+        {
+          "quote": "Faire retrouver la voie du consensus en Nouvelle-Calédonie en réaffirmant le rôle de facilitateur de l’État et en retrouvant la confiance des partenaires en proposant des voies nouvelles sans jamais se départir de sa neutralité, pour rétablir les voies d’une négociation sérieuse et apaisée.",
+          "description": "Proposition 86"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-10",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Conclure un Pacte de souveraineté européen pour créer un conseil de sécurité européen avec les États membres volontaires et en principe l’Allemagne, l’Espagne, l’Italie et la Pologne, cinq pays réunissant 2/3 de la population de l’UE et composant 2/3 de son PIB.",
+          "description": "Proposition 87"
+        },
+        {
+          "quote": "Réformer l’Organisation du Traité de l’Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l’Alliance, au sein duquel les États membres assureraient leur coordination, dans le cadre d’un état-major européen et assurer une interopérabilité de maîtrise strictement européenne pour toute mission sur le sol européen pour casser les chaines de dépendance actuelles.",
+          "description": "Proposition 88"
+        },
+        {
+          "quote": "Déployer une DARPA européenne avec un pilotage pluriannuel autonome à partir des dispositifs limités existants pour faire de l’Europe un territoire d’innovation duale articulant les différents domaines de rupture (Intelligence Artificielle, drones, quantique, spatial, biotech, nanotech).",
+          "description": "Proposition 89"
+        },
+        {
+          "quote": "Augmenter graduellement l’extension et le niveau du Mécanisme d’Ajustement Carbone aux Frontières (MACF) pour assurer une maîtrise de l’empreinte carbone européenne et favoriser l’installation d’industries décarbonées sur le territoire de l’UE.",
+          "description": "Proposition 90"
+        },
+        {
+          "quote": "Défendre un « Buy European Act » pour permettre l’orientation de la commande publique en fonction de critères de souveraineté et de durabilité.",
+          "description": "Proposition 91"
+        },
+        {
+          "quote": "Proposer à nos partenaires une Europe de la culture construite autour d’un statut européen de l’artiste, avec portabilité intégrale des droits sociaux et reconnaissance du temps de création comme temps de travail, grâce auquel la mobilité au-delà des frontières ne doit jamais précariser ;",
+          "description": "Proposition 92"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-12",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Redistribuer des actionnaires vers les salariés.",
+          "description": "Proposition 105"
+        },
+        {
+          "quote": "Redistribuer des inactifs vers les actifs.",
+          "description": "Proposition 106"
+        },
+        {
+          "quote": "Planifier avec les régions et les communes une montée en charge sur le quinquennat pour produire 500 000 logements par an, sans toujours construire à neuf, en favorisant la densification du bâti dans les zones en tension, en réorientant les aides à la pierre vers l’adaptation de l’offre de logements, notamment en lançant des chantiers nationaux de production de 100 000 logements sociaux par an.",
+          "description": "Proposition 107"
+        },
+        {
+          "quote": "Accélérer la production et la rénovation de logements sociaux en créant un statut de logement social coopératif, permettant la constitution d’un apport pour l’acquisition, plus tard, d’un logement du parc privé et permettant également l’association à la gouvernance et d’offrir une sécurité aux résidents.",
+          "description": "Proposition 108"
+        },
+        {
+          "quote": "Libérer la production de logements du parc privé en réformant la taxe foncière en une taxe sur le foncier nu, avec péréquation forte entre les communes, qui encourage là où c’est possible et utile la densification du bâti, en convertissant une partie des aides à la pierre éteintes dans le cadre du big bang fiscal en participations à la production et l’adaptation de logements aux côtés de bailleurs privés et en favorisant la mise en location de logements par la création d’un statut unique du bailleur privé permettant l’amortissement fiscal des travaux de construction et de rénovation.",
+          "description": "Proposition 109"
+        },
+        {
+          "quote": "en favorisant la mise en location de logements par la création d’un statut unique du bailleur privé permettant l’amortissement fiscal des travaux de construction et de rénovation.",
+          "description": "Proposition 109 (action séparable)"
+        },
+        {
+          "quote": "Faciliter le financement des projets immobiliers par la création d’une Banque publique du logement pour assurer les services spécialisés permettant de fluidifier la production de logements (prêts viagers hypothécaires, prêts hypothécaires sur la nue-propriété pour primo-accédants) notamment pour permettre aux seniors de transformer et adapter leurs logements devenus trop grands.",
+          "description": "Proposition 110"
+        },
+        {
+          "quote": "Faciliter l’accès de tous à la location sur le marché privé à travers une Garantie Locative Universelle, qui oblige tout assureur habitation à couvrir tout bailleur contre les impayés, quel que soit le locataire sous forme d’un dispositif assurantiel obligatoire.",
+          "description": "Proposition 111"
+        },
+        {
+          "quote": "Proposer des cartes-mobilité distribuées par les maires des communes de moins de 3 500 habitants sur critères de ressources et de besoins, à hauteur de 100 euros par carte, soit l’équivalent d’un plein d’essence, en partenariat avec les stations essence du bassin de vie.",
+          "description": "Proposition 112"
+        },
+        {
+          "quote": "Encadrer une obligation de desserte universelle quotidienne régulière, à prix unique par kilomètre, entre chaque préfecture et sous-préfecture pour un choc de désenclavement, et entre chaque capitale régionale et ses préfectures de département, et entre Paris et les métropoles régionales.",
+          "description": "Proposition 113"
+        },
+        {
+          "quote": "Proposer un million de véhicules électriques compacts en leasing social sur le quinquennat, en ouvrant une nouvelle tranche aux revenus intermédiaires.",
+          "description": "Proposition 114"
+        },
+        {
+          "quote": "Appels à projets de “voitures communales” créant un dispositif d’acquisition aidée de véhicules électriques pour les communes dans le cadre de projets de mobilité partagée de proximité, avec des conducteurs bénévoles pour faciliter les trajets du quotidien, notamment pour les personnes âgées et les jeunes, et appels d’offres de mobilités durables à la demande (taxis collectifs) en ruralité.",
+          "description": "Proposition 115"
+        },
+        {
+          "quote": "Donner accès aux ménages et aux entreprises à un prix avantageux de l’électricité pour inciter fortement à l’électrification des usages, grâce à des “contrats pour différence” (CfD) permettant de garantir aux consommateurs pour 95 % de leur facture électrique des prix proches du coût de production du parc électrique français, nucléaire et renouvelable, au lieu de dépendre des prix du marché européen, en général fondés sur le prix des centrales à gaz et grâce au croisement des fiscalités et parafiscalités du gaz et de l’électricité, à l’avantage du consommateur d’électricité, notamment par la suppression des Certificats d’Economie d’Energie sur l’électricité et de la Contribution Tarifaire d’Acheminement sur l’électricité (part abonnement).",
+          "description": "Proposition 116"
+        },
+        {
+          "quote": "notamment par la suppression des Certificats d’Economie d’Energie sur l’électricité et de la Contribution Tarifaire d’Acheminement sur l’électricité (part abonnement).",
+          "description": "Proposition 116 (action séparable)"
+        },
+        {
+          "quote": "Décider le déploiement de nouvelles capacités productives, technologie par technologie, en fonction du prix de production de long terme anticipé, en ajustant les appels d’offres année par année pour tenir compte des évolutions technologiques, financières et économiques.",
+          "description": "Proposition 117"
+        },
+        {
+          "quote": "Rendre obligatoire l’existence d’un rayon bio et local dans les grandes surfaces alimentaires.",
+          "description": "Proposition 118"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-13",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Garantir à chacun un accès rapide et simple à un professionnel de santé grâce à un maillage renforcé de structures de soins sur le territoire (maisons de santé pluriprofessionnelles…), le recours accru aux nouvelles technologies (téléconsultations, téléexpertise, plateformes, accompagnement IA) et la réorganisation des urgences pour assurer un tri et une orientation systématiques et efficients des patients.",
+          "description": "Proposition 122"
+        },
+        {
+          "quote": "Fournir un accompagnement personnalisé des patients, afin de créer des parcours coordonnés de soins pour les principales maladies chroniques et un référent personnel pour les personnes en Affection Longue Durée pour leur accompagnement social.",
+          "description": "Proposition 123"
+        },
+        {
+          "quote": "Placer la prévention au cœur du système de santé en accroissant de 50 % le montant des dépenses qui y sont consacrées au cours du quinquennat, en instaurant des rendez-vous de prévention selon les âges et les situations, en organisant de grandes campagnes d’information sur le tabac, l’alcool, les addictions, les maladies cardiovasculaires, les cancers, les maladies neurodégénératives, la santé mentale, la santé maternelle et infantile, les risques liés au froid et à la chaleur, et en renforçant les interdictions de publicité notamment en matière d’alimentation.",
+          "description": "Proposition 124"
+        },
+        {
+          "quote": "Faire de l’apprentissage de la prévention des risques de santé physique et psychique un élément significatif de la scolarité, de l’enseignement primaire au secondaire, en mettant l’accent sur le soin de soi et le soin des autres.",
+          "description": "Proposition 125"
+        },
+        {
+          "quote": "Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu et clarifier les rôles de l’assurance maladie et des complémentaires.",
+          "description": "Proposition 126"
+        },
+        {
+          "quote": "Lancer une plateforme numérique et téléphonique et une grande campagne nationale d’information sur les angles morts de la santé féminine, maternelle et infantile, avec un accent prioritaire sur la santé cardiaque et les risques en cas de fortes chaleurs, les caractéristiques de la ménopause, de l’endométriose, les conséquences et l’accompagnement des troubles hormonaux.",
+          "description": "Proposition 127"
+        },
+        {
+          "quote": "Donner plus de sens, de visibilité et de souplesse au système de santé en pluriannualisant l’Objectif National des Dépenses d’Assurance Maladie et en déconcentrant au niveau régional les financements hospitaliers.",
+          "description": "Proposition 128"
+        },
+        {
+          "quote": "Débureaucratiser l’hôpital et redonner du pouvoir aux équipes médicales et soignantes.",
+          "description": "Proposition 129"
+        },
+        {
+          "quote": "Donner la possibilité aux hôpitaux publics de passer au statut d’ESPIC s’ils le souhaitent.",
+          "description": "Proposition 129 (action séparable)"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-15",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Revitaliser les lieux de Protection Maternelle et Infantile et instituer trois rendez-vous de parentalité (grossesse, naissance, 6 mois) pour repérer la dépression post-partum et les violences conjugales.",
+          "description": "Proposition 141"
+        },
+        {
+          "quote": "Formaliser le cadre d’un service public territorial de la petite enfance, avec planification nationale et régionale des besoins d’ouvertures et de fermetures de place, revalorisation et formation des assistantes maternelles.",
+          "description": "Proposition 142"
+        },
+        {
+          "quote": "Généraliser les dispositifs d’écoute et de repérage face aux violences sur les enfants, avec notification automatique au juge des affaires familiales de toute mise en cause ou condamnation pénale d’un parent pour violences sur son enfant, et inversement, prise en charge intégrale du parcours de soins du psychotraumatisme (20 à 33 séances annuelles avec un psychologue conventionné).",
+          "description": "Proposition 143"
+        },
+        {
+          "quote": "prise en charge intégrale du parcours de soins du psychotraumatisme (20 à 33 séances annuelles avec un psychologue conventionné).",
+          "description": "Proposition 143 (action séparable)"
+        },
+        {
+          "quote": "Fixer un taux d’encadrement plancher dans le périscolaire interdisant la présence d’un seul adulte avec un enfant de moins de 12 ans, vérification systématique des antécédents judiciaires des intervenants.",
+          "description": "Proposition 144"
+        },
+        {
+          "quote": "vérification systématique des antécédents judiciaires des intervenants.",
+          "description": "Proposition 144 (action séparable)"
+        },
+        {
+          "quote": "Adopter un plan santé mentale pour la jeunesse avec un rendez-vous annuel à des âges clés chez un psychologue scolaire ou homologué, l’accès à la prescription sociale après évaluation, et le développement des dispositifs de pair-aidance.",
+          "description": "Proposition 145"
+        },
+        {
+          "quote": "Apprendre l’engagement et le lien par un encouragement à l’engagement dans la Réserve citoyenne avec trois journées annuelles de découverte des réserves opérationnelles et la demande d’inscription dans l’une d’entre elles, et par le suivi systématique d’une formation aux premiers secours, aux soins en santé mentale et aux soins de présence.",
+          "description": "Proposition 146"
+        },
+        {
+          "quote": "Offrir un accès à l’autonomie aux jeunes entre 18 et 25 ans en finançant des bourses d’autonomie-jeunesse pluriannuelles de 400 euros mensuels, sur projet personnel d’études ou d’entreprise, remboursables à taux zéro et sous condition de revenus sur l’imposition ultérieure sur les revenus.",
+          "description": "Proposition 147"
+        },
+        {
+          "quote": "Garantir un emploi ou une formation à tous les jeunes qui ne sont ni en emploi, ni en formation, ni scolarisés, entre 18 et 25 ans sur la base de contrats en partenariat avec les collectivités locales, le monde associatif et les missions locales.",
+          "description": "Proposition 148"
+        },
+        {
+          "quote": "Assurer des dispositifs d’aide à la parentalité dans chaque Maison du Lien en assurant accueil inconditionnel, information et prévention, activités partagées parents/enfants, espace d’échange de services entre les familles.",
+          "description": "Proposition 149"
+        },
+        {
+          "quote": "Formaliser un parcours spécifique de prévention pour vieillir en gardant son autonomie :",
+          "description": "Proposition 150"
+        },
+        {
+          "quote": "Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge, programmées sur dix ans et accompagner l’évolution des EHPAD par la formation de leurs professionnels à l’accompagnement de la fin de vie.",
+          "description": "Proposition 151"
+        },
+        {
+          "quote": "Généraliser la possibilité d’une prise en charge palliative de qualité pour toutes les personnes en fin de vie qu’elles soient à domicile ou en institutions, à travers un plan national de développement des soins palliatifs incluant une campagne d’information des citoyens, de sensibilisation et de formation du corps médical, des soignants et des bénévoles, au moins une unité de soins palliatifs et une maison d’accompagnement dans chaque département d’ici 2030, la formation des professionnels des EHPAD aux soins palliatifs.",
+          "description": "Proposition 152"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-17",
+      "page": 2,
+      "engagements": [
+        {
+          "quote": "Assurer le remboursement de l’activité physique adaptée prescrite aux personnes malades ou en perte d’autonomie et la possibilité d’inclure les activités sportives dans le cadre de la prescription sociale.",
+          "description": "Proposition 175"
+        },
+        {
+          "quote": "Créer des Maisons des sports dans chaque bassin de vie, permettant de fédérer l’action des clubs sportifs du territoire, de mutualiser la gestion des équipements, des services, des ressources et des formations et d’articuler les activités sportives du bassin avec les établissements scolaires avec le pilotage d’un directeur des sports pour chaque maison.",
+          "description": "Proposition 176"
+        },
+        {
+          "quote": "Garantir au jeune sportif la maîtrise de son patrimoine, de son image et de ses droits en étendant jusqu’à 18 ans la consignation à la Caisse des dépôts et consignations d’une part substantielle des revenus issus de son activité et de son image, en prévenant les captations indirectes et les conflits d’intérêt :",
+          "description": "Proposition 177"
+        },
+        {
+          "quote": "Conduire une politique des cafés ruraux permettant la création de dotations communales multiservices pour des cafés et des lieux de vie dans les communes de moins de 3 500 habitants, sur la base d’un plan 10 000 cafés des territoires, prévoyant sur cinq ans d’enrayer le déclin, avec l’aide de la foncière publique, et d’ouvrir plus de 1 000 nouveaux cafés et financés par des mécanismes de solidarité entre petits et grands établissements.",
+          "description": "Proposition 178"
+        },
+        {
+          "quote": "Interdire les dispositifs d’enregistrement dissimulés et garantir le droit à l’image des personnes privées, notamment en signalant de manière visible qu’un enregistrement est en cours.",
+          "description": "Proposition 179"
+        },
+        {
+          "quote": "Il faut d’une part développer une politique des lieux de vie pour que l’espace public soit à nouveau moment de rencontre.",
+          "description": "Politique des lieux de vie dans l'espace public"
+        },
+        {
+          "quote": "Il faut d’autre part une lutte adaptée contre les incivilités.",
+          "description": "Lutte adaptée contre les incivilités"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-18",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Nous déploierons un grand plan “Sororité” de niveau présidentiel, dédié à l’égalité femmes-hommes visant à consacrer dans la constitution, dès l’article 1, l’égalité réelle entre les sexes ainsi que la reconnaissance d’obligations positives plus larges pesant sur l’État pour vaincre les inégalités existantes et parvenir à une égalité réelle.",
+          "description": "Proposition 180"
+        },
+        {
+          "quote": "Ouvrir une négociation interprofessionnelle et des négociations de branches pour revaloriser les métiers à prédominance féminine, singulièrement ceux du soin, de l’éducation, du lien et de la transition.",
+          "description": "Proposition 181"
+        },
+        {
+          "quote": "Former des professionnels du suivi gynécologique et du suivi de grossesse au repérage des patientes victimes de contrôle coercitif et de violences sexuelles et sexistes, et à l’utilisation systématique des entretiens périnataux et postnataux pour la promotion d’une coparentalité responsable et non violente.",
+          "description": "Proposition 182"
+        },
+        {
+          "quote": "Renforcer le statut du parent isolé destiné à lutter contre la vulnérabilisation du parent concerné et contre celle de l’enfant.",
+          "description": "Proposition 183"
+        },
+        {
+          "quote": "Viser 50 % de filles dans les nouvelles formations d’ingénieurs et du numérique ouvertes d’ici 2035.",
+          "description": "Proposition 184"
+        },
+        {
+          "quote": "Atteindre obligatoirement au moins 40 % de chaque sexe parmi les cadres dirigeants dès 2028 et étendre l’obligation aux entreprises de 250 salariés et aux établissements publics, avec obligation de mettre en œuvre la directive européenne de 2023 sur la transparence des salaires.",
+          "description": "Proposition 185"
+        },
+        {
+          "quote": "avec obligation de mettre en œuvre la directive européenne de 2023 sur la transparence des salaires.",
+          "description": "Proposition 185 (action séparable)"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-19",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Créer un Fonds France, fonds national de souveraineté et de solidarité visant à réunir les actifs de l’État, de l’ordre de 1 200 à 1 600 milliards et à mobiliser 100 milliards supplémentaires pour l’investissement dans l’économie réelle, en fusionnant l’ensemble des gestionnaires d’actifs publics, pour constituer un pôle de gestion unique, soumis à des exigences de performance financière et à une responsabilité devant le Parlement.",
+          "description": "Proposition 186"
+        },
+        {
+          "quote": "Nous réformerons le Plan en articulant le Haut-Commissariat à la Stratégie et au Plan avec le Conseil Économique Social et Environnemental transformé en Assemblée du Futur, destiné à représenter les intérêts de long terme et à conduire avec ses déclinaisons régionales la concertation continue du plan avec les territoires et la société civile.",
+          "description": "Proposition 187"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-20",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Dans le cadre de la baisse de la démographie scolaire, sanctuariser le budget de l’éducation en termes réels jusqu’à l’équilibrage des comptes publics puis affirmer un principe de stabilisation de la part de la dépense d’éducation dans le PIB.",
+          "description": "Proposition 188"
+        },
+        {
+          "quote": "Revaloriser les métiers pédagogiques d’au moins 10 % et organiser une conférence sociale des métiers pédagogiques pour engager la transformation des cadres du métier, en profitant d’une plus grande disponibilité du bâti scolaire pour assurer des permanences éducatives, la diversification des tâches éducatives au cours de l’année et au cours d’une carrière pour articuler des équipes pédagogiques multidisciplinaires et fortement autonomes.",
+          "description": "Proposition 189"
+        },
+        {
+          "quote": "Diversifier les situations d’apprentissage en favorisant l’aide et l’initiative personnelle.",
+          "description": "Proposition 190"
+        },
+        {
+          "quote": "Diversification des métiers pédagogiques, à travers le développement d’auxiliaires d’enseignement travaillant avec un groupe d’élèves donnés, sous l’autorité d’un enseignant référent, pour assurer des tâches de tutorat, de remédiation, d’accompagnement et d’inclusion des élèves à besoins particuliers.",
+          "description": "Proposition 191"
+        },
+        {
+          "quote": "Des expérimentations seront ouvertes à de nouveaux formats de désignation des personnels de direction dans le secondaire, sur la base de la proposition d’une liste de noms par le rectorat et l’élection par le conseil pédagogique de l’établissement.",
+          "description": "Proposition 192"
+        },
+        {
+          "quote": "Garantir l’exposition maîtrisée et graduée des enfants à l’IA.",
+          "description": "Proposition 193"
+        },
+        {
+          "quote": "Cela suppose l’interdiction effective des téléphones portables dans l’enceinte des établissements",
+          "description": "Proposition 193 (action séparable)"
+        },
+        {
+          "quote": "Le privé, largement financé sur fonds publics, doit prendre toute sa part de la mixité sociale.",
+          "description": "Proposition 194"
+        },
+        {
+          "quote": "Personnalisation des moyens de l’enseignement prioritaire en fonction des Indices de Position Sociale des élèves plutôt que de zonages rigides.",
+          "description": "Proposition 195"
+        },
+        {
+          "quote": "Renforcer l’opportunité et la rencontre pour les élèves qui en ont plus besoin, en offrant des parcours précoces de découverte des métiers et des études, en assurant un accompagnement personnalisé et humanisé d’orientation, dans lequel la plateforme Parcoursup sera recalibrée en instrument d’aide à la décision à disposition des conseillers d’orientation.",
+          "description": "Proposition 196"
+        },
+        {
+          "quote": "Il faut ouvrir des cursus de présélection des enseignants au niveau du bac réservés aux étudiants boursiers, avec des bourses renforcées, dans le cadre de licences professionnalisantes d’enseignement.",
+          "description": "Proposition 197"
+        },
+        {
+          "quote": "Créer des internats d’excellence spécialisés dans les savoir-faire et les métiers artisanaux et industriels.",
+          "description": "Proposition 198"
+        },
+        {
+          "quote": "Équilibrer les savoirs théoriques avec les savoirs pratiques (100 heures de pratique artistique annuelle, projets scientifiques et effectivité des 30 minutes quotidiennes d’activité physique à l’école) en les articulant systématiquement avec les savoirs fondamentaux et en s’appuyant sur 5 000 artistes résidents (musiciens, plasticiens, comédiens, cinéastes, écrivains) dans des établissements scolaires, prioritairement dans les zones rurales et les quartiers prioritaires.",
+          "description": "Proposition 199"
+        },
+        {
+          "quote": "Faire remonter le niveau en mathématiques et en compréhension de l’écrit, où les résultats dans les études PISA montrent une chute préoccupante, en en faisant une priorité nationale et un chantier présidentiel, avec pour objectif clair de remonter l’évaluation de 20 points l’équivalent d’une année de scolarité, à la fin du quinquennat.",
+          "description": "Proposition 200"
+        },
+        {
+          "quote": "Nous créerons des Maisons des Arts, des Maisons du Lien, des Maisons des Sciences tournées notamment vers les sciences expérimentales, des Maisons du Sport qui, sous une direction autonome, mutualiseront des équipements, des moyens et la conduite des projets éducatifs avec les enseignants.",
+          "description": "Proposition 201"
+        },
+        {
+          "quote": "Revaloriser les savoirs de la main et les parcours professionnels, notamment à travers la réservation aux bacheliers professionnels de filières d’excellence dans les métiers techniques, cuisine, artisanat d’art, chaudronnerie de spécialité, entre autres.",
+          "description": "Proposition 202"
+        },
+        {
+          "quote": "Créer un Parcours humaniste permettant de relier les compétences psychosociales et les savoirs afin de grandir en humanité de la crèche à la majorité.",
+          "description": "Proposition 203"
+        },
+        {
+          "quote": "Sécuriser les enfants dans l’espace scolaire en désignant un coordinateur de bien-être et de protection au sein de chaque établissement, avec garantie d’indépendance et en recrutant des personnels contractuels plutôt que vacataires, vérifications judiciaires régulières, formations obligatoires.",
+          "description": "Proposition 204"
+        },
+        {
+          "quote": "Conduire une politique d’inclusion ambitieuse fondée sur des enseignants spécialisés référents et des personnels pérennes, formés et reconnus.",
+          "description": "Proposition 205"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-21",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Plan recherche et enseignement supérieur centré sur les universités pour permettre d’atteindre 3 % du PIB de dépense de R&D, en mobilisant 5 milliards d’euros de crédits annuels en fin de quinquennat par des ressources propres et des crédits pluriannuels, pour rouvrir des places étudiantes.",
+          "description": "Proposition 206"
+        },
+        {
+          "quote": "Sur projet d’établissement, les frais d’inscription universitaires pourront être relevés en instaurant un mécanisme de paiement différé, échelonné et conditionnel, sur les impôts sur le revenu ultérieurs de l’étudiant.",
+          "description": "Proposition 206 (action séparable)"
+        },
+        {
+          "quote": "Créer des chaires “jeunes professeurs”, à temps limité de trois ans renouvelables une fois, sur appel à projets et liées à un budget pluriannuel de recherche permettant le recrutement de collaborateurs.",
+          "description": "Proposition 207"
+        },
+        {
+          "quote": "Faire des universités les opérateurs centraux de la formation continue diplômante et certifiante, assurer la gratuité de la VAE au bout de dix ans.",
+          "description": "Proposition 208"
+        },
+        {
+          "quote": "Faire reculer l’emploi précaire dans l’enseignement universitaire et créer un statut d’attaché permanent d’enseignement, ouvert aux enseignants du second degré et aux docteurs, pour l’enseignement dans les cycles de licence.",
+          "description": "Proposition 209"
+        },
+        {
+          "quote": "Créer, aux côtés du CNRS un Centre National de la Recherche Appliquée visant à multiplier les passerelles entre recherche fondamentale et industrie, avec une gouvernance désignée par décret du Président sur proposition du gouvernement.",
+          "description": "Proposition 210"
+        },
+        {
+          "quote": "Développer jusqu’à 2 500 contrats CIFRE pour l’emploi des doctorants en entreprise, notamment dans les secteurs prioritaires de la réindustrialisation.",
+          "description": "Proposition 211"
+        },
+        {
+          "quote": "Assouplir le statut de Jeune Entreprise Innovante pour ne pas pénaliser les entreprises dans le passage de la recherche à la production, par un dispositif d’accompagnement de l’industrialisation innovante.",
+          "description": "Proposition 212"
+        },
+        {
+          "quote": "Piloter l’aide à l’innovation par une différenciation et un meilleur ciblage du Crédit Impôt Recherche permettant de mieux connaître les besoins et les préférences des entreprises, et de le cibler pleinement sur la recherche deeptech et l’innovation de rupture, avec un choix entre deux options, laissé librement aux entreprises entre un taux d’aide nettement plus élevé qu’aujourd’hui et un contrôle plus approfondi, pour les start-ups et l’innovation profonde, ou un abattement général, plus faible qu’aujourd’hui mais semi-automatique, pour le développement continu.",
+          "description": "Proposition 213"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-chapitre-24",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Nous protégerons les droits cognitifs et avancerons vers une déclaration des droits cognitifs signée au Palais de Chaillot en 2028.",
+          "description": "Proposition 242"
+        },
+        {
+          "quote": "Maîtriser le temps d’exposition des enfants aux écrans par l’interdiction des algorithmes de défilement infini qui captent l’attention, notamment des jeunes.",
+          "description": "Proposition 243"
+        },
+        {
+          "quote": "Maîtriser l’impact de l’IA sur la création artistique en labellisant les productions assistées par l’IA, en encadrant l’usage de l’intelligence artificielle dans la création culturelle par un cadre éthique et légal clair :",
+          "description": "Proposition 244"
+        },
+        {
+          "quote": "Instaurer une taxation à l’acte sur les contenus générés par IA à vocation culturelle et de divertissement, pour abonder un fonds de financement de la création humaine.",
+          "description": "Proposition 245"
+        },
+        {
+          "quote": "Créer un statut des artistes assurant aux créateurs un revenu garanti de 1 000 euros par mois, des droits et des moyens de poursuivre leur travail créatif dans le cadre de chambres des artistes départementales, régionales et nationales, toutes disciplines artistiques confondues, avec des instances démocratiquement élues.",
+          "description": "Proposition 246"
+        },
+        {
+          "quote": "Créer des Maisons des Arts dans chaque bassin de vie, assurant la diffusion de la création artistique et l’accès à la culture à l’échelle du territoire, en mobilisant les artistes en résidence du réseau et les initiatives locales.",
+          "description": "Proposition 247"
+        },
+        {
+          "quote": "Défendre les petites salles du spectacle vivant par un mécanisme de solidarité professionnelle permettant de financer la diffusion des œuvres à travers une taxe sur les billets d’entrée dans les grandes salles, incluant les festivals à but lucratif, finançant les projets dans les petites salles.",
+          "description": "Proposition 248"
+        }
+      ]
+    },
+    {
+      "documentId": "france-humaniste-2026-12-programme-reussir-a-nouveau-conclusion",
+      "page": 1,
+      "engagements": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "corpusId": "place-publique-2026-12",
+  "candidateId": "c-05",
+  "manifestSha256": "0bbfc8e25edbdc8f609ae583d89b34471bd6aa28e6a85ece3419e6df41d6fdd4",
+  "seed": 2027,
+  "readOn": "2026-12-10",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-10), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction, et lecture faite après l'extraction (le corpus ne compte que 25 pages, dont 20 tirées)",
+    "precision": "Claude (session Claude Code, 2026-12-10), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction"
+  },
+  "checks": {
+    "citations": {
+      "k": 33,
+      "n": 33
+    },
+    "figures": {
+      "k": 33,
+      "n": 33
+    },
+    "autoValidated": {
+      "k": 33,
+      "n": 33
+    }
+  },
+  "recall": {
+    "k": 31,
+    "n": 31,
+    "low": 0.889740999265246,
+    "high": 1,
+    "pages": 20
+  },
+  "precision": {
+    "k": 31,
+    "n": 33,
+    "low": 0.8039341828220181,
+    "high": 0.9832194695709291
+  },
+  "parameters": {
+    "k": 17,
+    "n": 17,
+    "low": 0.8156763396284354,
+    "high": 1
+  },
+  "errorFree": {
+    "k": 31,
+    "n": 33,
+    "low": 0.8039341828220181,
+    "high": 0.9832194695709291
+  },
+  "discrepancies": [
+    {
+      "measureId": "m-b35e63c67c6f",
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « La France proposerait à ses partenaires un grand emprunt » est plus faible que « nous lancerons avec nos partenaires européens un grand emprunt »."
+    },
+    {
+      "measureId": "m-f5d7115c639a",
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « la France sortirait du libre-échange » est plus fort que « en sortant des logiques de libre-échange »."
+    }
+  ]
+}

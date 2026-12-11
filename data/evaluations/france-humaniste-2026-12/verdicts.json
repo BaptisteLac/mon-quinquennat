@@ -1,0 +1,170 @@
+{
+  "corpus": "france-humaniste-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction",
+  "date": "2026-12-10",
+  "consigne": "Sens : la fiche (titre, résumés, phrases d'effet) dit ce que dit la citation, sans ajout, omission qui change le sens, ni engagement plus fort ou plus faible. Paramètres : taux, montants, durées, seuils et date d'effet conformes au programme ; « sans_parametre » si la fiche n'en porte aucun.",
+  "verdicts": {
+    "m-53f0c83105f2": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-d352cb639bd8": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-56a8f7b165f3": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-9a07cfe5f1eb": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-313bc31937e6": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-dde60b18f538": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-ddff98b418a4": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-c4941c8d941c": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-787b1d39a232": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-66debaafb731": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-190d73acd1b7": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-203c50772f22": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-876cd32fd0ad": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-b4d891fae00e": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-ca530464f560": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-6792b078d75c": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-1c04aac3a5d7": {
+      "sens": "correct",
+      "parametres": "justes",
+      "note": "Date d'effet par défaut : la citation fixe un objectif d'accord au sommet de Genève de juin 2027, repris dans le résumé, pas une date d'entrée en vigueur."
+    },
+    "m-5229c29b0f6f": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-b9bd642836bc": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-dcfa9bf2761d": {
+      "sens": "correct",
+      "parametres": "justes",
+      "note": "« à terme » lu comme la fin de la bascule sur dix ans, ce que dit la phrase « sur une période de dix ans, avec pour effet d'augmenter à terme »."
+    },
+    "m-5b7dfeb8ce34": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-69b2cbd9c258": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-2ead6dbd9dfc": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-5e437dd36534": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-abd36c3dcc1d": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-ea22987a1bf7": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-afa2c08947a0": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-5498c8c4cbc0": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-256188f2c69c": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-1f53335f0e46": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-da748f5cb506": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-cfabe8f61b00": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f5565aa9de00": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-8bd15d7b9c9e": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-ffd8e74f2866": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-f7f2129b38a5": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-89210d9c1425": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-6d37f0cf575d": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-dbf50bbad9ef": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-9e94e47da2cf": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    }
+  }
+}

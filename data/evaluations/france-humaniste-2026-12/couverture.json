@@ -1,0 +1,11 @@
+{
+  "corpus": "france-humaniste-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-10)",
+  "consigne": "Pour chaque engagement non apparié automatiquement (citations trop différentes), chercher une mesure publiée qui porte le même engagement ; ne la retenir que si elle en reprend l'objet, même avec une autre citation.",
+  "couvertures": {
+    "Il faut d’une part développer une politique des lieux de vie pour que l’espace public soit à nouveau moment de rencontre.": {
+      "measureId": "m-5f8c28d428b6",
+      "note": "La proposition 178, juste après sur la même page, met en œuvre cette politique des lieux de vie (dotations pour des cafés et des lieux de vie dans les petites communes)."
+    }
+  }
+}

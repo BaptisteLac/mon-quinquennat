@@ -1,18 +1,15 @@
 {
-  "corpus": "renaissance-2026-12",
-  "candidate": "c-06",
+  "corpus": "france-humaniste-2026-12",
+  "candidate": "c-07",
   "start": [
-    "https://attalpresident.fr/programme"
+    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
   ],
   "include": [
-    "https://attalpresident.fr/programme/mesures/",
-    "https://attalpresident.fr/programme/education",
-    "https://attalpresident.fr/programme/travail-salaires",
-    "https://attalpresident.fr/programme/frontieres",
-    "https://attalpresident.fr/programme/intelligence-artificielle",
-    "https://attalpresident.fr/programme/dette-de-letat",
-    "https://attalpresident.fr/programme/dette-ecologique",
-    "https://attalpresident.fr/programme/thematiques/"
+    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+  ],
+  "exclude": [
+    "https://lafrancehumaniste.fr/statuts.pdf",
+    "https://lafrancehumaniste.fr/reglement-interieur.pdf"
   ],
   "render": true
 }
