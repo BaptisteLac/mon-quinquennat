@@ -39,6 +39,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "revision_constitutionnelle",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 8,
+            "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -62,12 +75,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -102,6 +119,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "loi",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 8,
+            "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités"
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -125,12 +155,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -165,6 +199,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -188,12 +228,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -233,6 +277,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -256,12 +306,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -291,6 +345,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "accord_international",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 9,
+            "quote": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -314,12 +381,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -359,6 +430,20 @@
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 9,
+            "quote": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+          }
+        }
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -382,12 +467,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -417,6 +506,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -440,12 +535,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -475,6 +574,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "taux",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 10,
+            "quote": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+          }
+        },
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -498,12 +610,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -538,6 +654,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "accord_international",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 10,
+            "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -561,12 +690,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -605,6 +738,27 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 12,
+            "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+          }
+        },
+        "phasing": {
+          "value": "immediat",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 12,
+            "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+          }
+        }
       },
       "effects": [
         {
@@ -645,12 +799,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -689,6 +847,27 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+          }
+        },
+        "phasing": {
+          "value": "progressif",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+          }
+        }
       },
       "effects": [
         {
@@ -731,12 +910,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -770,6 +953,19 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+          }
+        },
+        "phasing": null
       },
       "effects": [
         {
@@ -817,12 +1013,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -852,6 +1052,20 @@
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2035,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours"
+          }
+        }
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -875,12 +1089,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -914,6 +1132,19 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans"
+          }
+        },
+        "phasing": null
       },
       "effects": [
         {
@@ -956,12 +1187,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -996,6 +1231,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1019,12 +1260,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1068,6 +1313,20 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2035,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 15,
+            "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+          }
+        }
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1091,12 +1350,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1131,6 +1394,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1154,12 +1423,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1189,6 +1462,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1212,12 +1491,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1247,6 +1530,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1270,12 +1559,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1304,6 +1597,12 @@
         "effectiveDate": "2028-01-01",
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -1344,12 +1643,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1378,6 +1681,12 @@
         "effectiveDate": "2028-01-01",
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -1418,12 +1727,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1453,6 +1766,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1476,12 +1795,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1511,6 +1834,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1534,12 +1863,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1569,6 +1902,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1592,12 +1931,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1627,6 +1970,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1650,12 +1999,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1689,6 +2042,12 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -1729,12 +2088,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1763,6 +2126,12 @@
         "effectiveDate": "2027-08-22",
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
       },
       "effects": [
         {
@@ -1805,12 +2174,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1840,6 +2213,19 @@
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "negociation_sociale",
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 18,
+            "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1863,12 +2249,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1897,6 +2287,20 @@
         "effectiveDate": "2027-06-01",
         "dateOrigin": "annoncee"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "source": {
+            "documentId": "place-publique-2026-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 18,
+            "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+          }
+        }
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1920,12 +2324,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -1955,6 +2363,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -1978,12 +2392,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -2023,6 +2441,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -2046,12 +2470,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -2081,6 +2509,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -2104,12 +2538,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
@@ -2139,6 +2577,12 @@
         "dateOrigin": "estimee",
         "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
       },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
       "effects": [],
       "financesMeasureIds": [],
       "costEstimates": [],
@@ -2162,12 +2606,16 @@
           {
             "id": "relecture_sens",
             "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
           }
         ],
         "extractedBy": {
           "model": "session Claude Code",
           "promptVersion": "extract-v1",
-          "at": "2026-12-10T11:28:52.742Z"
+          "at": "2026-12-11T15:11:04.912Z"
         }
       },
       "version": 1
