@@ -1,0 +1,303 @@
+{
+ "corpus": "renaissance-2026-12-12",
+ "lecteur": "Claude (session Claude Code, 2026-12-12), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction. Corpus recollecté après la restructuration du site du 11 décembre 2026. Rappel calculé après les corrections tirées de ces lectures : 3 sous-mesures ajoutées le 2026-12-12 (levée des obstacles et volet sobriété du plan Messmer II, « pas d'interdiction sans solution, pas de surtransposition ») ; avant elles, 42 engagements sur 45 étaient couverts (93,3 %)",
+ "date": "2026-12-12",
+ "consigne": "Relever, page par page, chaque engagement de politique publique (ce que le candidat ferait ou ferait faire une fois élu), avec sa citation exacte. Exclus : constats, chiffres de diagnostic, rappels historiques, chiffrages de financement, slogans sans action identifiable, listes « Autres mesures » et « Dans les actualités » (renvois vers d'autres pages), listes de mesures des pages de priorités et de chapitres (renvois vers les pages-mesures, relues à part), pages « Proposition des jeunes du Pacte pour la jeunesse » (le site précise qu'elles ne figurent pas parmi les mesures du candidat). Un engagement qui regroupe plusieurs actions séparables est découpé.",
+ "pages": [
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA, à tous les niveaux de qualification, y compris dans les TPE et les PME, dans les ETI comme dans les grands groupes.",
+     "description": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA, à tous les niveaux de qualification, y compris dans les TPE et les PME, dans les ETI comme dans les grands groupes."
+    },
+    {
+     "quote": "La formation s'accompagne d'un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises",
+     "description": "La formation s'accompagne d'un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises"
+    },
+    {
+     "quote": "une révision en profondeur de l'AI Act européen, déséquilibré au détriment de la liberté d'entreprendre",
+     "description": "une révision en profondeur de l'AI Act européen, déséquilibré au détriment de la liberté d'entreprendre"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-reconversion-geoenergie",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie.",
+     "description": "Gabriel Attal veut lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-prix-planchers-agricoles",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Il propose des prix planchers indexés sur les coûts de production dans les filières structurantes du lait, de la viande et des céréales.",
+     "description": "Il propose des prix planchers indexés sur les coûts de production dans les filières structurantes du lait, de la viande et des céréales."
+    },
+    {
+     "quote": "Il veut aussi une loi Egalim européenne contre les contournements.",
+     "description": "Il veut aussi une loi Egalim européenne contre les contournements."
+    },
+    {
+     "quote": "Ces prix planchers s'accompagnent d'une contractualisation pluriannuelle de trois à cinq ans imposée à la grande distribution.",
+     "description": "Ces prix planchers s'accompagnent d'une contractualisation pluriannuelle de trois à cinq ans imposée à la grande distribution."
+    },
+    {
+     "quote": "des clauses miroir dans les accords commerciaux",
+     "description": "des clauses miroir dans les accords commerciaux"
+    },
+    {
+     "quote": "le refus du traité Mercosur",
+     "description": "le refus du traité Mercosur"
+    },
+    {
+     "quote": "pas d'interdiction sans solution, pas de surtransposition des normes européennes",
+     "description": "pas d'interdiction sans solution, pas de surtransposition des normes européennes"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-aucune-hausse-impots",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat",
+     "description": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat"
+    },
+    {
+     "quote": "Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution",
+     "description": "Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution"
+    },
+    {
+     "quote": "poursuivre la baisse des impôts de production",
+     "description": "poursuivre la baisse des impôts de production"
+    },
+    {
+     "quote": "Les droits de succession et la fiscalité de l'assurance-vie n'augmenteront pas non plus.",
+     "description": "Les droits de succession et la fiscalité de l'assurance-vie n'augmenteront pas non plus."
+    },
+    {
+     "quote": "Il veut même permettre aux grands-parents de transmettre à leurs petits-enfants comme ils le font avec leurs enfants.",
+     "description": "Il veut même permettre aux grands-parents de transmettre à leurs petits-enfants comme ils le font avec leurs enfants."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-ia-traitement-judiciaire",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut faire entrer l'intelligence artificielle à tous les étages du traitement judiciaire.",
+     "description": "Gabriel Attal veut faire entrer l'intelligence artificielle à tous les étages du traitement judiciaire."
+    },
+    {
+     "quote": "Les outils de travail quotidiens des greffiers et des magistrats doivent aussi être modernisés.",
+     "description": "Les outils de travail quotidiens des greffiers et des magistrats doivent aussi être modernisés."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-interconnecter-fichiers",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut interconnecter complètement les fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale.",
+     "description": "Gabriel Attal veut interconnecter complètement les fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-renseignement-ofmin",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN).",
+     "description": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN)."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Des représentants des associations de victimes y siégeront",
+     "description": "Des représentants des associations de victimes y siégeront"
+    },
+    {
+     "quote": "son président sera auditionné chaque année par le Parlement",
+     "description": "son président sera auditionné chaque année par le Parlement"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-juge-statue-sous-quarante-huit-heures",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "saisi d'une demande d'évacuation, le juge administratif statue sous 48 heures maximum",
+     "description": "saisi d'une demande d'évacuation, le juge administratif statue sous 48 heures maximum"
+    },
+    {
+     "quote": "la création du délit de maintien illicite, qui donne aux préfets le pouvoir d'ordonner l'expulsion",
+     "description": "la création du délit de maintien illicite, qui donne aux préfets le pouvoir d'ordonner l'expulsion"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-stabilite-prix-electricite",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal prend un engagement de stabilité des prix de l'électricité pour les cinq prochaines années.",
+     "description": "Gabriel Attal prend un engagement de stabilité des prix de l'électricité pour les cinq prochaines années."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-plan-messmer-2",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "d'ici 2028, la consommation d'électricité doit augmenter de 10 % en remplaçant le pétrole et le gaz. La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035, avant la neutralité carbone en 2050.",
+     "description": "d'ici 2028, la consommation d'électricité doit augmenter de 10 % en remplaçant le pétrole et le gaz. La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035, avant la neutralité carbone en 2050."
+    },
+    {
+     "quote": "Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme",
+     "description": "Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme"
+    },
+    {
+     "quote": "Il s'engage à lever chaque obstacle réglementaire ou organisationnel, sans affaiblir la sûreté.",
+     "description": "Il s'engage à lever chaque obstacle réglementaire ou organisationnel, sans affaiblir la sûreté."
+    },
+    {
+     "quote": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
+     "description": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
+    },
+    {
+     "quote": "Le plan vise un mégawattheure à 75 euros pour les ménages",
+     "description": "Le plan vise un mégawattheure à 75 euros pour les ménages"
+    },
+    {
+     "quote": "un mégawattheure inférieur à 50 euros pour les entreprises",
+     "description": "un mégawattheure inférieur à 50 euros pour les entreprises"
+    },
+    {
+     "quote": "Gabriel Attal veut amplifier le leasing social et l'ouvrir aux voitures électriques d'occasion",
+     "description": "Gabriel Attal veut amplifier le leasing social et l'ouvrir aux voitures électriques d'occasion"
+    },
+    {
+     "quote": "il veut étendre le bonus électrique aux véhicules d’occasion",
+     "description": "il veut étendre le bonus électrique aux véhicules d’occasion"
+    },
+    {
+     "quote": "électrifier les poids lourds et multiplier les bornes de recharge",
+     "description": "électrifier les poids lourds et multiplier les bornes de recharge"
+    },
+    {
+     "quote": "Il veut aussi développer les pompes à chaleur, la géothermie et les réseaux de chaleur.",
+     "description": "Il veut aussi développer les pompes à chaleur, la géothermie et les réseaux de chaleur."
+    },
+    {
+     "quote": "Le volet sobriété consiste à faire la chasse au gaspillage, à commencer par l'État.",
+     "description": "Le volet sobriété consiste à faire la chasse au gaspillage, à commencer par l'État."
+    },
+    {
+     "quote": "un inventaire minier dès fin 2027 pour rouvrir des mines en Europe",
+     "description": "un inventaire minier dès fin 2027 pour rouvrir des mines en Europe"
+    },
+    {
+     "quote": "une filière européenne de recyclage des métaux critiques et des terres rares",
+     "description": "une filière européenne de recyclage des métaux critiques et des terres rares"
+    },
+    {
+     "quote": "La France doit viser 30 % de ses besoins couverts par la réutilisation et le recyclage.",
+     "description": "La France doit viser 30 % de ses besoins couverts par la réutilisation et le recyclage."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-fusion-nucleaire-europe",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut réunir les meilleurs ingénieurs européens autour de la fusion nucléaire.",
+     "description": "Gabriel Attal veut réunir les meilleurs ingénieurs européens autour de la fusion nucléaire."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-valoriser-dechets-nucleaires",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut lancer un grand programme de recherche consacré à la fermeture du cycle nucléaire.",
+     "description": "Gabriel Attal veut lancer un grand programme de recherche consacré à la fermeture du cycle nucléaire."
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-plan-france-2040",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut porter l'effort à 200 milliards d'euros d'ici 2040, partagés à égalité entre financement public et privé.",
+     "description": "Gabriel Attal veut porter l'effort à 200 milliards d'euros d'ici 2040, partagés à égalité entre financement public et privé."
+    },
+    {
+     "quote": "L'argent doit passer par des contrats et des commandes publiques plutôt que par des subventions",
+     "description": "L'argent doit passer par des contrats et des commandes publiques plutôt que par des subventions"
+    },
+    {
+     "quote": "un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA",
+     "description": "un crédit d'impôt productivité pour aider les PME et les ETI à adopter l'IA"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-mesures-retour-royaume-uni-union-europeenne",
+   "page": 1,
+   "engagements": [
+    {
+     "quote": "Gabriel Attal veut ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni, avec un objectif clair : préparer les conditions d'une future réadhésion.",
+     "description": "Gabriel Attal veut ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni, avec un objectif clair : préparer les conditions d'une future réadhésion."
+    },
+    {
+     "quote": "Gabriel Attal propose de dépasser la règle de l'unanimité",
+     "description": "Gabriel Attal propose de dépasser la règle de l'unanimité"
+    }
+   ]
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-urgences-refonder-l-ecole",
+   "page": 1,
+   "engagements": []
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-urgences-et-la-dette-climatique",
+   "page": 1,
+   "engagements": []
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-vies-meilleures-travailler-mieux",
+   "page": 1,
+   "engagements": []
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-autre-presidence-partager-le-pouvoir",
+   "page": 1,
+   "engagements": []
+  },
+  {
+   "documentId": "renaissance-2026-12-12-programme-autre-presidence-simplifier",
+   "page": 1,
+   "engagements": []
+  }
+ ]
+}

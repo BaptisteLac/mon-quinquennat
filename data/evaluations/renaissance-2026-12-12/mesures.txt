@@ -1,0 +1,1044 @@
+===== m-d5cf72c76688 =====
+{
+ "title": "Plan Voltaire : trente minutes d'esprit critique par jour à l'école",
+ "summary": {
+  "simple": "Chaque jour, les élèves auraient trente minutes consacrées à l'esprit critique.",
+  "normal": "Rituel scolaire quotidien de trente minutes consacré à l'esprit critique, au décryptage de l'information et à l'argumentation, dès le plus jeune âge."
+ },
+ "subMeasures": [
+  {
+   "text": "Trois exercices principaux : prendre du recul sur l'actualité, remonter aux sources, argumenter son opinion",
+   "source": {
+    "documentId": "renaissance-2026-12-12-programme-mesures-plan-voltaire-esprit-critique",
+    "page": 1,
+    "quote": "Trois exercices y tiennent la place principale : prendre du recul sur l'actualité, remonter aux sources, argumenter son opinion de manière critique."
+   }
+  }
+ ],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-d5cf72c76688-e1",
+   "ticketLine": "ecole",
+   "section": "vie",
+   "appliesTo": {
+    "field": "enfantsAgeBand",
+    "op": "in",
+    "value": [
+     "3_10",
+     "11_17"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Tes enfants auraient chaque jour trente minutes d'exercices d'esprit critique à l'école.",
+    "normal": "Rituel quotidien de trente minutes : prendre du recul sur l'actualité, remonter aux sources, argumenter."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-plan-voltaire-esprit-critique p. 1) : Plan Voltaire : trente minutes d'esprit critique par jour
+CITATION (renaissance-2026-12-12-programme-mesures-plan-voltaire-esprit-critique p. 1) : Trente minutes consacrées chaque jour à l'esprit critique, au décryptage de l'information et à l'argumentation, dès le plus jeune âge.
+CITATION (renaissance-2026-12-12-programme-mesures-plan-voltaire-esprit-critique p. 1) : Il propose un « plan Voltaire » : chaque jour, un rituel scolaire de trente minutes consacrées au développement de l'esprit critique.
+CITATION (renaissance-2026-12-12-programme-mesures-plan-voltaire-esprit-critique p. 1) : Trois exercices y tiennent la place principale : prendre du recul sur l'actualité, remonter aux sources, argumenter son opinion de manière critique.
+
+===== m-fc359b1f5bd7 =====
+{
+ "title": "Rétablir un certificat d'études en fin de CM2, nécessaire pour entrer au collège",
+ "summary": {
+  "simple": "Un examen en fin de CM2 vérifierait la lecture, l'écriture et le calcul avant le collège.",
+  "normal": "Certificat d'études rétabli en fin de CM2, nécessaire pour entrer au collège ; les élèves qui échouent suivent une année passerelle."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-fc359b1f5bd7-e1",
+   "ticketLine": "ecole",
+   "section": "vie",
+   "appliesTo": {
+    "field": "enfantsAgeBand",
+    "op": "in",
+    "value": [
+     "3_10"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Ton enfant passerait un examen en fin de CM2 avant d'entrer au collège.",
+    "normal": "Certificat d'études en fin de CM2 (lecture, écriture, calcul) ; en cas d'échec, année passerelle."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-certificat-etudes-cm2 p. 1) : Rétablir un certificat d'études en fin de CM2
+CITATION (renaissance-2026-12-12-programme-mesures-certificat-etudes-cm2 p. 1) : Un examen en fin de CM2 pour vérifier la lecture, l'écriture et le calcul avant l'entrée au collège.
+CITATION (renaissance-2026-12-12-programme-mesures-annee-passerelle p. 1) : Gabriel Attal veut rétablir un certificat d'études à la fin du CM2, nécessaire pour pouvoir rentrer au collège.
+CITATION (renaissance-2026-12-12-programme-mesures-certificat-etudes-cm2 p. 1) : Les élèves qui échouent ne sont pas sanctionnés, ils sont accompagnés : ils suivent une année passerelle pour reprendre les fondamentaux.
+
+===== m-8ff74c5ed51c =====
+{
+ "title": "Fermer les cent collèges qui concentrent le plus de difficultés",
+ "summary": {
+  "simple": "Les cent collèges les plus en difficulté seraient fermés et leurs élèves accueillis ailleurs.",
+  "normal": "Fermeture des 100 collèges qui concentrent le plus de difficultés ; leurs élèves sont accueillis dans d'autres établissements, pour la mixité sociale et la réussite scolaire."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-fermer-cent-colleges-difficulte p. 1) : Fermer les cent collèges qui concentrent le plus de difficultés
+CITATION (renaissance-2026-12-12-programme-mesures-fermer-cent-colleges-difficulte p. 1) : Fermer les cent collèges qui concentrent le plus de difficultés et accueillir les élèves dans d'autres établissements qui leur offrent plus de chances de réussir.
+CITATION (renaissance-2026-12-12-programme-mesures-fermer-cent-colleges-difficulte p. 1) : Gabriel Attal veut fermer les 100 collèges qui concentrent le plus fortement ces difficultés. Leurs élèves sont accueillis dans d'autres établissements, avec un double objectif : la mixité sociale et la réussite scolaire.
+
+===== m-5fa69f6a1d3a =====
+{
+ "title": "Créer un corps professionnel pour les accompagnants d'élèves en situation de handicap (AESH)",
+ "summary": {
+  "simple": "Les accompagnants d'élèves en situation de handicap auraient un statut avec une carrière.",
+  "normal": "Création d'un corps professionnel pour les AESH : perspectives de carrière et de revalorisation, formation, promotions et évolutions vers d'autres fonctions de l'Éducation nationale."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-corps-professionnel-aesh p. 1) : Un véritable corps professionnel pour les AESH
+CITATION (renaissance-2026-12-12-programme-mesures-corps-professionnel-aesh p. 1) : Un véritable corps professionnel pour les accompagnants d'élèves en situation de handicap, qui n'existe pas aujourd'hui : pour créer des parcours professionnels, mieux former et mieux accompagner les élèves.
+CITATION (renaissance-2026-12-12-programme-mesures-corps-professionnel-aesh p. 1) : Ce statut leur ouvre des perspectives de carrière et de revalorisation, de formation, des promotions et des évolutions vers d'autres fonctions au sein de l'Éducation nationale.
+
+===== m-26a0814a9fb8 =====
+{
+ "title": "Poursuivre la revalorisation des AESH",
+ "summary": {
+  "simple": "La rémunération des accompagnants d'élèves en situation de handicap augmenterait de nouveau.",
+  "normal": "Poursuite de la revalorisation des AESH, financée par les moyens libérés par la baisse du nombre d'élèves ; le montant n'est pas précisé."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-aesh-cent-euros-corps-dedie p. 1) : Revaloriser les AESH
+CITATION (renaissance-2026-12-12-programme-mesures-aesh-cent-euros-corps-dedie p. 1) : Poursuivre la revalorisation des accompagnants d'élèves en situation de handicap.
+CITATION (renaissance-2026-12-12-programme-mesures-aesh-cent-euros-corps-dedie p. 1) : Les moyens libérés par la baisse du nombre d'élèves doivent servir à mieux rémunérer les professeurs et les personnels comme les AESH.
+
+===== m-d590643d757d =====
+{
+ "title": "Réduire la durée initiale des études et tourner l'enseignement supérieur vers l'emploi",
+ "summary": {
+  "simple": "Les études seraient plus courtes et plus tournées vers l'emploi, pour travailler plus tôt.",
+  "normal": "Enseignement supérieur davantage tourné vers l'emploi, valorisation des métiers manuels, techniques et industriels et réduction de la durée initiale des études."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-entrer-plus-tot-vie-active p. 1) : Entrer plus tôt dans la vie active
+CITATION (renaissance-2026-12-12-programme-mesures-entrer-plus-tot-vie-active p. 1) : Un enseignement supérieur qui mène vers l’emploi, réduire la durée initiale des études et valoriser les métiers manuels, techniques et industriels.
+
+===== m-69aa29a88300 =====
+{
+ "title": "Un contrat avec une entreprise partenaire pour chaque lycéen professionnel dès la première",
+ "summary": {
+  "simple": "Chaque lycéen professionnel signerait un contrat avec une entreprise qui lui garantit un emploi ou une alternance après le diplôme.",
+  "normal": "Dès l'entrée en première, chaque lycéen professionnel signe un contrat avec une entreprise partenaire qui lui garantit un emploi après le diplôme ou une alternance."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-69aa29a88300-e1",
+   "ticketLine": "ecole",
+   "section": "vie",
+   "appliesTo": {
+    "field": "enfantsAgeBand",
+    "op": "in",
+    "value": [
+     "11_17"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Si ton enfant est en lycée professionnel, il signerait dès la première un contrat avec une entreprise.",
+    "normal": "Contrat avec une entreprise partenaire dès la première : emploi ou alternance garanti après le diplôme."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-contrat-entreprise-lyceen-professionnel p. 1) : Un contrat avec une entreprise pour chaque lycéen professionnel
+CITATION (renaissance-2026-12-12-programme-mesures-contrat-entreprise-lyceen-professionnel p. 1) : Dès l'entrée en classe de première, chaque lycéen professionnel signe un contrat avec une entreprise partenaire qui lui garantit un emploi après le diplôme ou une alternance à sa diplomation.
+
+===== m-16bdd2c55db2 =====
+{
+ "title": "Flécher obligatoirement la moitié de l'intéressement et de la participation vers l'épargne retraite",
+ "summary": {
+  "simple": "La moitié de l'intéressement et de la participation irait obligatoirement sur un plan d'épargne retraite.",
+  "normal": "Fléchage obligatoire de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite ; l'autre moitié reste immédiatement disponible."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-16bdd2c55db2-e1",
+   "ticketLine": "salaire_net",
+   "section": "portefeuille",
+   "appliesTo": {
+    "field": "situationPro",
+    "op": "eq",
+    "value": "salarie_prive"
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Si tu touches de l'intéressement ou de la participation, la moitié irait sur ton épargne retraite.",
+    "normal": "50 % de l'intéressement et de la participation fléchés vers un plan d'épargne retraite, l'autre moitié disponible tout de suite."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-interessement-vers-epargne-retraite p. 1) : Flécher la moitié de l'intéressement vers l'épargne retraite
+CITATION (renaissance-2026-12-12-programme-mesures-interessement-vers-epargne-retraite p. 1) : Orienter la moitié de l'intéressement et de la participation vers des plans d'épargne retraite, l'autre moitié restant disponible tout de suite.
+CITATION (renaissance-2026-12-12-programme-mesures-interessement-vers-epargne-retraite p. 1) : Gabriel Attal veut rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite. La moitié reste immédiatement disponible pour le salarié.
+
+===== m-fbaa0efaad01 =====
+{
+ "title": "Encourager la semaine de quatre jours à heures mensuelles constantes",
+ "summary": {
+  "simple": "La semaine de quatre jours serait encouragée là où c'est possible, sans réduire le temps de travail.",
+  "normal": "Semaine en quatre jours encouragée là où c'est possible, à nombre d'heures mensuelles constant, notamment pour ceux qui ne peuvent pas télétravailler."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-fbaa0efaad01-e1",
+   "ticketLine": "temps_travail",
+   "section": "temps",
+   "appliesTo": {
+    "field": "situationPro",
+    "op": "eq",
+    "value": "salarie_prive"
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Tu pourrais travailler sur quatre jours, avec le même nombre d'heures par mois.",
+    "normal": "Semaine de quatre jours encouragée là où c'est possible, à heures mensuelles constantes."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-semaine-quatre-jours p. 1) : Encourager la semaine en quatre jours pour ceux qui ne peuvent pas télé-travailler
+CITATION (renaissance-2026-12-12-programme-mesures-semaine-quatre-jours p. 1) : Encourager la semaine en quatre jours là où c'est possible, à nombre d'heures mensuelles constant.
+
+===== m-e90e4b68a895 =====
+{
+ "title": "Faciliter des horaires de travail adaptés à la vie de famille",
+ "summary": {
+  "simple": "Employeur et salarié pourraient adapter plus facilement les horaires à la vie personnelle.",
+  "normal": "Horaires adaptés à la situation personnelle du salarié (garde alternée, proche dépendant) quand c'est possible, à heures mensuelles égales."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-e90e4b68a895-e1",
+   "ticketLine": "temps_travail",
+   "section": "temps",
+   "appliesTo": {
+    "field": "situationPro",
+    "op": "eq",
+    "value": "salarie_prive"
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Tes horaires pourraient être adaptés à ta vie de famille, avec le même nombre d'heures.",
+    "normal": "Horaires adaptés à la situation personnelle quand c'est possible, à heures mensuelles égales."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-horaires-adaptes-vie-de-famille p. 1) : Une organisation des horaires de travail adaptés à la vie de famille
+CITATION (renaissance-2026-12-12-programme-mesures-horaires-adaptes-vie-de-famille p. 1) : Quand c’est possible, des horaires adaptés à la situation personnelle du salarié, à heures mensuelles égales.
+CITATION (renaissance-2026-12-12-programme-mesures-horaires-adaptes-vie-de-famille p. 1) : Garde alternée, proche dépendant à accompagner : la vie personnelle ne rentre pas toujours dans des horaires fixes.
+
+===== m-0d52f0384e7f =====
+{
+ "title": "Aider directement les professionnels qui dépendent de leur véhicule face à la hausse du carburant",
+ "summary": {
+  "simple": "Les professionnels qui ne peuvent pas travailler sans véhicule recevraient une aide temporaire et ciblée.",
+  "normal": "Accompagnement financier direct, temporaire et ciblé, pour les professionnels dont le métier impose un véhicule, en priorité dans les territoires ruraux, plutôt qu'une baisse de taxe générale ; les entreprises peuvent aussi aider leurs salariés sans charges ni impôts."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-0d52f0384e7f-e1",
+   "ticketLine": "transport",
+   "section": "vie",
+   "appliesTo": {
+    "all": [
+     {
+      "field": "mobilite",
+      "op": "eq",
+      "value": "voiture_thermique"
+     },
+     {
+      "field": "situationPro",
+      "op": "in",
+      "value": [
+       "independant",
+       "chef_entreprise"
+      ]
+     }
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Si ton métier impose un véhicule, tu pourrais recevoir une aide temporaire face aux prix du carburant.",
+    "normal": "Aide financière directe, temporaire et ciblée pour les professionnels dépendants de leur véhicule, en priorité en zone rurale ; montant non publié."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-aide-professionnels-vehicule p. 1) : Accompagner les professionnels dépendants d'un véhicule
+CITATION (renaissance-2026-12-12-programme-mesures-aide-professionnels-vehicule p. 1) : Un accompagnement financier direct pour les professionnels dont le métier impose un véhicule, plutôt qu'une baisse de taxe générale.
+CITATION (renaissance-2026-12-12-programme-mesures-aide-professionnels-vehicule p. 1) : Gabriel Attal veut un accompagnement financier direct pour les professionnels dépendants de leur véhicule, en priorité dans les territoires ruraux, où l'on ne peut pas travailler sans rouler.
+CITATION (renaissance-2026-12-12-programme-mesures-aide-professionnels-vehicule p. 1) : Avec des finances publiques très dégradées, l'aide doit être temporaire et ciblée sur ceux qui travaillent. Les entreprises peuvent aussi aider leurs salariés, sans charges ni impôts.
+CITATION (renaissance-2026-12-12-programme-mesures-aide-professionnels-vehicule p. 1) : L'envolée des prix du carburant ne frappe pas tout le monde de la même façon.
+
+===== m-87a31aba2ade =====
+{
+ "title": "Former 20 millions de salariés à l'intelligence artificielle",
+ "summary": {
+  "simple": "Vingt millions de salariés seraient formés à l'intelligence artificielle, y compris dans les petites entreprises.",
+  "normal": "Objectif national de former 20 millions de salariés à l'IA, à tous les niveaux de qualification, y compris dans les TPE et les PME, avec un crédit d'impôt productivité pour l'adoption de l'IA par les entreprises."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia p. 1) : Former tous les salariés à l'IA
+CITATION (renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia p. 1) : Vingt millions de salariés formés à l'intelligence artificielle, y compris dans les TPE et les PME, pour que la transformation des métiers ne se fasse pas contre ceux qui les exercent.
+CITATION (renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia p. 1) : Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA, à tous les niveaux de qualification, y compris dans les TPE et les PME, dans les ETI comme dans les grands groupes.
+CITATION (renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia p. 1) : La formation s'accompagne d'un crédit d'impôt productivité, qui finance l'adoption de l'IA dans les entreprises françaises
+
+===== m-007ba77d0e25 =====
+{
+ "title": "Voter une loi de programmation pour le logement sur cinq ans",
+ "summary": {
+  "simple": "Une loi fixerait pour cinq ans les règles du logement, d'abord pour la rénovation énergétique.",
+  "normal": "Loi de programmation pour le logement sur cinq ans, cadre stable d'abord pour la rénovation énergétique, avec trois objectifs : relancer la construction, rénover durablement, former les artisans du bâtiment."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-007ba77d0e25-e1",
+   "ticketLine": "logement",
+   "section": "vie",
+   "appliesTo": {
+    "all": []
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Les règles pour rénover ton logement seraient fixées pour cinq ans.",
+    "normal": "Loi de programmation pour le logement sur cinq ans : construction, rénovation énergétique, formation des artisans."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-loi-programmation-logement p. 1) : Une loi de programmation pour le logement sur cinq ans
+CITATION (renaissance-2026-12-12-programme-mesures-loi-programmation-logement p. 1) : Une loi de programmation pour le logement qui fixe un cadre stable sur cinq ans, d'abord pour la rénovation énergétique.
+CITATION (renaissance-2026-12-12-programme-mesures-loi-programmation-logement p. 1) : Gabriel Attal veut remettre le logement au cœur des priorités, avec trois objectifs : relancer le marché de la construction, mener une politique de rénovation durable et former les futurs artisans du bâtiment.
+
+===== m-fb866d223a49 =====
+{
+ "title": "Contrôler strictement les investissements chinois dans les infrastructures sensibles",
+ "summary": {
+  "simple": "Les investissements chinois dans les ports, les télécoms et les centres de données seraient strictement contrôlés.",
+  "normal": "Contrôle strict des investissements chinois dans les ports, les réseaux de télécommunications et les centres de données."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-controle-investissements-chinois p. 1) : Contrôler les investissements chinois dans nos infrastructures sensibles
+CITATION (renaissance-2026-12-12-programme-mesures-controle-investissements-chinois p. 1) : Un contrôle strict des investissements chinois dans les ports, les réseaux de télécommunications et les centres de données.
+
+===== m-10338c91545a =====
+{
+ "title": "Aucune hausse d'impôts pendant les cinq ans du mandat",
+ "summary": {
+  "simple": "Aucun impôt n'augmenterait pendant le mandat ; plusieurs taxes décidées depuis la dissolution seraient supprimées.",
+  "normal": "Aucune hausse d'impôt pendant le quinquennat malgré 150 milliards d'euros d'économies ; retour sur plusieurs taxes décidées depuis la dissolution, poursuite de la baisse des impôts de production ; droits de succession et fiscalité de l'assurance-vie inchangés."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-aucune-hausse-impots p. 1) : Aucune hausse d'impôts pendant 5 ans
+CITATION (renaissance-2026-12-12-programme-mesures-aucune-hausse-impots p. 1) : Aucune hausse d'impôts pendant les cinq ans du mandat : le redressement passe par les économies, pas par les impôts.
+CITATION (renaissance-2026-12-12-programme-mesures-aucune-hausse-impots p. 1) : Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat, alors qu'il propose 150 milliards d'euros d'économies. Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution et poursuivre la baisse des impôts de production. Les droits de succession et la fiscalité de l'assurance-vie n'augmenteront pas non plus.
+
+===== m-2a223c09e20f =====
+{
+ "title": "Réformer l'assurance chômage dès le début du mandat pour 5 milliards d'euros d'économies",
+ "summary": {
+  "simple": "L'assurance chômage serait réformée pour économiser 5 milliards d'euros, rendus en baisse de cotisations.",
+  "normal": "Reprise dès le début du mandat de la réforme de l'assurance chômage interrompue par la dissolution : 5 milliards d'euros d'économies, au moins 100 000 emplois visés, économies affectées à la baisse des cotisations sur le travail ; le contenu des règles n'est pas détaillé."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2027-05-14",
+  "dateOrigin": "estimee",
+  "estimationRule": "Annoncée « dès le début du mandat » : début du mandat retenu, le 14 mai 2027."
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-assurance-chomage-cinq-milliards p. 1) : Réformer l'assurance chômage et réaliser cinq milliards d'économies
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-assurance-chomage-cinq-milliards p. 1) : Une réforme de l'assurance chômage qui remet les Français dans l’emploi et dégage cinq milliards d'euros d'économies.
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-assurance-chomage-cinq-milliards p. 1) : Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies. Elle doit permettre de créer au moins 100 000 emplois. Ces économies ne restent pas dans les caisses : elles doivent servir à diminuer les cotisations qui pèsent sur le travail, pour rapprocher le salaire net du salaire brut.
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-assurance-chomage-cinq-milliards p. 1) : La réforme de l'assurance chômage engagée par Gabriel Attal lorsqu'il était Premier ministre n’a jamais été mise en oeuvre, interrompue par la dissolution.
+
+===== m-1ce36f3487f1 =====
+{
+ "title": "Année blanche en 2028, avec les petites retraites protégées",
+ "summary": {
+  "simple": "En 2028, une « année blanche » serait appliquée, les petites retraites étant protégées.",
+  "normal": "Parmi les économies sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées ; le contenu de l'année blanche et le seuil des petites retraites ne sont pas précisés."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "annoncee"
+ },
+ "effects": [
+  {
+   "id": "m-1ce36f3487f1-e1",
+   "ticketLine": "pension",
+   "section": "portefeuille",
+   "appliesTo": {
+    "field": "situationPro",
+    "op": "eq",
+    "value": "retraite"
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "En 2028, une « année blanche » est annoncée, les petites retraites étant protégées ; son effet sur ta pension n'est pas détaillé.",
+    "normal": "Année blanche en 2028 avec les petites retraites protégées ; le programme ne précise ni les prestations concernées ni le seuil des petites retraites : non calculé."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-zero-deficit-2037 p. 1) : L'effort de 150 milliards d'euros porte aux deux tiers sur les dépenses sociales : année blanche en 2028 avec les petites retraites protégées, réforme de l'assurance chômage, nouvelle réforme des retraites, plan contre la dérive des arrêts maladie.
+
+===== m-98b01b6088fb =====
+{
+ "title": "Ne pas ponctionner l'épargne des ménages pour rembourser la dette",
+ "summary": {
+  "simple": "L'épargne des Français ne serait pas utilisée pour rembourser la dette.",
+  "normal": "Aucune ponction sur l'épargne des ménages pour rembourser la dette ; redressement par 150 milliards d'euros d'économies d'ici 2032 sur l'État, les retraites, l'assurance chômage, les arrêts maladie et les collectivités."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-preserver-epargne-des-francais p. 1) : Préserver l’épargne des Français de la dette
+CITATION (renaissance-2026-12-12-programme-mesures-preserver-epargne-des-francais p. 1) : Aucune ponction sur l'épargne des ménages pour rembourser la dette : le redressement passe par la baisse des dépenses.
+CITATION (renaissance-2026-12-12-programme-mesures-preserver-epargne-des-francais p. 1) : Le redressement passe par la réduction des dépenses : 150 milliards d'euros d'économies d'ici 2032, sur le fonctionnement de l'État sur les retraites, l'assurance chômage, les arrêts maladie et les indemnités journalières, mais aussi des collectivités.
+
+===== m-ec72a704e7bc =====
+{
+ "title": "Déployer l'intelligence artificielle dans tout le traitement judiciaire",
+ "summary": {
+  "simple": "L'intelligence artificielle aiderait la justice à traiter les dossiers plus vite.",
+  "normal": "IA à tous les étages du traitement judiciaire : automatisation des tâches administratives, étude des dossiers accélérée, assistance à l'analyse des éléments à charge et à décharge ; outils des greffiers et magistrats modernisés."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-ia-traitement-judiciaire p. 1) : Accélérer les délais de jugement grâce à l’IA
+CITATION (renaissance-2026-12-12-programme-mesures-ia-traitement-judiciaire p. 1) : L'intelligence artificielle à tous les étages du traitement judiciaire, pour rendre aux magistrats le temps de juger.
+CITATION (renaissance-2026-12-12-programme-mesures-ia-traitement-judiciaire p. 1) : Elle doit automatiser les tâches administratives, accélérer l'étude des dossiers et assister l'analyse des éléments à charge et à décharge. Les outils de travail quotidiens des greffiers et des magistrats doivent aussi être modernisés.
+
+===== m-0bd82c68ab57 =====
+{
+ "title": "Boucler en trois mois les enquêtes pour viol ou agression sexuelle sur mineur",
+ "summary": {
+  "simple": "Les enquêtes pour viol ou agression sexuelle sur un mineur seraient bouclées en trois mois.",
+  "normal": "Pour toute plainte pour viol ou agression sexuelle sur mineur, enquête bouclée en trois mois, avec des délais limites aux enquêtes et aux premiers actes judiciaires, à chaque maillon de la chaîne pénale."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-procedures-mineurs-trois-mois p. 1) : Boucler en trois mois les enquêtes pour viol ou agression sexuelle sur mineur
+CITATION (renaissance-2026-12-12-programme-mesures-procedures-mineurs-trois-mois p. 1) : Une enquête bouclée en trois mois pour les viols et agressions sexuelles sur mineurs, avec des délais imposés à chaque étape.
+CITATION (renaissance-2026-12-12-programme-mesures-procedures-mineurs-trois-mois p. 1) : Des délais limites doivent s'appliquer aux enquêtes et aux premiers actes judiciaires, à chaque maillon de la chaîne pénale.
+
+===== m-e65dd4a82c12 =====
+{
+ "title": "Supprimer le juge de l'application des peines",
+ "summary": {
+  "simple": "Le juge de l'application des peines serait supprimé : la décision du tribunal serait celle appliquée.",
+  "normal": "Suppression du juge de l'application des peines ; la décision de la juridiction de jugement devient la décision appliquée ; les 450 postes de magistrat libérés sont affectés aux plaintes, aux procédures impliquant des mineurs et aux juridictions engorgées."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-suppression-juge-application-peines p. 1) : Supprimer le juge de l'application des peines
+CITATION (renaissance-2026-12-12-programme-mesures-suppression-juge-application-peines p. 1) : Supprimer le juge de l'application des peines pour libérer 450 postes de magistrat et les affecter là où la justice manque.
+CITATION (renaissance-2026-12-12-programme-mesures-suppression-juge-application-peines p. 1) : Gabriel Attal veut supprimer le juge de l'application des peines. La décision rendue par la juridiction de jugement deviendra la décision appliquée.
+CITATION (renaissance-2026-12-12-programme-mesures-suppression-juge-application-peines p. 1) : Les magistrats aujourd'hui mobilisés pour rejuger des affaires déjà jugées seront affectés là où la justice manque : le traitement des plaintes, les procédures impliquant des mineurs, les juridictions engorgées.
+
+===== m-46ae9874bc31 =====
+{
+ "title": "Ouvrir le Conseil supérieur de la magistrature aux associations de victimes",
+ "summary": {
+  "simple": "Des associations de victimes siégeraient au Conseil supérieur de la magistrature, dont le président serait auditionné chaque année par le Parlement.",
+  "normal": "Réforme des missions et de la composition du Conseil supérieur de la magistrature : représentants des associations de victimes et audition annuelle de son président par le Parlement."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature p. 1) : Réformer le Conseil supérieur de la magistrature
+CITATION (renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature p. 1) : Ouvrir le Conseil supérieur de la magistrature aux associations de victimes et faire auditionner chaque année son président par le Parlement.
+CITATION (renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature p. 1) : Il veut réformer les missions et la composition du Conseil supérieur de la magistrature.
+CITATION (renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature p. 1) : Des représentants des associations de victimes y siégeront et son président sera auditionné chaque année par le Parlement.
+
+===== m-c7e2b2bd095c =====
+{
+ "title": "Créer un droit à la climatisation et à la rénovation contre les canicules",
+ "summary": {
+  "simple": "Chacun pourrait équiper son logement contre la chaleur sans être bloqué par sa copropriété ou les règles patrimoniales.",
+  "normal": "Droit à la climatisation et à la rénovation : neutraliser les blocages des copropriétés aux installations individuelles, simplifier les contraintes des Architectes des Bâtiments de France, sanctuariser l'isolation et le rafraîchissement des bâtiments accueillant les publics fragiles, dès l'été prochain."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2027-06-21",
+  "dateOrigin": "estimee",
+  "estimationRule": "« Dès l'été prochain » dans une annonce datée du 25 juin 2026 : début de l'été 2027 retenu."
+ },
+ "effects": [
+  {
+   "id": "m-c7e2b2bd095c-e1",
+   "ticketLine": "logement",
+   "section": "vie",
+   "appliesTo": {
+    "field": "logement",
+    "op": "in",
+    "value": [
+     "locataire_prive",
+     "locataire_hlm",
+     "proprio_credit",
+     "proprio_sans_credit"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Ta copropriété ne pourrait plus bloquer sans raison l'installation d'une climatisation chez toi.",
+    "normal": "Droit à la climatisation et à la rénovation : fin des blocages de copropriété et contraintes patrimoniales simplifiées."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-droit-a-la-climatisation p. 1) : Créer un droit à la climatisation et à la rénovation
+CITATION (renaissance-2026-12-12-programme-mesures-droit-a-la-climatisation p. 1) : Un droit à la climatisation et à la rénovation, pour que chacun puisse protéger son logement des canicules.
+CITATION (renaissance-2026-12-12-programme-mesures-droit-a-la-climatisation p. 1) : Certaines copropriétés s'opposent sans raison aux installations individuelles : Gabriel Attal veut neutraliser ces blocages. Il veut aussi simplifier drastiquement les contraintes patrimoniales imposées par les Architectes des Bâtiments de France, qui empêchent trop souvent la pose de volets ou l'isolation des logements anciens.
+CITATION (renaissance-2026-12-12-programme-mesures-droit-a-la-climatisation p. 1) : L'isolation et le rafraîchissement doivent être sanctuarisés dans les bâtiments qui accueillent les publics les plus fragiles
+CITATION (renaissance-2026-12-12-programme-mesures-droit-a-la-climatisation p. 1) : Ce droit doit protéger les Français dès l'été prochain
+
+===== m-d97fb52e0580 =====
+{
+ "title": "Inscrire une « préférence travail » dans la Constitution",
+ "summary": {
+  "simple": "La Constitution donnerait la priorité à l'immigration de travail sur l'immigration familiale.",
+  "normal": "Modification de la Constitution pour y inscrire une « préférence travail » : immigration familiale réduite au profit de l'immigration professionnelle."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-preference-travail-constitution p. 1) : Affirmer une préférence travail inscrite dans la Constitution
+CITATION (renaissance-2026-12-12-programme-mesures-preference-travail-constitution p. 1) : Inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle.
+CITATION (renaissance-2026-12-12-programme-mesures-preference-travail-constitution p. 1) : Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail ».
+
+===== m-6b3bfdf9ffe9 =====
+{
+ "title": "Garantir la stabilité des prix de l'électricité pendant cinq ans",
+ "summary": {
+  "simple": "Les prix de l'électricité resteraient stables pendant cinq ans.",
+  "normal": "Engagement de stabilité des prix de l'électricité pour les cinq prochaines années, pour attirer les investissements, notamment dans l'IA."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-6b3bfdf9ffe9-e1",
+   "ticketLine": "energie",
+   "section": "portefeuille",
+   "appliesTo": {
+    "all": []
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Le prix de ton électricité resterait stable pendant cinq ans, selon l'engagement du candidat.",
+    "normal": "Engagement de stabilité des prix de l'électricité sur cinq ans ; pas de baisse chiffrée pour les ménages."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-stabilite-prix-electricite p. 1) : Garantir la stabilité des prix de l'électricité sur cinq ans
+CITATION (renaissance-2026-12-12-programme-mesures-stabilite-prix-electricite p. 1) : Des prix de l'électricité stables pendant cinq ans, pour que les entreprises puissent investir en France.
+CITATION (renaissance-2026-12-12-programme-mesures-stabilite-prix-electricite p. 1) : Gabriel Attal prend un engagement de stabilité des prix de l'électricité pour les cinq prochaines années.
+
+===== m-7401fe6d3aaf =====
+{
+ "title": "Alléger les règles des forages géothermiques peu profonds",
+ "summary": {
+  "simple": "Les forages géothermiques peu profonds seraient soumis à moins de formalités.",
+  "normal": "Allègement des règles des forages géothermiques, notamment pour les forages les moins profonds."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-simplifier-forages-geothermiques p. 1) : Simplifier les règles des forages géothermiques
+CITATION (renaissance-2026-12-12-programme-mesures-simplifier-forages-geothermiques p. 1) : Des règles allégées pour les forages géothermiques, premier frein cité par la filière.
+CITATION (renaissance-2026-12-12-programme-mesures-simplifier-forages-geothermiques p. 1) : Gabriel Attal veut alléger les règles des forages géothermiques, pour que les forages les moins profonds puissent s'exécuter sans formalité superflue.
+
+===== m-372b4dec4d43 =====
+{
+ "title": "Développer la recherche européenne sur la fusion nucléaire",
+ "summary": {
+  "simple": "Les meilleurs ingénieurs européens seraient réunis autour de la fusion nucléaire.",
+  "normal": "Recherche sur la fusion nucléaire conduite au niveau européen, en réunissant les meilleurs ingénieurs européens."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-fusion-nucleaire-europe p. 1) : Développer la recherche sur la fusion nucléaire au niveau européen
+CITATION (renaissance-2026-12-12-programme-mesures-fusion-nucleaire-europe p. 1) : Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire, l'énergie de long terme du plan Messmer II.
+
+===== m-170316ef3001 =====
+{
+ "title": "Créer une politique européenne commune de l'IA financée par un endettement commun",
+ "summary": {
+  "simple": "L'Europe aurait une politique commune de l'IA, comme la politique agricole commune, financée en commun.",
+  "normal": "Politique IA commune (PIAC) sur le modèle de la PAC, financée par le budget européen et un endettement commun ; soutien massif de l'État à Mistral, Sipearl et Arago ; révision de l'AI Act demandée."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-politique-ia-europeenne-commune p. 1) : Mener une politique européenne commune de l'intelligence artificielle
+CITATION (renaissance-2026-12-12-programme-mesures-politique-ia-europeenne-commune p. 1) : Une politique commune de l'intelligence artificielle, financée par le budget européen et par l'endettement commun, sur le modèle de la PAC.
+CITATION (renaissance-2026-12-12-programme-mesures-politique-ia-europeenne-commune p. 1) : Gabriel Attal veut que l'État soutienne massivement Mistral et accompagne les jeunes entreprises françaises de puces électroniques, Sipearl et Arago. Il demande aussi une révision en profondeur de l'AI Act
+CITATION (renaissance-2026-12-12-programme-mesures-politique-ia-europeenne-commune p. 1) : Gabriel Attal propose une politique IA commune, la PIAC, bâtie sur le modèle de la politique agricole commune et financée par le budget européen et un endettement commun.
+
+===== m-4ec486bcfd43 =====
+{
+ "title": "Remplacer les subventions par la commande publique et planifier six filières stratégiques sur dix ans",
+ "summary": {
+  "simple": "L'État passerait des commandes plutôt que de verser des subventions, et planifierait sur dix ans six filières stratégiques.",
+  "normal": "Politique de commande publique à la place des subventions, appliquée aux 200 milliards d'euros du plan France 2040 et à la défense ; planification sur dix ans de six filières stratégiques : intelligence artificielle et informatique quantique, biotechnologies, énergie, défense, spatial, innovations écologiques."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-commande-publique-plutot-que-subventions p. 1) : Substituer les subventions par la commande publique pour faire émerger des champions français
+CITATION (renaissance-2026-12-12-programme-mesures-commande-publique-plutot-que-subventions p. 1) : Remplacer la culture de la subvention par la commande publique et planifier sur dix ans six filières stratégiques, pour que l'État achète des résultats plutôt que de financer des intentions.
+CITATION (renaissance-2026-12-12-programme-mesures-commande-publique-plutot-que-subventions p. 1) : La règle vaut pour les 200 milliards d'euros du plan France 2040 : l'argent public achète des produits et des services plutôt qu'il ne saupoudre des aides.
+CITATION (renaissance-2026-12-12-programme-mesures-commande-publique-plutot-que-subventions p. 1) : Elle vaut aussi pour la défense, avec des règles simplifiées pour les TPE et PME.
+CITATION (renaissance-2026-12-12-programme-mesures-commande-publique-plutot-que-subventions p. 1) : Gabriel Attal veut aussi planifier sur dix ans six filières stratégiques : l'intelligence artificielle et l'informatique quantique, avec 200 milliards d'euros d'ici 2040, les biotechnologies, l'énergie, la défense, le spatial et les innovations écologiques.
+
+===== m-56e010bef34e =====
+{
+ "title": "Instaurer une journée référendaire annuelle sur les grands choix du pays",
+ "summary": {
+  "simple": "Chaque année, les Français voteraient lors d'une journée de référendums sur les grands choix du pays.",
+  "normal": "Journée référendaire annuelle à date fixe : plusieurs questions à choix multiples, préparées avec les citoyens, les partis politiques et les partenaires sociaux ; recours aux référendums locaux facilité."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-journee-referendaire-annuelle p. 1) : Instaurer une journée référendaire par an pour que les Français tranchent les grandes orientations du pays
+CITATION (renaissance-2026-12-12-programme-mesures-journee-referendaire-annuelle p. 1) : Une journée par an consacrée à des référendums sur les grands choix du pays.
+CITATION (renaissance-2026-12-12-programme-mesures-journee-referendaire-annuelle p. 1) : Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays. Les Français y répondront à plusieurs questions à choix multiples, préparées avec les citoyens, les partis politiques et les partenaires sociaux.
+
+===== m-6bcef3df63ae =====
+{
+ "title": "Alléger les seuils et procédures des référendums locaux",
+ "summary": {
+  "simple": "Les référendums locaux seraient plus faciles à organiser.",
+  "normal": "Seuils et procédures du référendum local allégés, dans la réforme institutionnelle soumise au vote des Français."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-referendums-locaux-facilites p. 1) : Faciliter les référendums locaux
+CITATION (renaissance-2026-12-12-programme-mesures-referendums-locaux-facilites p. 1) : Des référendums locaux plus faciles à organiser, pour en faire un outil courant de la décision de proximité.
+CITATION (renaissance-2026-12-12-programme-mesures-referendums-locaux-facilites p. 1) : Gabriel Attal veut alléger les seuils et les procédures du référendum local, pour en faire un outil courant de la décision.
+CITATION (renaissance-2026-12-12-programme-mesures-referendums-locaux-facilites p. 1) : Avec la journée référendaire annuelle, la mesure fait partie de la réforme institutionnelle soumise au vote des Français.
+
+===== m-8ba13fdd7371 =====
+{
+ "title": "Soumettre par référendum une réforme institutionnelle : principe de rapidité, recours limités, maires renforcés",
+ "summary": {
+  "simple": "Une grande réforme des institutions serait soumise au vote des Français.",
+  "normal": "Réforme institutionnelle soumise au vote des Français : principe de rapidité dans la Constitution avec un délai maximal de deux mois de réponse aux porteurs de projets, recours administratifs limités à dix-huit mois, organisation territoriale renforçant les maires, référendum chaque année."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-institutionnelle-referendum p. 1) : Soumettre une réforme institutionnelle par référendum
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-institutionnelle-referendum p. 1) : Une grande réforme institutionnelle, la plus importante depuis 1958, soumise au vote des Français.
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-institutionnelle-referendum p. 1) : Elle inscrit dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets. Elle limite à dix-huit mois les recours administratifs. Elle crée une nouvelle organisation territoriale qui renforce le pouvoir des maires.
+CITATION (renaissance-2026-12-12-programme-mesures-reforme-institutionnelle-referendum p. 1) : Elle rend le pouvoir aux Français avec une consultation par référendum chaque année.
+
+===== m-78545aba1690 =====
+{
+ "title": "Réduire l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+ "summary": {
+  "simple": "Il y aurait 350 députés au lieu de 577 et 200 sénateurs au lieu de 348.",
+  "normal": "Nombre de députés réduit de 577 à 350 et de sénateurs de 348 à 200, dans la réforme institutionnelle soumise aux Français ; un printemps de la simplification chaque année au Parlement."
+ },
+ "subMeasures": [
+  {
+   "text": "Un printemps de la simplification chaque année au Parlement",
+   "source": {
+    "documentId": "renaissance-2026-12-12-programme-mesures-trois-cent-cinquante-deputes",
+    "page": 1,
+    "quote": "Pour couper le robinet des normes, il veut aussi un printemps de la simplification chaque année au Parlement."
+   }
+  }
+ ],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-trois-cent-cinquante-deputes p. 1) : Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs
+CITATION (renaissance-2026-12-12-programme-mesures-trois-cent-cinquante-deputes p. 1) : Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200, avec un printemps de la simplification chaque année, pour un Parlement plus efficace et moins coûteux.
+CITATION (renaissance-2026-12-12-programme-mesures-trois-cent-cinquante-deputes p. 1) : Cela s’inscrit dans le cadre de la grande réforme institutionnelle qu'il veut soumettre aux Français après l'élection
+CITATION (renaissance-2026-12-12-programme-mesures-trois-cent-cinquante-deputes p. 1) : Pour couper le robinet des normes, il veut aussi un printemps de la simplification chaque année au Parlement.
+
+===== m-f9ac20c4ac3c =====
+{
+ "title": "Un mois d'engagement civique pour chaque jeune avant 25 ans",
+ "summary": {
+  "simple": "Chaque jeune donnerait au moins un mois de son temps à la collectivité avant ses 25 ans.",
+  "normal": "Engagement civique d'au moins un mois pour chaque jeune avant 25 ans, au service des autres, du pays ou de la collectivité."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-f9ac20c4ac3c-e1",
+   "ticketLine": "ecole",
+   "section": "vie",
+   "appliesTo": {
+    "field": "enfantsAgeBand",
+    "op": "in",
+    "value": [
+     "11_17",
+     "18_25"
+    ]
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Avant ses 25 ans, ton enfant devrait donner au moins un mois de son temps à la collectivité.",
+    "normal": "Engagement civique d'au moins un mois avant 25 ans."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-mois-engagement-civique-jeunes p. 1) : Un mois d'engagement civique pour chaque jeune avant 25 ans
+CITATION (renaissance-2026-12-12-programme-mesures-mois-engagement-civique-jeunes p. 1) : Chaque jeune donne au moins un mois de son temps aux autres ou à la collectivité avant ses 25 ans.
+
+===== m-755ce1995a10 =====
+{
+ "title": "Inscrire dans la Constitution un délai de deux mois pour répondre aux porteurs de projets, silence valant accord",
+ "summary": {
+  "simple": "L'administration devrait répondre en deux mois à un porteur de projet ; sans réponse, le projet serait accepté.",
+  "normal": "Principe de rapidité inscrit dans la Constitution : délai maximal de deux mois pour répondre aux porteurs de projets (de logement ou de PME par exemple), le silence valant accord."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-delai-deux-mois-porteurs-projets p. 1) : Limiter à deux mois maximum le délai pour répondre à un porteur de projet
+CITATION (renaissance-2026-12-12-programme-mesures-delai-deux-mois-porteurs-projets p. 1) : Un délai maximal de deux mois pour que l'administration réponde aux porteurs de projets, inscrit dans la Constitution.
+CITATION (renaissance-2026-12-12-programme-mesures-delai-deux-mois-porteurs-projets p. 1) : En l'absence de réponse, le silence vaudra accord.
+CITATION (renaissance-2026-12-12-programme-mesures-delai-deux-mois-porteurs-projets p. 1) : Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets, de logement ou de PME par exemple.
+
+===== m-056f3bdabbc1 =====
+{
+ "title": "Augmenter la part européenne des achats de défense dès le premier budget",
+ "summary": {
+  "simple": "La France achèterait davantage d'équipements de défense en Europe et défendrait cette règle dans l'Union.",
+  "normal": "Part européenne des achats de défense français augmentée dès le premier budget, même règle défendue au Conseil européen comme condition des financements communs, avec un engagement pluriannuel de commandes."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-preference-europeenne-defense p. 1) : Une préférence européenne dans la commande publique de défense
+CITATION (renaissance-2026-12-12-programme-mesures-preference-europeenne-defense p. 1) : Augmenter les achats de défense français réalisés en Europe et la même règle défendue au niveau de l'Union.
+CITATION (renaissance-2026-12-12-programme-mesures-preference-europeenne-defense p. 1) : Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs.
+CITATION (renaissance-2026-12-12-programme-mesures-preference-europeenne-defense p. 1) : elle s'accompagne d'un engagement pluriannuel de commandes, pour que les industriels investissent dans des capacités de production durables.
+
+===== m-7307272f23a3 =====
+{
+ "title": "Publier dès 2027 un nouveau Livre blanc de la défense et revoir les programmes d'équipement",
+ "summary": {
+  "simple": "Un nouveau Livre blanc de la défense serait rédigé dès 2027, avant une nouvelle loi de programmation militaire.",
+  "normal": "Nouveau Livre blanc de la défense nationale dès 2027, fondement de la future loi de programmation militaire (innover, accélérer, coopérer), avec une revue complète des programmes d'équipement."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2027-12-31",
+  "dateOrigin": "estimee",
+  "estimationRule": "Année annoncée par le programme (2027) sans date précise : fin de l'année annoncée retenue."
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-livre-blanc-defense-2027 p. 1) : Adapter notre défense aux guerres d'aujourd'hui
+CITATION (renaissance-2026-12-12-programme-mesures-livre-blanc-defense-2027 p. 1) : Publier dès 2027 un nouveau Livre blanc de la défense, avec une revue complète des programmes d'équipement.
+CITATION (renaissance-2026-12-12-programme-mesures-livre-blanc-defense-2027 p. 1) : Gabriel Attal veut faire rédiger dès 2027 un nouveau Livre blanc de la défense nationale. Il posera les fondements de la future loi de programmation militaire, autour de trois priorités : innover, accélérer, coopérer.
+
+===== m-9c8a6319c66f =====
+{
+ "title": "Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe",
+ "summary": {
+  "simple": "La dépendance des armées à des fournisseurs hors d'Europe serait au moins divisée par deux.",
+  "normal": "Dépendance des équipements militaires aux fournisseurs extra-européens divisée au moins par deux, par des coopérations industrielles avec l'Italie, l'Espagne, la Pologne, le Royaume-Uni et la Suède."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-diviser-par-deux-dependance-militaire p. 1) : Renforcer la souveraineté européenne sur les équipements militaires
+CITATION (renaissance-2026-12-12-programme-mesures-diviser-par-deux-dependance-militaire p. 1) : Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe.
+CITATION (renaissance-2026-12-12-programme-mesures-diviser-par-deux-dependance-militaire p. 1) : Le dialogue franco-allemand reste essentiel, mais il ne commande plus le rythme : la France doit nouer des partenariats directs avec l'Italie, l'Espagne, la Pologne et le Royaume-Uni et explorer de nouvelles coopérations avec la Suède.
+CITATION (renaissance-2026-12-12-programme-mesures-diviser-par-deux-dependance-militaire p. 1) : Gabriel Attal veut diviser cette dépendance au moins par deux, par des coopérations industrielles pragmatiques
+
+===== m-036eae674017 =====
+{
+ "title": "Réunir les conditions d'une voiture électrique française à 10 000 euros",
+ "summary": {
+  "simple": "Le candidat veut qu'une voiture électrique française ou européenne soit accessible à 10 000 €.",
+  "normal": "Réunir les conditions industrielles, budgétaires et fiscales pour qu'une voiture électrique française ou européenne soit accessible à 10 000 € ; les modalités ne sont pas publiées. S'ajoute au bonus électrique pour l'occasion, au leasing pour les travailleurs de première ligne et à un plan de bornes de recharge."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": [
+  {
+   "id": "m-036eae674017-e1",
+   "ticketLine": "transport",
+   "section": "vie",
+   "appliesTo": {
+    "field": "mobilite",
+    "op": "eq",
+    "value": "voiture_thermique"
+   },
+   "computation": {
+    "kind": "qualitatif"
+   },
+   "sentence": {
+    "simple": "Le candidat vise une voiture électrique française à 10 000 € ; les moyens d'y parvenir ne sont pas publiés.",
+    "normal": "Objectif d'une voiture électrique française ou européenne à 10 000 € ; conditions industrielles, budgétaires et fiscales non publiées, pas de calcul."
+   }
+  }
+ ]
+}
+CITATION (renaissance-2026-12-12-programme-mesures-voiture-electrique-dix-mille-euros p. 1) : Une voiture électrique française à 10 000 euros
+CITATION (renaissance-2026-12-12-programme-mesures-voiture-electrique-dix-mille-euros p. 1) : Réunir les conditions pour qu'une voiture électrique française ou européenne soit accessible à 10 000 euros.
+CITATION (renaissance-2026-12-12-programme-mesures-voiture-electrique-dix-mille-euros p. 1) : Il indique avoir identifié avec ses équipes toutes les conditions industrielles, budgétaires et fiscales qui permettront l'accès à une voiture électrique française à 10 000 euros.
+
+===== m-712a6ee32948 =====
+{
+ "title": "Fixer pour cinq ans les règles de financement de la santé dans une loi de programmation",
+ "summary": {
+  "simple": "Une loi fixerait pour cinq ans les règles de financement de la santé et le budget de la prévention.",
+  "normal": "Loi de programmation fixant pour cinq ans les règles de financement de la santé et le financement de la prévention, avec pour chaque engagement une date et un responsable."
+ },
+ "subMeasures": [],
+ "schedule": {
+  "effectiveDate": "2028-01-01",
+  "dateOrigin": "estimee",
+  "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+ },
+ "effects": []
+}
+CITATION (renaissance-2026-12-12-programme-mesures-financement-sante-cinq-ans p. 1) : Fixer pour cinq ans les règles de financement de la santé
+CITATION (renaissance-2026-12-12-programme-mesures-financement-sante-cinq-ans p. 1) : Une loi de programmation qui fixe pour cinq ans les règles de financement de la santé et le budget de la prévention.
+CITATION (renaissance-2026-12-12-programme-mesures-financement-sante-cinq-ans p. 1) : Gabriel Attal veut fixer pour cinq ans les règles de financement de la santé et le financement de la prévention, dans une loi de programmation.

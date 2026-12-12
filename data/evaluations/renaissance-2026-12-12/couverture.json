@@ -1,0 +1,19 @@
+{
+  "corpus": "renaissance-2026-12-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-12)",
+  "consigne": "Pour chaque engagement non apparié automatiquement (citations trop différentes), chercher une mesure publiée qui porte le même engagement ; ne la retenir que si elle en reprend l'objet, même avec une autre citation.",
+  "couvertures": {
+    "une révision en profondeur de l'AI Act européen, déséquilibré au détriment de la liberté d'entreprendre": {
+      "measureId": "m-170316ef3001",
+      "note": "« Créer une politique européenne commune de l'IA… » porte la demande de révision en profondeur de l'AI Act (citation de la page PIAC)"
+    },
+    "Ces prix planchers s'accompagnent d'une contractualisation pluriannuelle de trois à cinq ans imposée à la grande distribution.": {
+      "measureId": "m-df1a089d93c7",
+      "note": "« Imposer des contrats de trois à cinq ans entre la grande distribution et les producteurs » : même engagement, cité depuis sa propre page"
+    },
+    "Il veut même permettre aux grands-parents de transmettre à leurs petits-enfants comme ils le font avec leurs enfants.": {
+      "measureId": "m-8163cfb21c83",
+      "note": "« Aligner la fiscalité des donations aux petits-enfants sur celle des enfants » : même engagement, cité depuis sa propre page"
+    }
+  }
+}

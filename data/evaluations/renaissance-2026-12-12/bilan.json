@@ -1,0 +1,51 @@
+{
+  "corpusId": "renaissance-2026-12-12",
+  "candidateId": "c-06",
+  "manifestSha256": "4fbf8aa4c96aba642ed5b3a1c84abf4e5b52c76c622714b8308b25d9d2268e1c",
+  "seed": 2027,
+  "readOn": "2026-12-12",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-12), lecture des vingt pages tirées pour relever chaque engagement, y compris secondaire ; même modèle que l'extraction. Corpus recollecté après la restructuration du site du 11 décembre 2026. Rappel calculé après les corrections tirées de ces lectures : 3 sous-mesures ajoutées le 2026-12-12 (levée des obstacles et volet sobriété du plan Messmer II, « pas d'interdiction sans solution, pas de surtransposition ») ; avant elles, 42 engagements sur 45 étaient couverts (93,3 %)",
+    "precision": "Claude (session Claude Code, 2026-12-12), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction. Verdicts du 2026-12-10 repris pour les fiches inchangées déjà tirées."
+  },
+  "checks": {
+    "citations": {
+      "k": 186,
+      "n": 186
+    },
+    "figures": {
+      "k": 186,
+      "n": 186
+    },
+    "autoValidated": {
+      "k": 186,
+      "n": 186
+    }
+  },
+  "recall": {
+    "k": 45,
+    "n": 45,
+    "low": 0.9213457380593594,
+    "high": 1,
+    "pages": 20
+  },
+  "precision": {
+    "k": 40,
+    "n": 40,
+    "low": 0.9123754607496077,
+    "high": 1
+  },
+  "parameters": {
+    "k": 23,
+    "n": 23,
+    "low": 0.8568788745827374,
+    "high": 1
+  },
+  "errorFree": {
+    "k": 40,
+    "n": 40,
+    "low": 0.9123754607496077,
+    "high": 1
+  },
+  "discrepancies": []
+}

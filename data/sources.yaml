@@ -149,10 +149,10 @@ candidates:
     party: "Renaissance"
     status: declaree
     corpusPrefix: renaissance
-    # Programme présenté le 2 décembre 2026 : quatre « chantiers capitaux » et deux « dettes à
-    # résorber », plus une page par mesure (173 annoncées sur la page programme au 2026-12-10).
-    # Les pages « par public » et les filtres par thème (?thematique=) reprennent les mêmes mesures :
-    # non collectées. Le livret de 70 pages cité par la presse n'est pas lié depuis le site.
+    # Programme présenté le 2 décembre 2026, une page par mesure. Le livret de 70 pages cité par la
+    # presse n'est pas lié depuis le site. Depuis le 11 décembre 2026, le site publie aussi des pages
+    # « Proposition des jeunes du Pacte pour la jeunesse » sous /programme/mesures/ : le site précise
+    # qu'elles « ne figurent pas parmi les mesures du candidat », elles sont collectées mais jamais extraites.
     programme:
       start:
         - "https://attalpresident.fr/programme"

@@ -1,0 +1,594 @@
+{
+  "measures": [
+    {
+      "theme": "entreprise",
+      "title": "Rendre obligatoire un « test PME » avant le vote de chaque loi",
+      "summary": {
+        "simple": "Chaque nouvelle loi serait évaluée avant son vote sur ce qu'elle coûte à une petite entreprise.",
+        "normal": "« Test PME » obligatoire avant le vote de chaque nouvelle loi : évaluation préalable de son coût et de son poids pour une petite entreprise."
+      },
+      "sources": [
+        {
+          "page": 63,
+          "quote": "Rendre obligatoire un test PME avant chaque loi"
+        },
+        {
+          "page": 63,
+          "quote": "Aucune loi votée sans une évaluation préalable de ce qu'elle coûte concrètement et combien elle pèse sur une petite entreprise."
+        },
+        {
+          "page": 63,
+          "quote": "Gabriel Attal veut rendre obligatoire un « test PME » avant le vote de chaque nouvelle loi."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Voter dès 2027 une loi de paix fiscale et normative sur cinq ans",
+      "summary": {
+        "simple": "Une loi votée dès 2027 fixerait pour cinq ans les règles fiscales, économiques et énergétiques, et réduirait les normes.",
+        "normal": "Loi de paix fiscale et normative adoptée dès 2027, qui fixe pour cinq ans les règles fiscales, économiques et énergétiques et réduit les normes : pérennité du crédit d'impôt recherche et du pacte Dutreil, visibilité sur les prix de l'énergie ; impôt sur les sociétés maintenu à 25 % et suppression de la CVAE menée à terme."
+      },
+      "sources": [
+        {
+          "page": 64,
+          "quote": "Une loi de paix fiscale et normative sur 5 ans"
+        },
+        {
+          "page": 64,
+          "quote": "Une loi adoptée dès 2027 qui fixe pour cinq ans les règles fiscales, économiques et énergétiques et réduit les normes, afin que ménages et entreprises sachent à quoi s'en tenir."
+        },
+        {
+          "page": 64,
+          "quote": "Gabriel Attal propose, dès 2027, une loi de paix fiscale et normative sur cinq ans, pour plus de visibilité et moins de normes. Elle garantit la pérennité du crédit d'impôt recherche et du pacte Dutreil"
+        },
+        {
+          "page": 64,
+          "quote": "Elle couvre aussi l'énergie, pour donner de la visibilité sur les prix aux ménages comme aux entreprises."
+        },
+        {
+          "page": 64,
+          "quote": "Le taux de l'impôt sur les sociétés reste à 25 %. Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "subMeasures": [
+        {
+          "text": "Impôt sur les sociétés maintenu à 25 %",
+          "source": {
+            "page": 64,
+            "quote": "Le taux de l'impôt sur les sociétés reste à 25 %."
+          }
+        },
+        {
+          "text": "Suppression de la CVAE menée à terme",
+          "source": {
+            "page": 64,
+            "quote": "Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes."
+          }
+        }
+      ],
+      "schedule": {
+        "effectiveDate": "2027-12-31",
+        "dateOrigin": "estimee",
+        "estimationRule": "Année annoncée par le programme (2027) sans date précise : fin de l'année annoncée retenue."
+      }
+    },
+    {
+      "theme": "agriculture",
+      "title": "Simplifier les procédures d'extension des bâtiments d'élevage",
+      "summary": {
+        "simple": "Agrandir ou moderniser un bâtiment d'élevage demanderait des procédures plus légères.",
+        "normal": "Procédures allégées pour agrandir ou mettre aux normes les bâtiments d'élevage, sans années de contentieux."
+      },
+      "sources": [
+        {
+          "page": 65,
+          "quote": "Simplifier l'extension des bâtiments d'élevage"
+        },
+        {
+          "page": 65,
+          "quote": "Des procédures allégées pour agrandir ou mettre aux normes les bâtiments d'élevage, sans années de contentieux."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "prestations",
+      "title": "Soutenir le pouvoir d'achat par des aides directes ciblées plutôt que des baisses de taxes générales",
+      "summary": {
+        "simple": "Face à la hausse des prix du carburant, l'aide irait directement aux travailleurs concernés, et chaque Français éligible serait prévenu par courrier.",
+        "normal": "Soutiens directs et ciblés pour ceux qui travaillent et ont besoin de leur voiture au quotidien, plutôt que des baisses de taxes générales ; un courrier à chaque Français éligible pour qu'il ne passe pas à côté des aides."
+      },
+      "sources": [
+        {
+          "page": 66,
+          "quote": "Des aides directes ciblées plutôt que des baisses de taxes"
+        },
+        {
+          "page": 66,
+          "quote": "Soutenir le pouvoir d'achat par des aides directes aux travailleurs concernés plutôt que par des baisses de taxes générales."
+        },
+        {
+          "page": 66,
+          "quote": "Gabriel Attal défend donc des soutiens directs et ciblés, qui vont à ceux qui travaillent et ont besoin de leur voiture au quotidien."
+        },
+        {
+          "page": 66,
+          "quote": "Il faut écrire à chaque Français éligible pour qu’aucun Français ne passe à côté des aides auxquelles il a le droit."
+        },
+        {
+          "page": 66,
+          "quote": "L'envolée des prix du carburant frappe d'abord ceux qui n'ont pas le choix de leur mode de transport, en ruralité en particulier."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "all": [
+              {
+                "field": "mobilite",
+                "op": "eq",
+                "value": "voiture_thermique"
+              },
+              {
+                "field": "situationPro",
+                "op": "in",
+                "value": [
+                  "salarie_prive",
+                  "fonctionnaire",
+                  "independant",
+                  "chef_entreprise"
+                ]
+              }
+            ]
+          },
+          "sentence": {
+            "simple": "Si tu travailles et as besoin de ta voiture, tu pourrais recevoir une aide directe face aux prix du carburant, plutôt qu'une baisse de taxe.",
+            "normal": "Aides directes ciblées sur ceux qui travaillent et dépendent de leur voiture, au lieu de baisses de taxes générales ; montant non publié."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "entreprise",
+      "title": "Créer des fonds d'investissement dédiés aux PME et ETI de la défense",
+      "summary": {
+        "simple": "Des fonds investiraient au capital des petites et moyennes entreprises de la défense.",
+        "normal": "Fonds dédiés pour renforcer les fonds propres des PME et ETI de la défense, sur le modèle du fonds Ace Aero Partners dans l'aéronautique, au besoin portés par une coalition d'industriels."
+      },
+      "sources": [
+        {
+          "page": 67,
+          "quote": "Des fonds d'investissement dédiés aux PME de la défense"
+        },
+        {
+          "page": 67,
+          "quote": "Des fonds dédiés pour renforcer les fonds propres des PME et ETI de la défense."
+        },
+        {
+          "page": 67,
+          "quote": "Le montage existe déjà dans l'aéronautique, avec le fonds Ace Aero Partners. Gabriel Attal propose la même chose pour la défense, au besoin portée par une coalition d'industriels."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Intégrer des clauses miroir dans tous les accords commerciaux",
+      "summary": {
+        "simple": "Les produits importés devraient respecter les mêmes normes que les produits français.",
+        "normal": "Clauses miroir systématiques dans les accords commerciaux signés par la France, imposant aux importations les normes exigées des producteurs français ; même exigence défendue à l'échelle européenne."
+      },
+      "sources": [
+        {
+          "page": 68,
+          "quote": "Des clauses miroir dans tous les accords commerciaux"
+        },
+        {
+          "page": 68,
+          "quote": "Aucun accord commercial signé sans clauses miroir imposant aux importations les normes exigées des producteurs français."
+        },
+        {
+          "page": 68,
+          "quote": "Gabriel Attal veut intégrer systématiquement des clauses miroir dans les accords commerciaux que la France signe : les produits importés doivent respecter les mêmes normes que ceux de nos producteurs."
+        },
+        {
+          "page": 68,
+          "quote": "Il défend la même exigence à l'échelle européenne"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Imposer des contrats de trois à cinq ans entre la grande distribution et les producteurs",
+      "summary": {
+        "simple": "La grande distribution devrait signer des contrats de trois à cinq ans avec les agriculteurs.",
+        "normal": "Contractualisation pluriannuelle obligatoire de trois à cinq ans entre la grande distribution et les producteurs, contre la renégociation annuelle, avec des sanctions renforcées contre les tricheurs."
+      },
+      "sources": [
+        {
+          "page": 69,
+          "quote": "Rendre obligatoire la contractualisation pluriannuelle"
+        },
+        {
+          "page": 69,
+          "quote": "Des contrats de trois à cinq ans obligatoires entre la grande distribution et les producteurs, contre la renégociation annuelle, avec des sanctions renforcées contre ceux qui trichent."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Revoir la fiscalité du portage du foncier agricole pour faciliter l'installation",
+      "summary": {
+        "simple": "La fiscalité du foncier agricole serait revue pour aider les jeunes agriculteurs à s'installer.",
+        "normal": "Fiscalité du portage foncier revue, portage du foncier par la puissance publique et incitations pour les cédants qui transmettent à un jeune, pour faciliter la transmission des exploitations et l'installation des jeunes agriculteurs, avec un meilleur accompagnement des porteurs de projet."
+      },
+      "sources": [
+        {
+          "page": 70,
+          "quote": "Optimiser la fiscalité du portage du foncier agricole"
+        },
+        {
+          "page": 70,
+          "quote": "Une fiscalité du portage foncier revue, un portage du foncier par la puissance publique et des incitations pour les cédants, pour faciliter la transmission des exploitations et l'installation des jeunes agriculteurs."
+        },
+        {
+          "page": 70,
+          "quote": "Pour garantir le renouvellement des générations, Gabriel Attal veut agir sur trois points : inciter les cédants à transmettre à un jeune, optimiser la fiscalité sur le portage du foncier, mieux accompagner les jeunes porteurs de projet sur le revenu, les moyens de production et le financement de leurs investissements."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi_de_finances"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Instaurer des prix planchers indexés sur les coûts de production pour le lait, la viande et les céréales",
+      "summary": {
+        "simple": "Le prix payé aux agriculteurs pour le lait, la viande et les céréales ne pourrait pas descendre sous leurs coûts de production.",
+        "normal": "Prix planchers indexés sur les coûts réels de production dans les filières du lait, de la viande et des céréales, au-delà des lois Egalim, et une loi Egalim européenne contre les contournements."
+      },
+      "sources": [
+        {
+          "page": 71,
+          "quote": "Des prix planchers indexés sur les coûts de production"
+        },
+        {
+          "page": 71,
+          "quote": "Des prix planchers indexés sur les coûts réels de production pour le lait, la viande et les céréales, et une loi Egalim européenne contre les contournements."
+        },
+        {
+          "page": 71,
+          "quote": "Gabriel Attal veut aller plus loin que les lois Egalim."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi",
+      "subMeasures": [
+        {
+          "text": "Pas d'interdiction sans solution et pas de surtransposition des normes européennes",
+          "source": {
+            "page": 71,
+            "quote": "La méthode tient en deux règles : pas d'interdiction sans solution, pas de surtransposition des normes européennes."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "international",
+      "title": "Refuser le traité Mercosur en l'état",
+      "summary": {
+        "simple": "La France refuserait le traité commercial avec le Mercosur.",
+        "normal": "Refus du traité Mercosur en l'état, faute de garanties sur les normes sanitaires et environnementales."
+      },
+      "sources": [
+        {
+          "page": 72,
+          "quote": "Refuser le traité Mercosur"
+        },
+        {
+          "page": 72,
+          "quote": "Refuser le traité Mercosur en l'état, faute de garanties sur les normes sanitaires et environnementales."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "entreprise",
+      "title": "Simplifier la commande publique de défense pour les TPE et PME dès les premiers mois du mandat",
+      "summary": {
+        "simple": "Les petites entreprises innovantes accéderaient plus facilement aux marchés de la défense.",
+        "normal": "Simplification drastique des règles de la commande publique pour les TPE et PME dès les premiers mois du mandat, avec une revue des programmes d'armement et un nouveau Livre blanc de la défense."
+      },
+      "sources": [
+        {
+          "page": 73,
+          "quote": "Refondre la commande publique pour les PME de défense"
+        },
+        {
+          "page": 73,
+          "quote": "Des règles de commande publique simplifiées pour ouvrir les marchés de défense aux petites entreprises innovantes."
+        },
+        {
+          "page": 73,
+          "quote": "Dès les premiers mois du mandat, Gabriel Attal veut simplifier drastiquement les règles de la commande publique pour les TPE et PME afin de libérer l'innovation. Ce chantier va de pair avec une revue complète des programmes d'armement et un nouveau Livre blanc de la défense."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "famille",
+      "title": "Ouvrir un plan d'épargne retraite de 1 000 € par l'État à chaque naissance",
+      "summary": {
+        "simple": "Chaque enfant recevrait à la naissance un plan d'épargne retraite de 1 000 € versés par l'État, que sa famille pourrait compléter sans impôt.",
+        "normal": "Plan d'épargne retraite abondé à hauteur de 1 000 € par l'État à la naissance de chaque enfant ; la famille, parents et grands-parents compris, peut le compléter sans impôt ; argent accessible au départ en retraite ; épargne investie dans les entreprises françaises innovantes."
+      },
+      "sources": [
+        {
+          "page": 74,
+          "quote": "1000 € versés par l'État à chaque nouveau-né"
+        },
+        {
+          "page": 74,
+          "quote": "Un plan d'épargne retraite de 1 000 euros ouvert par l'État à la naissance de chaque enfant, que la famille peut compléter sans impôt."
+        },
+        {
+          "page": 74,
+          "quote": "Gabriel Attal propose qu'à la naissance de chaque enfant, l'État ouvre un plan d'épargne retraite abondé à hauteur de 1 000 euros. La famille, parents et grands-parents compris, pourra le compléter sans impôt."
+        },
+        {
+          "page": 74,
+          "quote": "Cette épargne de long terme sera investie dans nos entreprises françaises les plus innovantes."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi_de_finances",
+      "effects": [
+        {
+          "ticketLine": "allocations_familiales",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "enfantsAgeBand",
+            "op": "eq",
+            "value": "0_2"
+          },
+          "sentence": {
+            "simple": "Ton enfant né pendant le mandat recevrait de l'État un plan d'épargne retraite de 1 000 €.",
+            "normal": "Plan d'épargne retraite de 1 000 € ouvert par l'État à la naissance, que la famille peut compléter sans impôt ; somme bloquée pour la retraite, hors solde mensuel."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Aligner la fiscalité des donations aux petits-enfants sur celle des enfants : jusqu'à 100 000 € sans impôt",
+      "summary": {
+        "simple": "Chaque grand-parent pourrait donner jusqu'à 100 000 € sans impôt à un petit-enfant, et les donations aux petits-neveux et petites-nièces seraient facilitées.",
+        "normal": "Fiscalité des transmissions aux petits-enfants alignée sur celle des enfants : chaque grand-parent peut donner jusqu'à 100 000 € sans impôt. Donations du vivant facilitées, y compris vers les petits-neveux et les petites-nièces (nouveaux plafonds non précisés pour ces derniers)."
+      },
+      "sources": [
+        {
+          "page": 75,
+          "quote": "Faciliter les donations aux nouvelles générations"
+        },
+        {
+          "page": 75,
+          "quote": "La fiscalité des transmissions aux petits-enfants alignée sur celle des enfants et des donations du vivant facilitées, y compris vers les petits-neveux et les petites-nièces."
+        },
+        {
+          "page": 75,
+          "quote": "Gabriel Attal veut aligner la fiscalité des transmissions aux petits-enfants sur celle des enfants. Chaque grand-parent pourra donner jusqu'à 100 000 € sans impôt"
+        },
+        {
+          "page": 75,
+          "quote": "Il veut aussi faciliter les donations du vivant, notamment en direction des petits-enfants, des petits-neveux et des petites-nièces."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "effects": [
+        {
+          "ticketLine": "succession",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "age",
+            "op": "gte",
+            "value": 50
+          },
+          "sentence": {
+            "simple": "Tu pourrais donner jusqu'à 100 000 € sans impôt à chacun de tes petits-enfants.",
+            "normal": "Fiscalité des donations aux petits-enfants alignée sur celle des enfants : jusqu'à 100 000 € sans impôt par grand-parent ; donations facilitées vers petits-neveux et petites-nièces."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Ne pas augmenter la fiscalité de l'assurance-vie pendant le mandat",
+      "summary": {
+        "simple": "Les impôts sur l'assurance-vie n'augmenteraient pas pendant le mandat.",
+        "normal": "Engagement à ne pas augmenter la fiscalité de l'assurance-vie et opposition aux propositions qui l'alourdiraient."
+      },
+      "sources": [
+        {
+          "page": 76,
+          "quote": "Pas d’augmentation de fiscalité sur les assurances-vie"
+        },
+        {
+          "page": 76,
+          "quote": "Ne pas augmenter la fiscalité de l'assurance-vie pendant le mandat."
+        },
+        {
+          "page": 76,
+          "quote": "Gabriel Attal s'engage à ne pas augmenter la fiscalité de l'assurance-vie et s'oppose à toutes les propositions qui l'alourdiraient."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi_de_finances"
+    },
+    {
+      "theme": "entreprise",
+      "title": "Orienter davantage l'assurance-vie vers les PME françaises",
+      "summary": {
+        "simple": "Une plus grande part de l'assurance-vie financerait les PME françaises, notamment leur transmission.",
+        "normal": "Orientation facilitée de l'assurance-vie vers les PME françaises, notamment pour financer la transmission d'entreprises."
+      },
+      "sources": [
+        {
+          "page": 77,
+          "quote": "L'assurance-vie au service des PME françaises"
+        },
+        {
+          "page": 77,
+          "quote": "Une assurance-vie davantage orientée vers les PME françaises, notamment pour financer la transmission d'entreprises."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "logement",
+      "title": "Voter une loi de programmation pour le logement sur cinq ans",
+      "summary": {
+        "simple": "Une loi fixerait pour cinq ans les règles du logement, d'abord pour la rénovation énergétique.",
+        "normal": "Loi de programmation pour le logement sur cinq ans, cadre stable d'abord pour la rénovation énergétique, avec trois objectifs : relancer la construction, rénover durablement, former les artisans du bâtiment."
+      },
+      "sources": [
+        {
+          "page": 78,
+          "quote": "Une loi de programmation pour le logement sur cinq ans"
+        },
+        {
+          "page": 78,
+          "quote": "Une loi de programmation pour le logement qui fixe un cadre stable sur cinq ans, d'abord pour la rénovation énergétique."
+        },
+        {
+          "page": 78,
+          "quote": "Gabriel Attal veut remettre le logement au cœur des priorités, avec trois objectifs : relancer le marché de la construction, mener une politique de rénovation durable et former les futurs artisans du bâtiment."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi",
+      "effects": [
+        {
+          "ticketLine": "logement",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "sentence": {
+            "simple": "Les règles pour rénover ton logement seraient fixées pour cinq ans.",
+            "normal": "Loi de programmation pour le logement sur cinq ans : construction, rénovation énergétique, formation des artisans."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "international",
+      "title": "Taxer à l'importation les produits chinois vendus à perte",
+      "summary": {
+        "simple": "Les produits chinois vendus à perte, comme l'acier ou les voitures électriques, seraient taxés à l'importation.",
+        "normal": "Taxes à l'importation ciblées sur les produits chinois vendus à perte, comme l'acier, les voitures électriques ou les panneaux solaires."
+      },
+      "sources": [
+        {
+          "page": 79,
+          "quote": "Taxer les produits chinois vendus à perte"
+        },
+        {
+          "page": 79,
+          "quote": "Des taxes à l'importation ciblées sur les produits chinois vendus à perte, comme l'acier, les voitures électriques ou les panneaux solaires."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "international",
+      "title": "Contrôler strictement les investissements chinois dans les infrastructures sensibles",
+      "summary": {
+        "simple": "Les investissements chinois dans les ports, les télécoms et les centres de données seraient strictement contrôlés.",
+        "normal": "Contrôle strict des investissements chinois dans les ports, les réseaux de télécommunications et les centres de données."
+      },
+      "sources": [
+        {
+          "page": 80,
+          "quote": "Contrôler les investissements chinois dans nos infrastructures sensibles"
+        },
+        {
+          "page": 80,
+          "quote": "Un contrôle strict des investissements chinois dans les ports, les réseaux de télécommunications et les centres de données."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Étendre à toute l'Europe l'exclusion des marchés publics d'une entreprise chinoise trop subventionnée",
+      "summary": {
+        "simple": "Une entreprise chinoise exclue des marchés publics d'un pays européen pour subventions le serait dans toute l'Europe.",
+        "normal": "Extension automatique à toute l'Europe de l'interdiction de marchés publics prononcée dans un pays contre une entreprise chinoise trop subventionnée."
+      },
+      "sources": [
+        {
+          "page": 81,
+          "quote": "Enclencher l’interdiction de marché public européen pour les entreprises déjà interdites d’un marché public d’un pays européen"
+        },
+        {
+          "page": 81,
+          "quote": "Étendre automatiquement à toute l'Europe l'interdiction de marchés publics prononcée dans un pays contre une entreprise chinoise trop subventionnée."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "entreprise",
+      "title": "Relocaliser les productions critiques et diversifier les fournisseurs",
+      "summary": {
+        "simple": "La France dépendrait moins de la Chine pour les matières premières, les composants et les médicaments.",
+        "normal": "Relocalisation d'une partie de la production critique et diversification des fournisseurs à l'échelle européenne ; réouverture du sujet minier ; 30 % des besoins en matières premières couverts par la réutilisation et le recyclage ; politique industrielle européenne avec préférence européenne."
+      },
+      "sources": [
+        {
+          "page": 82,
+          "quote": "Relocaliser nos productions critiques"
+        },
+        {
+          "page": 82,
+          "quote": "Moins de dépendance à la Chine dans les domaines critiques, grâce à la relocalisation et à la diversification des fournisseurs."
+        },
+        {
+          "page": 82,
+          "quote": "Il propose de rouvrir le sujet minier en France et en Europe, et de couvrir 30 % des besoins en matières premières par la réutilisation et le recyclage."
+        },
+        {
+          "page": 82,
+          "quote": "À l'échelle européenne, il défend une politique industrielle unique, avec des commandes publiques massives et une préférence européenne assumée."
+        },
+        {
+          "page": 82,
+          "quote": "Matières premières rares, composants électroniques, médicaments : la France dépend de la Chine pour des produits vitaux."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu"
+    }
+  ]
+}

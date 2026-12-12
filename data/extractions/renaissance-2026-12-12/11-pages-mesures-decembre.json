@@ -1,0 +1,500 @@
+{
+  "measures": [
+    {
+      "theme": "education",
+      "title": "Évaluer chaque licence et chaque master tous les trois ans et supprimer ou refondre les formations sans débouchés",
+      "summary": {
+        "simple": "Chaque licence et chaque master serait évalué tous les trois ans ; les formations qui mènent peu à l'emploi seraient supprimées ou refondues.",
+        "normal": "Évaluation de chaque licence et de chaque master tous les trois ans ; les formations au taux de décrochage trop élevé et au taux d'insertion trop faible sont supprimées ou refondues ; partenaires sociaux chargés de définir les filières à ouvrir ou à fermer ; études supérieures plus courtes et plus professionnalisantes."
+      },
+      "sources": [
+        {
+          "page": 37,
+          "quote": "Évaluer les licences et les masters tous les trois ans"
+        },
+        {
+          "page": 37,
+          "quote": "Les formations au décrochage trop élevé et à l'insertion trop faible seront supprimées ou transformées."
+        },
+        {
+          "page": 37,
+          "quote": "Chaque licence et chaque master sera évalué tous les trois ans. Les formations dont le taux de décrochage est trop élevé et le taux d'insertion dans l'emploi trop faible seront supprimées ou refondues, pour faire plus de place à celles qui recrutent."
+        },
+        {
+          "page": 37,
+          "quote": "Gabriel Attal veut des études supérieures plus courtes, pluridisciplinaires, plus professionnalisantes et plus proches des métiers qui recrutent."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "travail",
+      "title": "Expérimenter un audit anti-discrimination des algorithmes de recrutement",
+      "summary": {
+        "simple": "Les logiciels qui trient les CV seraient audités pour vérifier qu'ils ne discriminent pas.",
+        "normal": "Expérimentation d'un audit anti-discrimination des algorithmes de recrutement contre les biais des IA qui analysent les CV, dans un ensemble de lutte contre les discriminations : sanctions renforcées, campagnes de testing dans les entreprises et pour l'accès au logement avec publication des résultats, fourchettes de salaire obligatoires dans les offres d'emploi."
+      },
+      "sources": [
+        {
+          "page": 59,
+          "quote": "Un audit anti-discrimination des algorithmes de recrutement"
+        },
+        {
+          "page": 59,
+          "quote": "Expérimenter un audit des algorithmes utilisés pour recruter, pour que l'intelligence artificielle n'ajoute pas de nouvelles discriminations."
+        },
+        {
+          "page": 59,
+          "quote": "Gabriel Attal veut expérimenter un audit anti-discrimination des algorithmes de recrutement et lutter contre les biais algorithmiques des IA qui analysent les CV."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Renforcer les sanctions pour les délits de discrimination",
+          "source": {
+            "page": 59,
+            "quote": "Les sanctions pour les délits de discrimination seront renforcées."
+          }
+        },
+        {
+          "text": "Mener des campagnes de testing dans les entreprises et pour l'accès au logement, avec publication des résultats",
+          "source": {
+            "page": 59,
+            "quote": "Des campagnes de testing seront menées dans les entreprises et pour l'accès au logement, avec publication des résultats."
+          }
+        },
+        {
+          "text": "Rendre obligatoire la transparence des salaires dans toutes les offres d'emploi",
+          "source": {
+            "page": 59,
+            "quote": "La transparence des salaires deviendra obligatoire dans toutes les offres d'emploi."
+          }
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "transport",
+      "title": "Réunir les conditions d'une voiture électrique française à 10 000 euros",
+      "summary": {
+        "simple": "Le candidat veut qu'une voiture électrique française ou européenne soit accessible à 10 000 €.",
+        "normal": "Réunir les conditions industrielles, budgétaires et fiscales pour qu'une voiture électrique française ou européenne soit accessible à 10 000 € ; les modalités ne sont pas publiées. S'ajoute au bonus électrique pour l'occasion, au leasing pour les travailleurs de première ligne et à un plan de bornes de recharge."
+      },
+      "sources": [
+        {
+          "page": 163,
+          "quote": "Une voiture électrique française à 10 000 euros"
+        },
+        {
+          "page": 163,
+          "quote": "Réunir les conditions pour qu'une voiture électrique française ou européenne soit accessible à 10 000 euros."
+        },
+        {
+          "page": 163,
+          "quote": "Il indique avoir identifié avec ses équipes toutes les conditions industrielles, budgétaires et fiscales qui permettront l'accès à une voiture électrique française à 10 000 euros."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "field": "mobilite",
+            "op": "eq",
+            "value": "voiture_thermique"
+          },
+          "sentence": {
+            "simple": "Le candidat vise une voiture électrique française à 10 000 € ; les moyens d'y parvenir ne sont pas publiés.",
+            "normal": "Objectif d'une voiture électrique française ou européenne à 10 000 € ; conditions industrielles, budgétaires et fiscales non publiées, pas de calcul."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "international",
+      "title": "Intégrer l'accès aux matières premières stratégiques à la diplomatie et à la politique de développement",
+      "summary": {
+        "simple": "La diplomatie française servirait à sécuriser l'approvisionnement en matières premières stratégiques, avec un inventaire minier dès fin 2027.",
+        "normal": "Accès aux matières premières stratégiques (lithium, cuivre, graphite, nickel, cobalt, terres rares) intégré à la politique diplomatique et de développement, pour sécuriser et diversifier les approvisionnements ; volet du plan Messmer II avec un inventaire minier dès fin 2027 pour rouvrir des mines en Europe."
+      },
+      "sources": [
+        {
+          "page": 190,
+          "quote": "Les matières premières au cœur de notre diplomatie"
+        },
+        {
+          "page": 190,
+          "quote": "Intégrer l'accès aux matières premières stratégiques dans la diplomatie et la politique de développement de la France."
+        },
+        {
+          "page": 190,
+          "quote": "Gabriel Attal veut intégrer l'accès aux matières stratégiques à la politique diplomatique et à la politique de développement de la France. La diplomatie française doit aussi servir à sécuriser les approvisionnements et à diversifier les fournisseurs."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Lancer un inventaire minier dès fin 2027 pour rouvrir des mines en Europe",
+          "source": {
+            "page": 190,
+            "quote": "Il complète le volet « matières premières » du plan Messmer II, avec un inventaire minier dès fin 2027 pour rouvrir des mines en Europe."
+          }
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans",
+      "summary": {
+        "simple": "La vaccination contre les papillomavirus deviendrait obligatoire de 11 à 14 ans, pour les filles comme pour les garçons.",
+        "normal": "Vaccination contre les papillomavirus obligatoire de 11 à 14 ans, pour les filles comme pour les garçons, au collège ; une proposition de loi en ce sens existe déjà à l'Assemblée nationale."
+      },
+      "sources": [
+        {
+          "page": 194,
+          "quote": "Rendre obligatoire la vaccination contre les papillomavirus au collège"
+        },
+        {
+          "page": 194,
+          "quote": "Rendre obligatoire la vaccination contre les papillomavirus de 11 à 14 ans, pour les filles comme pour les garçons."
+        },
+        {
+          "page": 194,
+          "quote": "Gabriel Attal veut rendre la vaccination contre les papillomavirus obligatoire de 11 à 14 ans, pour les filles comme pour les garçons. Le collège est le bon endroit pour atteindre tous les enfants de cet âge. Une proposition de loi en ce sens existe déjà à l'Assemblée nationale et peut être votée sans attendre."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi",
+      "effects": [
+        {
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "field": "enfantsAgeBand",
+            "op": "in",
+            "value": [
+              "3_10",
+              "11_17"
+            ]
+          },
+          "sentence": {
+            "simple": "Tes enfants devraient être vaccinés contre les papillomavirus entre 11 et 14 ans.",
+            "normal": "Vaccination contre les papillomavirus obligatoire de 11 à 14 ans, filles et garçons, au collège."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": {
+          "value": "loi",
+          "page": 194,
+          "quote": "Une proposition de loi en ce sens existe déjà à l'Assemblée nationale et peut être votée sans attendre."
+        },
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Fixer pour cinq ans les règles de financement de la santé dans une loi de programmation",
+      "summary": {
+        "simple": "Une loi fixerait pour cinq ans les règles de financement de la santé et le budget de la prévention.",
+        "normal": "Loi de programmation fixant pour cinq ans les règles de financement de la santé et le financement de la prévention, avec pour chaque engagement une date et un responsable."
+      },
+      "sources": [
+        {
+          "page": 195,
+          "quote": "Fixer pour cinq ans les règles de financement de la santé"
+        },
+        {
+          "page": 195,
+          "quote": "Une loi de programmation qui fixe pour cinq ans les règles de financement de la santé et le budget de la prévention."
+        },
+        {
+          "page": 195,
+          "quote": "Gabriel Attal veut fixer pour cinq ans les règles de financement de la santé et le financement de la prévention, dans une loi de programmation."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi",
+      "effects": [],
+      "scenario": {
+        "legalRoute": {
+          "value": "loi",
+          "page": 195,
+          "quote": "Gabriel Attal veut fixer pour cinq ans les règles de financement de la santé et le financement de la prévention, dans une loi de programmation."
+        },
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Faire appeler par l'équipe de soins les personnes non dépistées du cancer et adapter le dépistage au risque",
+      "summary": {
+        "simple": "Les personnes qui n'ont pas fait leur dépistage du cancer seraient appelées par l'équipe de soins de leur territoire.",
+        "normal": "L'équipe de soins du territoire reçoit la liste des personnes qui ne se sont pas fait dépister et les appelle, au lieu d'un simple courrier ; dépistage fondé sur le niveau de risque de chacun et plus seulement sur l'âge, avec un parcours sur mesure pour les personnes à haut risque."
+      },
+      "sources": [
+        {
+          "page": 196,
+          "quote": "Dépistage du cancer : l'équipe de soins vous appelle"
+        },
+        {
+          "page": 196,
+          "quote": "Les personnes qui n'ont pas fait leur dépistage du cancer sont appelées par l'équipe de soins de leur territoire, au lieu de recevoir un simple courrier."
+        },
+        {
+          "page": 196,
+          "quote": "L'équipe de soins du territoire recevra la liste des personnes qui ne se sont pas fait dépister et les appellera."
+        },
+        {
+          "page": 196,
+          "quote": "Gabriel Attal veut que le dépistage passe du seul critère de l'âge au niveau de risque de chacun."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "field": "age",
+            "op": "gte",
+            "value": 50
+          },
+          "sentence": {
+            "simple": "Si tu n'as pas fait ton dépistage du cancer, l'équipe de soins de ton territoire t'appellerait.",
+            "normal": "Rappel téléphonique par l'équipe de soins du territoire en cas de dépistage du cancer non fait ; dépistage adapté au niveau de risque."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Généraliser d'ici 2030 le dépistage du cancer du poumon par scanner à faible dose",
+      "summary": {
+        "simple": "Le dépistage du cancer du poumon par scanner serait proposé dans tout le pays d'ici 2030.",
+        "normal": "Généralisation d'ici 2030 du dépistage du cancer du poumon par scanner à faible dose, aujourd'hui testé par le programme pilote Impulsion (personnes de 50 à 74 ans, fumeuses ou anciennes fumeuses), pour qu'il rejoigne les dépistages organisés."
+      },
+      "sources": [
+        {
+          "page": 197,
+          "quote": "Généraliser le dépistage du cancer du poumon d'ici 2030"
+        },
+        {
+          "page": 197,
+          "quote": "Généraliser d'ici 2030 le dépistage du cancer du poumon par scanner à faible dose."
+        },
+        {
+          "page": 197,
+          "quote": "Gabriel Attal veut le généraliser à tout le pays d'ici 2030, pour qu'il rejoigne les dépistages organisés du cancer du sein, du côlon et du col de l'utérus."
+        },
+        {
+          "page": 197,
+          "quote": "Il s'adresse aux personnes de 50 à 74 ans, fumeuses ou anciennes fumeuses ayant arrêté depuis moins de 15 ans, qui ont fumé au moins un paquet par jour pendant 20 ans."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2030-12-31",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « d'ici 2030 » : fin de l'année 2030 retenue."
+      },
+      "effects": [
+        {
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "all": [
+              {
+                "field": "age",
+                "op": "gte",
+                "value": 50
+              },
+              {
+                "field": "age",
+                "op": "lte",
+                "value": 74
+              }
+            ]
+          },
+          "sentence": {
+            "simple": "Si tu fumes ou as fumé, un dépistage du cancer du poumon par scanner te serait proposé d'ici 2030.",
+            "normal": "Dépistage du cancer du poumon par scanner à faible dose généralisé d'ici 2030 ; le pilote vise les 50-74 ans fumeurs ou anciens fumeurs."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2030,
+          "page": 197,
+          "quote": "Généraliser d'ici 2030 le dépistage du cancer du poumon par scanner à faible dose."
+        }
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Inclure le premier patient d'un essai clinique en 90 jours grâce à un guichet unique",
+      "summary": {
+        "simple": "Un guichet unique permettrait de lancer un essai clinique en 90 jours au lieu de 180.",
+        "normal": "Guichet unique responsable du délai total, avec un objectif de 90 jours au lieu de 180 pour inclure le premier patient d'un essai clinique ; orientation des patients vers les essais cliniques organisée partout sur le territoire."
+      },
+      "sources": [
+        {
+          "page": 198,
+          "quote": "Lancer un essai clinique en 90 jours"
+        },
+        {
+          "page": 198,
+          "quote": "Un guichet unique responsable du délai total, pour inclure le premier patient d'un essai clinique en 90 jours au lieu de 180."
+        },
+        {
+          "page": 198,
+          "quote": "Gabriel Attal veut créer un guichet unique, responsable du délai total, avec un objectif de 90 jours, deux fois moins qu'aujourd'hui."
+        },
+        {
+          "page": 198,
+          "quote": "Gabriel Attal veut faciliter l'accès des patients à la recherche, comme l'a fait l'Espagne, en organisant leur orientation vers les essais cliniques partout sur le territoire."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Ouvrir les données de santé aux chercheurs en 30 jours, hébergées en France",
+      "summary": {
+        "simple": "Les chercheurs accéderaient aux données de santé en 30 jours ; ces données resteraient en France et ne serviraient ni aux assureurs ni à un usage commercial.",
+        "normal": "Accès des chercheurs aux données de santé en 30 jours, mises avec l'intelligence artificielle au service des chercheurs et des soignants ; données hébergées en France, sans usage commercial ni par un assureur."
+      },
+      "sources": [
+        {
+          "page": 199,
+          "quote": "Ouvrir les données de santé aux chercheurs en 30 jours"
+        },
+        {
+          "page": 199,
+          "quote": "Ouvrir les données de santé aux chercheurs en 30 jours, en garantissant qu'elles restent en France et ne servent jamais à un assureur ni à des fins commerciales."
+        },
+        {
+          "page": 199,
+          "quote": "Gabriel Attal veut ouvrir ces données aux chercheurs en 30 jours et les mettre, avec l'intelligence artificielle, au service des chercheurs et des soignants. La confiance des Français en est la condition : il garantit que leurs données de santé restent hébergées en France et ne servent ni à un usage commercial, ni à un assureur."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "sante",
+      "title": "Garantir à chaque Français une réponse médicale en 48 heures pour les soins non urgents",
+      "summary": {
+        "simple": "Chaque Français serait rattaché à une équipe de soins chargée de lui trouver une réponse médicale en 48 heures pour les soins non urgents.",
+        "normal": "Rattachement de chaque Français, selon son lieu de vie, à une équipe de premier recours chargée de lui trouver une réponse médicale en 48 heures pour les soins non urgents ; objectif de 15 à 20 millions de consultations en plus par an, avec des assistants médicaux, 3 000 docteurs juniors dans les territoires qui manquent de médecins et des maisons médicales adossées aux hôpitaux."
+      },
+      "sources": [
+        {
+          "page": 200,
+          "quote": "Une réponse médicale en 48 heures pour chaque Français"
+        },
+        {
+          "page": 200,
+          "quote": "Rattacher chaque Français à une équipe de premier recours chargée de lui trouver une réponse médicale en 48 heures pour les soins non urgents."
+        },
+        {
+          "page": 200,
+          "quote": "Gabriel Attal veut offrir à chaque Français une réponse médicale en 48 heures pour les soins non urgents. Chacun sera rattaché, selon son lieu de vie, à une équipe de premier recours chargée de lui trouver la bonne réponse : médecin, infirmier, pharmacien, spécialiste ou hôpital."
+        },
+        {
+          "page": 200,
+          "quote": "Son objectif : plus de temps médical pour les Français, soit 15 à 20 millions de consultations en plus chaque année."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Répartir 3 000 docteurs juniors dans les territoires qui manquent de médecins",
+          "source": {
+            "page": 200,
+            "quote": "3 000 docteurs juniors seront répartis dans les territoires qui manquent de médecins."
+          }
+        },
+        {
+          "text": "Ouvrir des maisons médicales adossées aux hôpitaux pour désengorger les urgences",
+          "source": {
+            "page": 200,
+            "quote": "Des maisons médicales adossées aux hôpitaux désengorgeront les urgences."
+          }
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "sentence": {
+            "simple": "Une équipe de soins près de chez toi serait chargée de te trouver une réponse médicale en 48 heures pour les soins non urgents.",
+            "normal": "Équipe de premier recours selon le lieu de vie, réponse médicale en 48 heures pour les soins non urgents."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    }
+  ]
+}

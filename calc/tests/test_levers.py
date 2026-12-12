@@ -61,6 +61,19 @@ def test_seules_les_mesures_publiees_donnent_des_leviers(tmp_path):
     assert [u.measureId for u in spec.levers] == ["m-ok"]
 
 
+def test_le_corpus_le_plus_recent_l_emporte_meme_avec_un_jour_dans_le_nom(tmp_path):
+    # Erreur corrigée : l'ordre alphabétique plaçait « x-2026-12-12 » avant « x-2026-12 », et le service
+    # gardait l'ancien corpus alors que le site affichait le nouveau.
+    def corpus(name: str) -> Path:
+        f = tmp_path / f"{name}.json"
+        f.write_text(json.dumps({"corpusId": name, "candidateId": "c-test", "measures": [
+            {"id": "m-1", "candidateId": "c-test", "review": {"status": "auto_validee"}, "effects": []}]}))
+        return f
+    paths = [corpus("x-2026-12-12"), corpus("x-2026-12"), corpus("x-2026-11")]
+    (spec,) = specs_from_measures(paths)
+    assert spec.corpusId == "x-2026-12-12"
+
+
 def test_minimum_vieillesse_fixe_par_un_candidat_change_l_aspa_versee():
     # Erreur corrigée : changer le seul montant maximum n'avait aucun effet (ASPA différentielle).
     retraitee = Profile(age=72, genre="femme", situationFamiliale="seul", enfants=[], situationPro="retraite", revenusNetsMensuels=0,

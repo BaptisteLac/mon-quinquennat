@@ -4,6 +4,7 @@ Seules les mesures publiées comptent (auto-validées ou validées par un humain
 apporte ses leviers. Le service et le site lisent les mêmes fichiers, du même commit.
 """
 import json
+import re
 from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict
@@ -44,10 +45,16 @@ def measure_files(directory: Path) -> list[Path]:
     return sorted(p for p in directory.glob("*.json") if not p.name.endswith(".a-relire.json"))
 
 
+def corpus_order(path: Path) -> tuple[tuple[int, int | str], ...]:
+    """Ordre des corpus d'un candidat : les nombres du nom comptent comme des nombres, pour que
+    « renaissance-2026-12-12 » vienne après « renaissance-2026-12 » (ordre de collecte, comme le site)."""
+    return tuple((0, int(part)) if part.isdigit() else (1, part) for part in re.split(r"[-.]", path.stem))
+
+
 def specs_from_measures(paths: list[Path]) -> list[CandidateSpec]:
-    """Un candidat par fichier de mesures publiées ; pour un même candidat, le dernier corpus (par nom) l'emporte."""
+    """Un candidat par fichier de mesures publiées ; pour un même candidat, le dernier corpus l'emporte."""
     by_candidate: dict[str, CandidateSpec] = {}
-    for path in sorted(paths):
+    for path in sorted(paths, key=corpus_order):
         data = json.loads(path.read_text())
         published = [m for m in data["measures"] if m["review"]["status"] in PUBLISHED]
         if not published:
