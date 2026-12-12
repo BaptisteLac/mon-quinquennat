@@ -109,11 +109,16 @@ candidates:
     # (PDF de 23 pages, présenté le 9 novembre 2026). L'ancienne source, raphaelglucksmann.eu
     # (corpus place-publique-2026-11), a des mentions légales « modèle de travail » sans éditeur :
     # elle n'est plus suivie. La version « accessible » du livret reprend le même texte : non collectée.
+    # Contrôle de couverture du 2026-12-12 : le simulateur officiel « Mon salaire avec Glucksmann »
+    # (monsalaire.glucks2027.fr, « © 2026 Campagne de Raphaël Glucksmann ») publie l'engagement SMIC
+    # à 1 700 € net et la CSG progressive, absents des pages suivies : ses deux pages sont collectées.
     programme:
       start:
         - "https://glucks2027.fr/revolution-ecologique/"
+        - "https://monsalaire.glucks2027.fr/"
       include:
         - "https://glucks2027.fr/revolution-ecologique/"
+        - "https://monsalaire.glucks2027.fr/"
       exclude:
         - "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible"
       render: true
@@ -144,22 +149,22 @@ candidates:
     party: "Renaissance"
     status: declaree
     corpusPrefix: renaissance
-    # Programme présenté le 2 décembre 2026 : quatre « chantiers capitaux » et deux « dettes à
-    # résorber », plus une page par mesure (173 annoncées sur la page programme au 2026-12-10).
-    # Les pages « par public » et les filtres par thème (?thematique=) reprennent les mêmes mesures :
-    # non collectées. Le livret de 70 pages cité par la presse n'est pas lié depuis le site.
+    # Programme présenté le 2 décembre 2026, une page par mesure. Le livret de 70 pages cité par la
+    # presse n'est pas lié depuis le site. Depuis le 11 décembre 2026, le site publie aussi des pages
+    # « Proposition des jeunes du Pacte pour la jeunesse » sous /programme/mesures/ : le site précise
+    # qu'elles « ne figurent pas parmi les mesures du candidat », elles sont collectées mais jamais extraites.
     programme:
       start:
         - "https://attalpresident.fr/programme"
+      # Site restructuré le 11 décembre 2026 : les six pages de chantier sont remplacées par quatre
+      # priorités (urgences, France puissante, vies meilleures, autre présidence) et leurs chapitres.
+      # Les pages « thématiques » et « par public » listent les mêmes mesures : non collectées.
       include:
         - "https://attalpresident.fr/programme/mesures/"
-        - "https://attalpresident.fr/programme/education"
-        - "https://attalpresident.fr/programme/travail-salaires"
-        - "https://attalpresident.fr/programme/frontieres"
-        - "https://attalpresident.fr/programme/intelligence-artificielle"
-        - "https://attalpresident.fr/programme/dette-de-letat"
-        - "https://attalpresident.fr/programme/dette-ecologique"
-        - "https://attalpresident.fr/programme/thematiques/"
+        - "https://attalpresident.fr/programme/urgences"
+        - "https://attalpresident.fr/programme/france-puissante"
+        - "https://attalpresident.fr/programme/vies-meilleures"
+        - "https://attalpresident.fr/programme/autre-presidence"
       render: true
       watch: weekly
       volatile:

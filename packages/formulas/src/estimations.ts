@@ -36,7 +36,8 @@ const round2 = (n: number) => Math.round(n * 100) / 100 + 0;
 /**
  * Baisse de cotisations sur le salaire net, pour chaque salarié du foyer :
  * - `gainAnnuelReference` (ou `gainMensuelReference`, annoncé par mois) : montant annoncé au salaire de
- *   référence (salaire médian), adapté en proportion du salaire ;
+ *   référence (salaire médian), adapté en proportion du salaire ; `plafondMensuel`, s'il est donné, borne
+ *   le gain mensuel de chaque salarié (programme qui annonce « jusqu'à X € par mois ») ;
  * - `gainMensuelBas` / `gainMensuelHaut` : fourchette annoncée sans salaire de référence, reprise telle quelle.
  */
 export function baisseCotisationsSalaire(
@@ -49,7 +50,8 @@ export function baisseCotisationsSalaire(
   const annuel = params.gainAnnuelReference ?? (params.gainMensuelReference === undefined ? undefined : 12 * params.gainMensuelReference);
   if (annuel !== undefined) {
     if (salaireReference === null || salaireReference <= 0) throw new Error("Salaire de référence manquant.");
-    const total = salaries.reduce((s, net) => s + (annuel / 12) * (net / salaireReference), 0);
+    const plafond = params.plafondMensuel ?? Number.POSITIVE_INFINITY;
+    const total = salaries.reduce((s, net) => s + Math.min((annuel / 12) * (net / salaireReference), plafond), 0);
     return { low: round2(total), high: round2(total) };
   }
   const bas = params.gainMensuelBas;

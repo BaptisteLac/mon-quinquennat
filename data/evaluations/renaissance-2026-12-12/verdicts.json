@@ -1,0 +1,168 @@
+{
+ "corpus": "renaissance-2026-12-12",
+ "lecteur": "Claude (session Claude Code, 2026-12-12), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction. Verdicts du 2026-12-10 repris pour les fiches inchangées déjà tirées.",
+ "date": "2026-12-12",
+ "consigne": "Sens : la fiche (titre, résumés, phrases d'effet) dit ce que dit la citation, sans ajout, omission qui change le sens, ni engagement plus fort ou plus faible. Paramètres : taux, montants, durées, seuils et date d'effet conformes au programme ; « sans_parametre » si la fiche n'en porte aucun.",
+ "verdicts": {
+  "m-d5cf72c76688": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-fc359b1f5bd7": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-8ff74c5ed51c": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-5fa69f6a1d3a": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-26a0814a9fb8": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-d590643d757d": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-69aa29a88300": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-16bdd2c55db2": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-fbaa0efaad01": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-e90e4b68a895": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-0d52f0384e7f": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-87a31aba2ade": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-007ba77d0e25": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-fb866d223a49": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-10338c91545a": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-2a223c09e20f": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-1ce36f3487f1": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-98b01b6088fb": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-ec72a704e7bc": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-0bd82c68ab57": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-e65dd4a82c12": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-46ae9874bc31": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-c7e2b2bd095c": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-d97fb52e0580": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-6b3bfdf9ffe9": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-7401fe6d3aaf": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-372b4dec4d43": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-170316ef3001": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-4ec486bcfd43": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-56e010bef34e": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-6bcef3df63ae": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-8ba13fdd7371": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-78545aba1690": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-f9ac20c4ac3c": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-755ce1995a10": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-056f3bdabbc1": {
+   "sens": "correct",
+   "parametres": "sans_parametre"
+  },
+  "m-7307272f23a3": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-9c8a6319c66f": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-036eae674017": {
+   "sens": "correct",
+   "parametres": "justes"
+  },
+  "m-712a6ee32948": {
+   "sens": "correct",
+   "parametres": "justes"
+  }
+ }
+}

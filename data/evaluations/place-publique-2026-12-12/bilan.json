@@ -1,0 +1,64 @@
+{
+  "corpusId": "place-publique-2026-12-12",
+  "candidateId": "c-05",
+  "manifestSha256": "f9e4308d696988cb4c62c12ca45dca9b52df56822b15d4d67bf634565c565003",
+  "seed": 2027,
+  "readOn": "2026-12-12",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-12) ; pages du livret PDF déjà lues pour le bilan de place-publique-2026-12 (texte identique, même empreinte) : engagements transposés et revérifiés mot pour mot ; pages 7, 9 et 15 du livret, page de méthodologie du simulateur et page d'accueil lues ; les parties en ligne du livret reprennent son texte : engagements des pages correspondantes, retrouvés mot pour mot",
+    "precision": "Claude (session Claude Code, 2026-12-12) ; les 33 fiches reportées de place-publique-2026-12 ont le même texte (seuls les numéros de page du corpus changent) : verdicts du 10 décembre transposés, y compris les deux écarts dont le résumé a été corrigé depuis ; les 6 fiches nouvelles relues contre leurs citations ; même modèle que l'extraction"
+  },
+  "checks": {
+    "citations": {
+      "k": 39,
+      "n": 39
+    },
+    "figures": {
+      "k": 39,
+      "n": 39
+    },
+    "autoValidated": {
+      "k": 39,
+      "n": 39
+    }
+  },
+  "recall": {
+    "k": 56,
+    "n": 56,
+    "low": 0.9358038555118846,
+    "high": 1,
+    "pages": 20
+  },
+  "precision": {
+    "k": 37,
+    "n": 39,
+    "low": 0.8311406095436208,
+    "high": 0.9858223423536004
+  },
+  "parameters": {
+    "k": 20,
+    "n": 20,
+    "low": 0.8388698745050667,
+    "high": 1
+  },
+  "errorFree": {
+    "k": 37,
+    "n": 39,
+    "low": 0.8311406095436208,
+    "high": 0.9858223423536004
+  },
+  "discrepancies": [
+    {
+      "measureId": "m-b35e63c67c6f",
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « La France proposerait à ses partenaires un grand emprunt » est plus faible que « nous lancerons avec nos partenaires européens un grand emprunt ». Verdict du 10 décembre conservé : le bilan mesure l'extraction ; le résumé a été corrigé depuis."
+    },
+    {
+      "measureId": "m-f5d7115c639a",
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « la France sortirait du libre-échange » est plus fort que « en sortant des logiques de libre-échange ». Verdict du 10 décembre conservé : le bilan mesure l'extraction ; le résumé a été corrigé depuis."
+    }
+  ]
+}

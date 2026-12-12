@@ -1,0 +1,294 @@
+{
+  "measures": [
+    {
+      "theme": "international",
+      "title": "Augmenter la part européenne des achats de défense dès le premier budget",
+      "summary": {
+        "simple": "La France achèterait davantage d'équipements de défense en Europe et défendrait cette règle dans l'Union.",
+        "normal": "Part européenne des achats de défense français augmentée dès le premier budget, même règle défendue au Conseil européen comme condition des financements communs, avec un engagement pluriannuel de commandes."
+      },
+      "sources": [
+        {
+          "page": 180,
+          "quote": "Une préférence européenne dans la commande publique de défense"
+        },
+        {
+          "page": 180,
+          "quote": "Augmenter les achats de défense français réalisés en Europe et la même règle défendue au niveau de l'Union."
+        },
+        {
+          "page": 180,
+          "quote": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs."
+        },
+        {
+          "page": 180,
+          "quote": "elle s'accompagne d'un engagement pluriannuel de commandes, pour que les industriels investissent dans des capacités de production durables."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi_de_finances"
+    },
+    {
+      "theme": "agriculture",
+      "title": "Défendre une politique agricole commune aux moyens renforcés",
+      "summary": {
+        "simple": "La France défendrait à Bruxelles un budget agricole européen renforcé.",
+        "normal": "Politique agricole commune dotée de moyens renforcés et d'une part plus grande pour les transformations et investissements d'avenir, avec des aides réservées à ceux qui travaillent la terre, contre les projets de réduction du budget agricole européen."
+      },
+      "sources": [
+        {
+          "page": 181,
+          "quote": "Renforcer la PAC"
+        },
+        {
+          "page": 181,
+          "quote": "Une politique agricole commune dotée de moyens renforcés, contre les projets de réduction du budget agricole européen, avec des aides réservées à ceux qui travaillent la terre."
+        },
+        {
+          "page": 181,
+          "quote": "Gabriel Attal veut défendre à Bruxelles une politique agricole commune ambitieuse, avec des moyens renforcés et une part plus grande consacrée aux transformations et aux investissements d'avenir."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "international",
+      "title": "Publier dès 2027 un nouveau Livre blanc de la défense et revoir les programmes d'équipement",
+      "summary": {
+        "simple": "Un nouveau Livre blanc de la défense serait rédigé dès 2027, avant une nouvelle loi de programmation militaire.",
+        "normal": "Nouveau Livre blanc de la défense nationale dès 2027, fondement de la future loi de programmation militaire (innover, accélérer, coopérer), avec une revue complète des programmes d'équipement."
+      },
+      "sources": [
+        {
+          "page": 182,
+          "quote": "Adapter notre défense aux guerres d'aujourd'hui"
+        },
+        {
+          "page": 182,
+          "quote": "Publier dès 2027 un nouveau Livre blanc de la défense, avec une revue complète des programmes d'équipement."
+        },
+        {
+          "page": 182,
+          "quote": "Gabriel Attal veut faire rédiger dès 2027 un nouveau Livre blanc de la défense nationale. Il posera les fondements de la future loi de programmation militaire, autour de trois priorités : innover, accélérer, coopérer."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-12-31",
+        "dateOrigin": "estimee",
+        "estimationRule": "Année annoncée par le programme (2027) sans date précise : fin de l'année annoncée retenue."
+      }
+    },
+    {
+      "theme": "international",
+      "title": "Auditer tous les programmes d'armement dès les premiers mois du mandat",
+      "summary": {
+        "simple": "Tous les programmes d'armement seraient audités pour repérer surcoûts et retards.",
+        "normal": "Revue exhaustive de tous les programmes d'armement (coûts, délais de livraison) dès les premiers mois du mandat, avant le Livre blanc et la loi de programmation militaire."
+      },
+      "sources": [
+        {
+          "page": 183,
+          "quote": "Auditer les programmes d'armement"
+        },
+        {
+          "page": 183,
+          "quote": "Un audit complet des programmes d'armement, de leurs surcoûts et de leurs retards, dès les premiers mois du mandat."
+        },
+        {
+          "page": 183,
+          "quote": "Gabriel Attal veut lancer dès les premiers mois du mandat une revue exhaustive de tous les programmes d'armement, pour traquer les coûts et les délais de livraison."
+        },
+        {
+          "page": 183,
+          "quote": "L'ordre compte : on établit ce que les programmes coûtent et livrent réellement, puis on écrit la doctrine dans le Livre blanc, puis on bâtit la loi de programmation militaire."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe",
+      "summary": {
+        "simple": "La dépendance des armées à des fournisseurs hors d'Europe serait au moins divisée par deux.",
+        "normal": "Dépendance des équipements militaires aux fournisseurs extra-européens divisée au moins par deux, par des coopérations industrielles avec l'Italie, l'Espagne, la Pologne, le Royaume-Uni et la Suède."
+      },
+      "sources": [
+        {
+          "page": 184,
+          "quote": "Renforcer la souveraineté européenne sur les équipements militaires"
+        },
+        {
+          "page": 184,
+          "quote": "Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe."
+        },
+        {
+          "page": 184,
+          "quote": "Le dialogue franco-allemand reste essentiel, mais il ne commande plus le rythme : la France doit nouer des partenariats directs avec l'Italie, l'Espagne, la Pologne et le Royaume-Uni et explorer de nouvelles coopérations avec la Suède."
+        },
+        {
+          "page": 184,
+          "quote": "Gabriel Attal veut diviser cette dépendance au moins par deux, par des coopérations industrielles pragmatiques"
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Construire un dôme de fer européen contre les missiles et les drones avec une coalition de pays volontaires",
+      "summary": {
+        "simple": "Un bouclier européen intercepterait missiles et drones, construit avec des pays volontaires.",
+        "normal": "Dôme de fer européen capable d'intercepter missiles et drones, construit avec une coalition de pays volontaires (Italie, Espagne, Pologne, Royaume-Uni) sans attendre les vingt-sept."
+      },
+      "sources": [
+        {
+          "page": 185,
+          "quote": "Créer un dôme de fer européen contre les missiles et les drones"
+        },
+        {
+          "page": 185,
+          "quote": "Un bouclier européen capable d'intercepter les missiles et les drones russes, construit avec une coalition de pays volontaires."
+        },
+        {
+          "page": 185,
+          "quote": "Il veut avancer en constituant une coalition de pays volontaires, avec l'Italie, l'Espagne, la Pologne ou le Royaume-Uni, sans attendre que les vingt-sept avancent à la même vitesse."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "international",
+      "title": "Étendre le parapluie nucléaire français à la protection de l'Europe",
+      "summary": {
+        "simple": "La dissuasion nucléaire française protégerait aussi le continent européen, en restant décidée par la France seule.",
+        "normal": "Extension du parapluie atomique français au continent européen, la dissuasion restant exclusivement française."
+      },
+      "sources": [
+        {
+          "page": 186,
+          "quote": "Étendre le parapluie nucléaire français pour protéger l'Europe"
+        },
+        {
+          "page": 186,
+          "quote": "Étendre le parapluie nucléaire français pour en faire l'assurance-vie du continent européen."
+        },
+        {
+          "page": 186,
+          "quote": "La dissuasion française reste exclusivement française : elle couvre ce que la France décide de couvrir."
+        },
+        {
+          "page": 186,
+          "quote": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "international",
+      "title": "Bâtir les États-Unis d'Europe avec un noyau de pays volontaires, dès le premier jour du mandat",
+      "summary": {
+        "simple": "La France engagerait avec quelques pays européens une fusion de leurs économies, avec un président élu au suffrage universel.",
+        "normal": "Chantier engagé dès le premier jour du mandat avec un noyau de pays volontaires, pour une économie unique : convergence des principaux impôts, droit du travail commun et droit des affaires unique, fusion des banques et des opérateurs télécoms, normes agricoles et économiques unifiées, union bancaire et des marchés de capitaux, budget commun avec un Trésor européen capable d'emprunter, politique industrielle unique avec préférence européenne, douze grands projets technologiques, dette commune pour l'adaptation climatique, Parlement des députés européens participants et président élu au suffrage universel."
+      },
+      "sources": [
+        {
+          "page": 187,
+          "quote": "Bâtir les États-Unis d'Europe"
+        },
+        {
+          "page": 187,
+          "quote": "Engager une fusion économique, technologique et écologique avec un noyau dur de pays européens volontaires."
+        },
+        {
+          "page": 187,
+          "quote": "Gabriel Attal veut engager ce chantier dès le premier jour de son mandat, avec un noyau de quelques pays"
+        },
+        {
+          "page": 187,
+          "quote": "Les pays volontaires feront converger leurs principaux impôts, se doteront d'un droit du travail commun et d'un droit des affaires unique, fusionneront les banques et les opérateurs télécoms et unifieront les normes agricoles et économiques. Ils construiront une union bancaire, une union des marchés de capitaux, un régulateur et un produit d'épargne européens."
+        },
+        {
+          "page": 187,
+          "quote": "Ils auront un budget commun, avec un Trésor européen capable d'emprunter pour financer les grands projets. Ils mèneront une seule politique industrielle, avec une commande publique massive et une préférence européenne assumée et concentreront leurs forces sur douze grands projets technologiques, de l'intelligence artificielle à l'espace et à la santé."
+        },
+        {
+          "page": 187,
+          "quote": "interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune pour financer l'adaptation au dérèglement climatique"
+        },
+        {
+          "page": 187,
+          "quote": "un Parlement formé des députés européens des pays participants, sans institution supplémentaire et un président élu au suffrage universel lors d'un véritable scrutin pan-européen."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "accord_ue",
+      "schedule": {
+        "effectiveDate": "2027-05-14",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès le premier jour de son mandat » : début du mandat retenu, le 14 mai 2027."
+      }
+    },
+    {
+      "theme": "international",
+      "title": "Mobiliser les avoirs russes gelés pour financer le soutien à l'Ukraine et sa reconstruction",
+      "summary": {
+        "simple": "Les plus de 200 milliards d'euros d'avoirs russes gelés en Europe serviraient à soutenir l'Ukraine et à la reconstruire.",
+        "normal": "Mobilisation des plus de 200 milliards d'euros d'avoirs de la Banque centrale russe gelés en Europe pour financer le soutien à l'Ukraine et sa reconstruction."
+      },
+      "sources": [
+        {
+          "page": 188,
+          "quote": "Mobiliser les avoirs russes gelés pour faire payer la guerre à la Russie"
+        },
+        {
+          "page": 188,
+          "quote": "Mobiliser les plus de 200 milliards d'euros d'avoirs russes gelés en Europe pour financer le soutien à l'Ukraine et sa reconstruction."
+        },
+        {
+          "page": 188,
+          "quote": "Gabriel Attal veut poursuivre le soutien à l'Ukraine, notamment en mobilisant les avoirs russes gelés en Europe, pour que la Russie paie elle-même le coût de la guerre qu'elle mène. Cet argent financera le soutien à l'Ukraine et sa reconstruction."
+        },
+        {
+          "page": 188,
+          "quote": "Plus de 200 milliards d'euros d'avoirs de la Banque centrale russe sont gelés dans l'Union européenne, pour l'essentiel en Belgique."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    },
+    {
+      "theme": "international",
+      "title": "Préparer le retour du Royaume-Uni dans l'Union européenne et dépasser la règle de l'unanimité",
+      "summary": {
+        "simple": "La France préparerait avec l'Union une future réadhésion du Royaume-Uni, dans une Europe où les pays volontaires avancent ensemble.",
+        "normal": "Nouvelle étape entre l'Union européenne et le Royaume-Uni pour préparer une future réadhésion voulue par les Britanniques ; dépassement de la règle de l'unanimité pour une « Europe des coalitions »."
+      },
+      "sources": [
+        {
+          "page": 189,
+          "quote": "Préparer le retour du Royaume-Uni dans l'Union européenne"
+        },
+        {
+          "page": 189,
+          "quote": "Ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni pour préparer son retour, dans une Europe des coalitions."
+        },
+        {
+          "page": 189,
+          "quote": "Gabriel Attal veut ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni, avec un objectif clair : préparer les conditions d'une future réadhésion. Elle devra être voulue par les Britanniques eux-mêmes et respecter les règles de l'Union."
+        },
+        {
+          "page": 189,
+          "quote": "Gabriel Attal propose de dépasser la règle de l'unanimité, qui conduit trop souvent à des compromis minimaux, pour bâtir une « Europe des coalitions »"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "accord_ue"
+    }
+  ]
+}
