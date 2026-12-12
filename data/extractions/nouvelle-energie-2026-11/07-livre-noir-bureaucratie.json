@@ -919,7 +919,16 @@
           "quote": "Rapport public annuel des contradictions identifiées, avec obligation de réponse législative dans les douze mois."
         }
       ],
-      "precision": "precise"
+      "precision": "precise",
+      "subMeasures": [
+        {
+          "text": "Autoriser des dérogations locales lorsque deux lois nationales (ex. loi SRU et ZAN) se bloquent mutuellement sur un projet précis",
+          "source": {
+            "page": 52,
+            "quote": "Priorité à l’usage sur la forme : Autoriser des dérogations locales lorsque deux lois nationales (ex: Loi SRU vs ZAN) se bloquent mutuellement sur un projet précis."
+          }
+        }
+      ]
     },
     {
       "theme": "institutions",
@@ -955,7 +964,16 @@
         }
       ],
       "precision": "precise",
-      "legalPath": "loi"
+      "legalPath": "loi",
+      "subMeasures": [
+        {
+          "text": "Empêcher le blocage d'un projet pour une question de vocabulaire si l'intention technique est conforme",
+          "source": {
+            "page": 54,
+            "quote": "Fin du «fétichisme du mot» : Empêcher le blocage d’un projet pour une question de vocabulaire si l’intention technique est conforme."
+          }
+        }
+      ]
     },
     {
       "theme": "logement",
@@ -1134,7 +1152,16 @@
         }
       ],
       "precision": "precise",
-      "legalPath": "loi"
+      "legalPath": "loi",
+      "subMeasures": [
+        {
+          "text": "Supprimer les exigences d'exemplaires multiples au profit d'une transmission dématérialisée unique",
+          "source": {
+            "page": 51,
+            "quote": "Zéro papier imposé : Supprimer les exigences d’exemplaires multiples au profit d’une transmission dématérialisée unique."
+          }
+        }
+      ]
     },
     {
       "theme": "prestations",
@@ -1199,7 +1226,16 @@
         }
       ],
       "precision": "precise",
-      "legalPath": "loi"
+      "legalPath": "loi",
+      "subMeasures": [
+        {
+          "text": "Aligner les sanctions pour retards de paiement public sur la loi LME",
+          "source": {
+            "page": 53,
+            "quote": "Alignement des sanctions pour retards de paiement public sur la loi LME."
+          }
+        }
+      ]
     },
     {
       "theme": "institutions",

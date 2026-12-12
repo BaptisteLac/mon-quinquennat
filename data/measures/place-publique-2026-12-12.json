@@ -1,0 +1,3168 @@
+{
+  "corpusId": "place-publique-2026-12-12",
+  "candidateId": "c-05",
+  "manifestSha256": "f9e4308d696988cb4c62c12ca45dca9b52df56822b15d4d67bf634565c565003",
+  "threshold": 1,
+  "measures": [
+    {
+      "id": "m-61aabe3f900f",
+      "candidateId": "c-05",
+      "theme": "institutions",
+      "title": "Déclarer l'état d'urgence écologique et inscrire l'écologie dans la Constitution",
+      "summary": {
+        "simple": "L'état d'urgence écologique serait déclaré et la Constitution dirait que la République est aussi écologique.",
+        "normal": "Déclaration de l'état d'urgence écologique, inscrite dans la Constitution : l'article 1 ajouterait que la République est écologique, et l'habitabilité de la planète deviendrait une valeur juridique cardinale, comme l'égalité ou la liberté."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 8,
+          "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 8,
+          "quote": "l’article 1 dit aujourd’hui que la France est une République indivisible, laïque, démocratique et sociale. Elle sera aussi écologique."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 19,
+          "quote": "L’écologie inscrite dans la Constitution : l’habitabilité de la planète devient une valeur juridique cardinale, comme l’égalité ou la liberté."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "revision_constitutionnelle",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "revision_constitutionnelle",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 8,
+            "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution"
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-3b17b3e7c663",
+      "candidateId": "c-05",
+      "theme": "finances_publiques",
+      "title": "Adopter une loi de programmation écologique",
+      "summary": {
+        "simple": "Une loi fixerait pour plusieurs années les moyens consacrés à l'écologie, sur le modèle de la loi de programmation militaire.",
+        "normal": "Loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s'imposerait chaque année aux lois de finances, pour donner visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 8,
+          "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités"
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 19,
+          "quote": "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances pour que l’écologie ne dépende plus des arbitrages d’une année sur l’autre."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "loi",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 8,
+            "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités"
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-3d3e9fd85023",
+      "candidateId": "c-05",
+      "theme": "environnement",
+      "title": "Investir 200 milliards d'euros d'argent public dans la transition sur le quinquennat",
+      "summary": {
+        "simple": "L'État investirait 200 milliards d'euros sur cinq ans pour sortir des énergies fossiles.",
+        "normal": "200 milliards d'euros d'argent public investis sur la durée du quinquennat ; le plan vise la neutralité carbone en 2050 et la stabilisation de la dette à l'horizon 2032."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 8,
+          "quote": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 8,
+          "quote": "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-b4f90a7cd3a7",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Créer une contribution exceptionnelle sur les plus hauts patrimoines pour l'investissement climatique",
+      "summary": {
+        "simple": "Les plus hauts patrimoines paieraient une contribution exceptionnelle, une seule année, pour financer la transition.",
+        "normal": "Contribution exceptionnelle pour l'investissement climatique sur les plus hauts patrimoines, prélevée une seule année, qui concernerait une infime minorité de foyers et rapporterait 50 milliards d'euros, versés à un fonds dédié aux investissements dans la transition climatique."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Cette contribution concernera une infime minorité de foyers, tout en haut de l’échelle des patrimoines, et rapportera 50 milliards d’euros."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "que nous financerons par une recette exceptionnelle, une seule année"
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-b573252f5d58",
+      "candidateId": "c-05",
+      "theme": "international",
+      "title": "Défendre une taxe européenne sur les superprofits pétroliers et gaziers",
+      "summary": {
+        "simple": "La France soutiendrait une taxe sur les superprofits des compagnies pétrolières et gazières en Europe.",
+        "normal": "Défense, au niveau européen, de la création d'une taxe sur les superprofits pétroliers et gaziers."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "accord_ue",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "accord_international",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 9,
+            "quote": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-ba0c9c54f2dc",
+      "candidateId": "c-05",
+      "theme": "transport",
+      "title": "Taxer l'aérien : fin de l'exonération du carburant des vols intérieurs, hausse de la taxe sur les billets",
+      "summary": {
+        "simple": "Le carburant des vols intérieurs serait taxé et la taxe sur les billets d'avion augmenterait.",
+        "normal": "Taxation des usages les plus polluants, à commencer par l'aérien : dès les cent premiers jours, fin des exonérations fiscales sur le carburant des vols intérieurs et hausse de la taxe sur les billets d'avion (montant non précisé), combats portés aussi au niveau européen."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Nous taxerons les usages les plus polluants de ceux qui peuvent contribuer, à commencer par le secteur de l’aérien."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Nous porterons aussi ces combats au niveau européen."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 9,
+            "quote": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+          }
+        }
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-e6e85b257251",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Cibler la consommation ostentatoire : jets privés et yachts",
+      "summary": {
+        "simple": "Les jets privés et les yachts seraient particulièrement visés par l'effort demandé.",
+        "normal": "L'effort porterait avant tout sur la consommation ostentatoire : les jets privés, comme les yachts, seraient particulièrement ciblés ; l'instrument n'est pas précisé."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 9,
+          "quote": "Nous ferons porter l’effort avant tout sur la consommation ostentatoire: les jets privés, comme les yachts, seront particulièrement ciblés."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-cdc201cb33a8",
+      "candidateId": "c-05",
+      "theme": "finances_publiques",
+      "title": "Doubler le plafond du livret A et le fusionner avec le LDDS en un livret rémunéré à 2,5 %",
+      "summary": {
+        "simple": "Le plafond du livret A doublerait ; il deviendrait un livret de souveraineté écologique et sociale rémunéré à 2,5 %.",
+        "normal": "Le plafond du livret A serait doublé et le livret fusionné avec le livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 10,
+          "quote": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "taux",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 10,
+            "quote": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+          }
+        },
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-b35e63c67c6f",
+      "candidateId": "c-05",
+      "theme": "international",
+      "title": "Lancer un grand emprunt européen pour la transition écologique",
+      "summary": {
+        "simple": "La France lancerait avec ses partenaires un grand emprunt européen pour financer la transition.",
+        "normal": "Lancement, avec les partenaires européens, d'un grand emprunt pour financer la transition écologique ; sans attendre un accord, mobilisation de tous les financements européens disponibles."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 10,
+          "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 10,
+          "quote": "Sans attendre un accord, nous mobiliserons l’ensemble des financements européens disponibles."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "accord_ue",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "accord_international",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 10,
+            "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-d7ea698ed76a",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Verser un chèque énergie de 500 € à six millions de familles et de 200 € à dix millions de familles des classes moyennes",
+      "summary": {
+        "simple": "Un chèque énergie de 500 € irait à six millions de familles, et de 200 € à dix millions de familles des classes moyennes.",
+        "normal": "Dans les cent premiers jours, face à la hausse des prix de l'énergie : chèque énergie de 500 euros pour six millions de familles et de 200 euros pour dix millions de familles des classes moyennes. Le livret ne précise ni les conditions pour en bénéficier, ni s'il est versé une fois ou chaque année."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "rationale": {
+        "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+        "page": 12,
+        "quote": "Pour une famille qui dépend de la voiture ou chauffe une maison mal isolée, la révolution écologique doit se voir sur le compte en banque."
+      },
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 12,
+            "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+          }
+        },
+        "phasing": {
+          "value": "immediat",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 12,
+            "quote": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+          }
+        }
+      },
+      "effects": [
+        {
+          "id": "m-d7ea698ed76a-e1",
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Un chèque énergie de 500 € ou de 200 € pourrait te concerner, mais le candidat ne dit pas encore quelles familles le recevraient.",
+            "normal": "Chèque énergie de 500 € pour six millions de familles, de 200 € pour dix millions de familles des classes moyennes ; conditions d'attribution et fréquence non publiées, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-ee84f7262f81",
+      "candidateId": "c-05",
+      "theme": "transport",
+      "title": "Leasing social : un million de voitures électriques sur cinq ans à 100 € par mois sans apport",
+      "summary": {
+        "simple": "Un million de voitures électriques seraient proposées en location à 100 € par mois, sans apport.",
+        "normal": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100 € par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale. Le programme estime l'économie à 100 à 200 € par mois par rapport à une voiture thermique."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "C’est 100 à 200 € d’économies chaque mois par rapport à une voiture thermique."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+          }
+        },
+        "phasing": {
+          "value": "progressif",
+          "year": null,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+          }
+        }
+      },
+      "effects": [
+        {
+          "id": "m-ee84f7262f81-e1",
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "field": "mobilite",
+            "op": "eq",
+            "value": "voiture_thermique"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Tu pourrais louer une voiture électrique à 100 € par mois sans apport, dans la limite d'un million de voitures sur 5 ans.",
+            "normal": "Leasing social à 100 € par mois sans apport (1 million de voitures sur 5 ans) ; le candidat annonce 100 à 200 € d'économies par mois par rapport à une voiture thermique. Conditions d'accès non publiées."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-a45559731c6f",
+      "candidateId": "c-05",
+      "theme": "logement",
+      "title": "Un million de pompes à chaleur à 1 € par jour",
+      "summary": {
+        "simple": "Un million de pompes à chaleur seraient proposées pour 1 € par jour, d'abord aux logements chauffés au fioul ou au gaz.",
+        "normal": "1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c'est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-a45559731c6f-e1",
+          "ticketLine": "logement",
+          "section": "vie",
+          "appliesTo": {
+            "field": "logement",
+            "op": "in",
+            "value": [
+              "proprio_credit",
+              "proprio_sans_credit",
+              "locataire_prive",
+              "locataire_hlm"
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Si ton logement est chauffé au fioul ou au gaz, tu pourrais avoir une pompe à chaleur pour 1 € par jour.",
+            "normal": "Pompe à chaleur à 1 € par jour (1 million prévues), en priorité pour les logements chauffés au fioul ou au gaz ou exposés aux fortes chaleurs ; conditions d'accès non publiées."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-22ed2623c675",
+      "candidateId": "c-05",
+      "theme": "transport",
+      "title": "Créer 5 000 lignes de covoiturage d'ici 2035",
+      "summary": {
+        "simple": "5 000 lignes de covoiturage seraient créées d'ici 2035, avec un premier appel à projets dans les cent premiers jours.",
+        "normal": "Transports du quotidien : 5 000 lignes de covoiturage d'ici 2035, avec un premier appel à projets dès les 100 premiers jours."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours"
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2035,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours"
+          }
+        }
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-2ce3e9512081",
+      "candidateId": "c-05",
+      "theme": "transport",
+      "title": "Un Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans",
+      "summary": {
+        "simple": "Les moins de 25 ans auraient un pass de transport à 1 € par jour.",
+        "normal": "Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans ; les transports couverts ne sont pas précisés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans"
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 13,
+            "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans"
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-2ce3e9512081-e1",
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "field": "age",
+            "op": "lte",
+            "value": 24
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Tu aurais accès à un pass de transport à 1 € par jour, réservé aux moins de 25 ans.",
+            "normal": "Pass Mobilité Durable Jeunes à 1 € par jour pour les moins de 25 ans ; les transports couverts ne sont pas précisés."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-1b897ec3ad31",
+      "candidateId": "c-05",
+      "theme": "transport",
+      "title": "Encourager le report vers le train et les mobilités douces, y compris pour les marchandises",
+      "summary": {
+        "simple": "Des incitations pousseraient à prendre le train ou le vélo plutôt que la route, aussi pour les marchandises.",
+        "normal": "Incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour le transport de marchandises ; les incitations ne sont pas précisées."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 13,
+          "quote": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 12,
+          "quote": "Voici l’acte 1 de notre révolution écologique : les cent premiers jours."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-7ef9570feab7",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Au moins doubler les capacités d'énergie renouvelable d'ici 2035 avec des contrats État-régions",
+      "summary": {
+        "simple": "Les capacités d'énergie renouvelable seraient au moins doublées d'ici 2035, avec les régions.",
+        "normal": "Contrat proposé aux régions pour produire l'énergie au plus près des territoires, en concertation avec les habitants, et au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable ; l'autoconsommation serait favorisée."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Les énergies renouvelables sont la première clé de notre libération."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Favoriser les opérations d'autoconsommation, pour les ménages, les entreprises et les collectivités.",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 15,
+            "quote": "Nous favoriserons les opérations d’autoconsommation, gage d’autonomie pour les ménages, les entreprises et les collectivités."
+          }
+        }
+      ],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2035,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 15,
+            "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+          }
+        }
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-797c69c20f8d",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Prolonger et sécuriser les réacteurs nucléaires existants",
+      "summary": {
+        "simple": "Les centrales nucléaires actuelles seraient prolongées et sécurisées.",
+        "normal": "Le mix énergétique s'appuierait sur un déploiement massif des renouvelables et la pérennisation du nucléaire : les réacteurs existants seraient prolongés et sécurisés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Le mix s’appuiera sur un déploiement massif des énergies renouvelables et la pérennisation de l’énergie nucléaire."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f79da04bff15",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Rendre de nouveau indépendant le contrôle de la sûreté et de la sécurité nucléaire",
+      "summary": {
+        "simple": "Le contrôle de la sûreté nucléaire redeviendrait indépendant.",
+        "normal": "Pour l'avenir du nucléaire, le contrôle de la sûreté et de la sécurité nucléaire serait rendu de nouveau indépendant."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Pour l’avenir du nucléaire en France, nous rendrons de nouveau indépendant le contrôle crucial de la sûreté et de la sécurité nucléaire."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-c3fc26470caf",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Retirer EDF, Framatome et Orano des partenariats avec Rosatom",
+      "summary": {
+        "simple": "EDF, Framatome et Orano quitteraient leurs partenariats avec l'entreprise nucléaire russe Rosatom.",
+        "normal": "Engagement du retrait d'EDF, de Framatome et d'Orano des partenariats avec Rosatom, l'opérateur nucléaire russe."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 15,
+          "quote": "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom, l’opérateur nucléaire russe lié à Poutine."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f34814915c9c",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Moratoire sur les hausses de taxes sur l'électricité et prix limité à l'inflation",
+      "summary": {
+        "simple": "Les taxes sur l'électricité n'augmenteraient plus et son prix ne monterait pas plus vite que l'inflation.",
+        "normal": "Moratoire sur les hausses de taxes sur l'électricité, et garantie que le prix de l'électricité n'augmente pas plus vite que l'inflation."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité, et nous garantirons que son prix n’augmente pas plus vite que l’inflation."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-f34814915c9c-e1",
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Le prix de ton électricité n'augmenterait pas plus vite que l'inflation, selon l'engagement du candidat.",
+            "normal": "Moratoire sur les hausses de taxes sur l'électricité et prix qui n'augmente pas plus vite que l'inflation ; pas de baisse de facture chiffrée."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-2d18563da7ad",
+      "candidateId": "c-05",
+      "theme": "energie",
+      "title": "Multiplier les heures creuses en journée pour les clients au tarif réglementé",
+      "summary": {
+        "simple": "Il y aurait plus d'heures creuses en journée pour profiter de l'électricité solaire.",
+        "normal": "Pour profiter de la production solaire, les heures creuses en journée seraient multipliées pour les consommateurs et les TPE bénéficiant du tarif réglementé de vente d'électricité (TRVE)."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Pour profiter au mieux de la production d’énergie solaire, nous multiplierons les heures creuses en journée pour les consommateurs et les TPE bénéficiant du TRVE."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-2d18563da7ad-e1",
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Avec le tarif réglementé, tu aurais plus d'heures creuses en journée ; l'économie n'est pas chiffrée.",
+            "normal": "Plus d'heures creuses en journée pour les clients au tarif réglementé (TRVE) ; aucune baisse de facture chiffrée."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-1a45b788c604",
+      "candidateId": "c-05",
+      "theme": "entreprise",
+      "title": "Soutenir la production nationale de batteries et un plan industriel adossé à la commande publique",
+      "summary": {
+        "simple": "L'État soutiendrait la fabrication de batteries en France et un plan industriel avec les constructeurs.",
+        "normal": "Soutien à la production nationale de batteries, et plan de développement industriel négocié avec les constructeurs, adossé à la commande publique, pour structurer des filières françaises de pompes à chaleur, de mobilité électrique et de décarbonation de l'industrie."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique, pour structurer des filières françaises fortes dans la production de pompes à chaleur, la mobilité électrique, la décarbonation de l’industrie."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-b4c4397467e4",
+      "candidateId": "c-05",
+      "theme": "numerique",
+      "title": "Encadrer les centres de données et imposer la récupération de leur chaleur",
+      "summary": {
+        "simple": "Les centres de données seraient encadrés et devraient réutiliser la chaleur qu'ils produisent.",
+        "normal": "Maîtrise des installations de centres de données (impact sur l'environnement, partage local de la valeur) et obligation de récupérer la chaleur fatale produite pour la réinjecter dans les réseaux locaux."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Data centers : nous maîtriserons les installations de centres de données en veillant à leur impact sur l’environnement, au partage local de la valeur et imposerons la récupération de la chaleur fatale produite pour la réinjecter dans les réseaux locaux."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f5d7115c639a",
+      "candidateId": "c-05",
+      "theme": "international",
+      "title": "Mettre fin au dumping : ajustement carbone aux frontières, devoir de vigilance et mesures miroirs",
+      "summary": {
+        "simple": "Les produits importés devraient respecter les mêmes règles sociales et environnementales, et la France sortirait des logiques de libre-échange.",
+        "normal": "Fin du dumping social, environnemental et sanitaire, en renforçant le mécanisme d'ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire qui détruit nos entreprises, notre environnement et notre santé, en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "accord_ue",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-a8f80037a54e",
+      "candidateId": "c-05",
+      "theme": "international",
+      "title": "Tenir les engagements de solidarité financière envers les pays du Sud",
+      "summary": {
+        "simple": "La France tiendrait ses promesses d'aide financière aux pays du Sud face au changement climatique.",
+        "normal": "Respect des engagements internationaux de solidarité financière à l'égard des pays du Sud, les plus touchés par le dérèglement climatique."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 16,
+          "quote": "Nous tiendrons nos engagements internationaux de solidarité financière à l’égard des pays du Sud, les plus impactés et pourtant les moins responsables du dérèglement climatique."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f1a2f1283e59",
+      "candidateId": "c-05",
+      "theme": "environnement",
+      "title": "Droit à la fraîcheur : un plan national contre les fortes chaleurs",
+      "summary": {
+        "simple": "Un plan national garantirait l'accès à la fraîcheur en été : ombre, refuges climatiques, piscines gratuites.",
+        "normal": "Plan national lancé avec les collectivités dans les cent premiers jours, garantissant l'accès de tous à la fraîcheur en été : ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines et location de climatiseurs d'urgence pendant la canicule."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Dès les cent premiers jours, nous engagerons les urgences suivantes :"
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Droit à la fraîcheur : nous lancerons, avec les collectivités, un plan national garantissant l’accès de toutes et tous à la fraîcheur en été, par des dispositifs d’ombrage urbain, des refuges climatiques et des toitures fraîches, mais aussi la gratuité des piscines et la location de climatiseurs d’urgence durant la canicule."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-f1a2f1283e59-e1",
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "En été, tu aurais accès à des lieux frais, à des piscines gratuites et à des climatiseurs d'urgence en location pendant la canicule.",
+            "normal": "Plan national « droit à la fraîcheur » : ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines et location de climatiseurs d'urgence en canicule."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-cb94fd8d674c",
+      "candidateId": "c-05",
+      "theme": "education",
+      "title": "Rénover 4 000 écoles primaires par an et plus de 2 800 collèges et lycées",
+      "summary": {
+        "simple": "4 000 écoles primaires seraient rénovées chaque année, ainsi que plus de 2 800 collèges et lycées.",
+        "normal": "Objectif de rénovation de 4 000 écoles primaires chaque année et de plus de 2 800 collèges et lycées, en commençant par ceux qui ont dû fermer pendant l'été, pour des conditions d'apprentissage dignes."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées, pour garantir aux enfants des conditions dignes d’apprentissage, en commençant par ceux qui ont dû fermer cet été."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-cb94fd8d674c-e1",
+          "ticketLine": "ecole",
+          "section": "vie",
+          "appliesTo": {
+            "field": "nbEnfants",
+            "op": "gte",
+            "value": 1
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "L'école de tes enfants pourrait être rénovée : 4 000 écoles primaires par an sont visées.",
+            "normal": "Rénovation visée de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par ceux fermés l'été dernier."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-39a551bca2a8",
+      "candidateId": "c-05",
+      "theme": "travail",
+      "title": "Négocier l'adaptation des conditions de travail aux chaleurs extrêmes",
+      "summary": {
+        "simple": "Syndicats et patronat discuteraient de l'adaptation du travail aux fortes chaleurs.",
+        "normal": "Ouverture dans les cent premiers jours de discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": {
+          "value": "negociation_sociale",
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 18,
+            "quote": "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+          }
+        },
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-75e1d90d9f38",
+      "candidateId": "c-05",
+      "theme": "securite",
+      "title": "Investir 1 milliard d'euros dans la sécurité civile dès juin 2027",
+      "summary": {
+        "simple": "La sécurité civile recevrait 1 milliard d'euros d'investissement dès juin 2027 face aux canicules et aux incendies.",
+        "normal": "Allocation d'1 milliard d'euros d'investissement à la sécurité civile dès juin 2027, pour mieux faire face aux risques de canicules et d'incendies."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-06-01",
+        "dateOrigin": "annoncee"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "source": {
+            "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+            "page": 18,
+            "quote": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile."
+          }
+        }
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-0109321c9e01",
+      "candidateId": "c-05",
+      "theme": "securite",
+      "title": "Créer un fonds d'indemnisation qui avance le paiement des dommages aux sinistrés",
+      "summary": {
+        "simple": "Un fonds dédié avancerait l'argent aux victimes de catastrophes climatiques.",
+        "normal": "Adaptation des conditions d'indemnisation des sinistrés par la création d'un fonds d'indemnisation dédié permettant d'avancer le paiement des dommages."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 18,
+          "quote": "Nous adapterons les conditions d’indemnisation des sinistrés en créant un fonds d’indemnisation dédié permettant d’avancer le paiement des dommages aux sinistrés."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-08-22",
+        "dateOrigin": "estimee",
+        "estimationRule": "Annoncée « dès les cent premiers jours » : cent jours après le début du mandat (14 mai 2027)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-3944e5dc782a",
+      "candidateId": "c-05",
+      "theme": "institutions",
+      "title": "Un État exemplaire : flottes publiques électriques et ministres en train",
+      "summary": {
+        "simple": "Les voitures de l'État passeraient à l'électrique et les ministres prendraient le train plutôt que l'avion.",
+        "normal": "État plus sobre : les flottes de véhicules des administrations de l'État passeraient à l'électrique, avec une commande publique privilégiant les véhicules fabriqués en France ou en Europe ; les ministres devraient privilégier le train plutôt que l'avion pour leurs déplacements professionnels."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 21,
+          "quote": "Mobilité du quotidien, chauffage, électricité, rénovation du bâti : nous gouvernerons un État plus sobre."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 21,
+          "quote": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 21,
+          "quote": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-63e69e7238dc",
+      "candidateId": "c-05",
+      "theme": "institutions",
+      "title": "Redonner aux collectivités les moyens de leur action, y compris en ingénierie",
+      "summary": {
+        "simple": "Les collectivités locales retrouveraient des moyens, notamment en ingénierie.",
+        "normal": "Dialogue engagé avec les collectivités locales, auxquelles l'État redonnerait les moyens de leur action, y compris en matière d'ingénierie ; montants non précisés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 21,
+          "quote": "Des collectivités locales, avec lesquelles nous engagerons le dialogue et auxquelles nous redonnerons les moyens de leur action, y compris en matière d’ingénierie."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-1869c70372e2",
+      "candidateId": "c-05",
+      "theme": "travail",
+      "title": "Renforcer le pouvoir des salariés dans les entreprises",
+      "summary": {
+        "simple": "Les salariés auraient plus de pouvoir dans leur entreprise pour accompagner la transition.",
+        "normal": "Renforcement du pouvoir des salariés dans les entreprises pour construire et accompagner les transformations nécessaires ; modalités non précisées."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+          "page": 21,
+          "quote": "Des salariés, en renforçant leur pouvoir dans les entreprises pour construire et accompagner les transformations nécessaires."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-0a47c6cb0cc0",
+      "candidateId": "c-05",
+      "theme": "travail",
+      "title": "Porter le SMIC à 1 700 € net par mois au 1er septembre 2027",
+      "summary": {
+        "simple": "Le SMIC passerait à 1 700 € net par mois à partir du 1er septembre 2027.",
+        "normal": "SMIC porté à 1 700 euros net par mois au 1er septembre 2027, en combinant une hausse du salaire brut et une baisse de la CSG."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Avec Raphaël Glucksmann, nous baisserons la CSG jusqu’à 4 000 euros par mois et porterons le SMIC à 1 700 € net par mois."
+        }
+      ],
+      "rationale": {
+        "documentId": "place-publique-2026-12-12-methodologie",
+        "page": 1,
+        "quote": "Nous voulons que le travail paie davantage."
+      },
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-09-01",
+        "dateOrigin": "annoncee"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "place-publique-2026-12-12-methodologie",
+            "page": 1,
+            "quote": "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG."
+          }
+        },
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "source": {
+            "documentId": "place-publique-2026-12-12-accueil",
+            "page": 1,
+            "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+          }
+        }
+      },
+      "effects": [
+        {
+          "id": "m-0a47c6cb0cc0-e1",
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "salarie_prive"
+          },
+          "computation": {
+            "kind": "estimation",
+            "formulaId": "smic_net_plancher",
+            "params": {
+              "smicNetMensuel": 1700
+            },
+            "hypothesis": {
+              "label": "Estimation : à temps plein, un salaire net inférieur à 1 700 € par mois passerait à 1 700 €, montant annoncé par le candidat ; un salaire déjà au-dessus ne change pas. Non calculé à temps partiel (heures non connues).",
+              "dataSourceId": "programme"
+            }
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "chiffre_ticket",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-78db3cbb0f57",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Instaurer une CSG progressive sur les salaires jusqu'à 4 000 € net par mois",
+      "summary": {
+        "simple": "La CSG baisserait sur les salaires jusqu'à 4 000 € net par mois, avec un taux qui dépend du salaire.",
+        "normal": "CSG progressive sur les salaires jusqu'à 4 000 euros net par mois avant impôt sur le revenu, à partir du 1er septembre 2027 ; les taux de ce barème ne sont pas publiés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Nous instaurerons une CSG progressive jusqu’à 4 000 € net par mois avant impôt sur le revenu, pour soutenir le pouvoir d’achat des salariés."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Avec Raphaël Glucksmann, nous baisserons la CSG jusqu’à 4 000 euros par mois et porterons le SMIC à 1 700 € net par mois."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-09-01",
+        "dateOrigin": "annoncee"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "source": {
+            "documentId": "place-publique-2026-12-12-accueil",
+            "page": 1,
+            "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+          }
+        }
+      },
+      "effects": [
+        {
+          "id": "m-78db3cbb0f57-e1",
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "salarie_prive"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Si tu gagnes moins de 4 000 € net par mois, la CSG prélevée sur ton salaire baisserait ; le candidat ne publie pas encore les taux, donc pas de calcul.",
+            "normal": "CSG progressive sur les salaires jusqu'à 4 000 € net par mois ; barème non publié, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-af542832ff5c",
+      "candidateId": "c-05",
+      "theme": "prestations",
+      "title": "Recalibrer la prime d'activité à coût global constant après la hausse du SMIC",
+      "summary": {
+        "simple": "La prime d'activité serait recalculée, sans changer son budget total.",
+        "normal": "Prime d'activité recalibrée avec un objectif de coût global constant, pour neutraliser les effets négatifs de la hausse du SMIC et de la baisse de CSG sur ce dispositif ; son montant continue de dépendre du salaire et des ressources."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Nous recalibrerons la prime d’activité avec un objectif de coût global constant, afin de neutraliser les effets négatifs de la mesure sur ce dispositif."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-methodologie",
+          "page": 1,
+          "quote": "Il ne s’agit pas d’une hausse uniforme de la prime : son montant dépend du salaire et des ressources."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-af542832ff5c-e1",
+          "ticketLine": "prime_activite",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "in",
+            "value": [
+              "salarie_prive",
+              "fonctionnaire",
+              "independant"
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Si tu touches la prime d'activité, son montant serait recalculé ; le nouveau barème n'est pas publié.",
+            "normal": "Prime d'activité recalibrée à coût global constant ; nouveau barème non publié, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-2b6f53e98756",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Augmenter la taxation des héritages supérieurs à 2 millions d'euros",
+      "summary": {
+        "simple": "Les héritages de plus de 2 millions d'euros seraient davantage taxés.",
+        "normal": "Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés, pour financer la hausse du SMIC et la baisse de CSG ; les nouveaux taux ne sont pas publiés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés."
+        },
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "La proposition sera financée par une taxation accrue des très gros patrimoines transmis."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-2b6f53e98756-e1",
+          "ticketLine": "succession",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "patrimoine",
+            "op": "eq",
+            "value": "plus_1m"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Un héritage de plus de 2 millions d'euros serait davantage taxé ; les nouveaux taux ne sont pas publiés.",
+            "normal": "Taxation accrue des héritages supérieurs à 2 millions d'euros (taux marginaux plus élevés) ; taux non publiés, donc pas de calcul."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f2abb4d8b10d",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Réformer le pacte Dutreil pour le rendre dégressif",
+      "summary": {
+        "simple": "Le pacte Dutreil serait réformé pour ne plus servir à l'optimisation fiscale, et son avantage deviendrait dégressif.",
+        "normal": "Réforme du pacte Dutreil pour mettre fin à son usage comme instrument d'optimisation fiscale et le rendre dégressif ; le barème n'est pas publié."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "Réforme du pacte Dutreil pour abolir son usage comme instrument d'optimisation fiscale et le rendre dégressif"
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-f7472543944f",
+      "candidateId": "c-05",
+      "theme": "fiscalite",
+      "title": "Imposer les plus-values latentes transmises par héritage",
+      "summary": {
+        "simple": "Les plus-values pas encore imposées au moment d'un décès seraient taxées lors de l'héritage.",
+        "normal": "Imposition des plus-values latentes transmises par héritage, aujourd'hui effacées au décès ; taux et seuils non publiés."
+      },
+      "sources": [
+        {
+          "documentId": "place-publique-2026-12-12-accueil",
+          "page": 1,
+          "quote": "Imposition des plus-values latentes transmises par héritage, aujourd'hui effacées au décès."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "loi_de_finances",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-12T10:03:48.980Z"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

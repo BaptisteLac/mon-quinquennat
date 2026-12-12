@@ -1,0 +1,173 @@
+{
+  "corpusId": "place-publique-2026-12-12",
+  "candidateId": "c-05",
+  "collectedAt": "2026-12-12T10:00:34.697Z",
+  "startUrls": [
+    "https://glucks2027.fr/revolution-ecologique/",
+    "https://monsalaire.glucks2027.fr/"
+  ],
+  "include": [
+    "https://glucks2027.fr/revolution-ecologique/",
+    "https://monsalaire.glucks2027.fr/"
+  ],
+  "rendered": true,
+  "documents": [
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Révolution écologique : les premiers 100 jours – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:00:40.176Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique.html",
+      "sha256": "d03ebe80c5f3fa7cd45f4fe021b502c05de1fca8eba0d2b2ded2493c876d4f6a",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique.json",
+      "textSha256": "55b05f9b694026751cfd5ef3badd27419a5189e7ea42ec917c5d738f527296a8",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-accueil",
+      "kind": "html",
+      "officialUrl": "https://monsalaire.glucks2027.fr/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Mon salaire avec Glucksmann — Simulateur",
+      "retrievedAt": "2026-12-12T10:00:44.796Z",
+      "file": "raw/place-publique-2026-12-12-accueil.html",
+      "sha256": "84c2817efe07f261769f2cefb998e27646228d685216a0c72b6d134975a7cbd1",
+      "textFile": "text/place-publique-2026-12-12-accueil.json",
+      "textSha256": "524dbd258ca6cf602e1ef52724c54ac7f76379e2b7d001c76004f2edc9a3e52f",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "kind": "pdf",
+      "officialUrl": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+      "contentType": "application/pdf",
+      "title": "",
+      "retrievedAt": "2026-12-12T10:00:46.859Z",
+      "file": "raw/place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027.pdf",
+      "sha256": "a54cc24b8819f2d8d41bbfa5d23e861e8cc7629801d805fe7632069ab096eae0",
+      "textFile": "text/place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027.json",
+      "textSha256": "c2f3c185037bd58f3c274dc7269231d990b19f9ca9f99a5dbff5d8d50bf11cde",
+      "pageCount": 24
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-edito",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/edito/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "100 jours pour engager la sortie des énergies fossiles, protéger le climat et le pouvoir d’achat – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:00:50.958Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-edito.html",
+      "sha256": "e3bee3a7857d0bc62830e43e19d4e924ff91005318dc42aac3792daa9328e968",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-edito.json",
+      "textSha256": "1d50bfdabfc08c745bb09aa9f833169900bb7528ce59aa11c41cfca812eaadcb",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-200-milliards",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "200 milliards d’euros sur cinq ans – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:00:55.014Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-200-milliards.html",
+      "sha256": "018b629e0fc65edd6c32f439f29e34e9275ef5dccd733f60620670c6b3eb3dc3",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-200-milliards.json",
+      "textSha256": "e44bb3dbf339fef57c0a4040ed77ead95b5fc5048861f1564dc588271850c12e",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-vie-chere",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Contre la vie chère, protéger et transformer – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:00:59.003Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-vie-chere.html",
+      "sha256": "34708b34e80f0243c493c829fa18b868158a708cc78720cf2f69529d1202c8df",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-vie-chere.json",
+      "textSha256": "7911cc93f6e9e025dc7e31406bff6957d7fced9ca8606a79ff1b3b07c0e78174",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-souverainete",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Sortir des fossiles pour retrouver notre souveraineté – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:01:03.008Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-souverainete.html",
+      "sha256": "2587ba406bc622edbea05a4b9f4035bd2a6098e577cda2cb5d689836e7aa7c12",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-souverainete.json",
+      "textSha256": "fc6bdec5a3e8c748c3df122b45570b9cbc835e6312fb7f3c2cb6c9526abc707f",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-adaptation",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/adaptation/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Adapter la France au nouveau régime climatique – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:01:06.972Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-adaptation.html",
+      "sha256": "6f846708e926641285ef9eb949fe3bbb1ae0c3f4cf65632183e8e5ee5c4d3d25",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-adaptation.json",
+      "textSha256": "7e4dc74a27aff6dff98e10674b07e1c5f11fe6b6f7263bcfdbab5e52fe898515",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-revolution-equitable",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/revolution-equitable/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Une révolution équitable, un État exemplaire – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:01:10.874Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-revolution-equitable.html",
+      "sha256": "53a4765069c3dee74c34a91bbb504e57d9b37923dcc8bb94b51ff099117ec79e",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-revolution-equitable.json",
+      "textSha256": "9056a9305ffd4d5050ed38098127ca49b41ee750dcbed85c93a47c8eb5f8ca51",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-revolution-ecologique-portraits",
+      "kind": "html",
+      "officialUrl": "https://glucks2027.fr/revolution-ecologique/portraits/",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Cinq portraits – Révolution écologique – Raphaël Glucksmann, candidat à l’élection présidentielle de 2027",
+      "retrievedAt": "2026-12-12T10:01:14.872Z",
+      "file": "raw/place-publique-2026-12-12-revolution-ecologique-portraits.html",
+      "sha256": "a4d1b593eaf00c559c5789a2d98b5ee15689ecb4bdf872865c0917259964a6da",
+      "textFile": "text/place-publique-2026-12-12-revolution-ecologique-portraits.json",
+      "textSha256": "ce5db588d107ff97e95e4412b13caca5ecd5a7441b8398e7c3e75a3abdd44583",
+      "pageCount": 1
+    },
+    {
+      "id": "place-publique-2026-12-12-methodologie",
+      "kind": "html",
+      "officialUrl": "https://monsalaire.glucks2027.fr/methodologie",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Méthodologie — Mon salaire avec Glucksmann",
+      "retrievedAt": "2026-12-12T10:01:18.883Z",
+      "file": "raw/place-publique-2026-12-12-methodologie.html",
+      "sha256": "e7f2764c3d6f3dc4bc8f2458598d6db2b0fb2828b1812106761c9b1d58dea519",
+      "textFile": "text/place-publique-2026-12-12-methodologie.json",
+      "textSha256": "8129e400bbc33b60d270db4652b5709f076002193a992270612408f0c1e8b9f9",
+      "pageCount": 1
+    }
+  ],
+  "excludedLinks": [
+    "https://glucks2027.fr/",
+    "https://glucks2027.fr/confidentialite/",
+    "https://glucks2027.fr/dons/",
+    "https://glucks2027.fr/dons/?montant=100",
+    "https://glucks2027.fr/dons/?montant=20",
+    "https://glucks2027.fr/dons/?montant=50",
+    "https://glucks2027.fr/meeting/",
+    "https://glucks2027.fr/mentions-legales/",
+    "https://glucks2027.fr/presse/",
+    "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf"
+  ],
+  "externalPdfs": [],
+  "skipped": []
+}

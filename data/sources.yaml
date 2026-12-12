@@ -109,11 +109,16 @@ candidates:
     # (PDF de 23 pages, présenté le 9 novembre 2026). L'ancienne source, raphaelglucksmann.eu
     # (corpus place-publique-2026-11), a des mentions légales « modèle de travail » sans éditeur :
     # elle n'est plus suivie. La version « accessible » du livret reprend le même texte : non collectée.
+    # Contrôle de couverture du 2026-12-12 : le simulateur officiel « Mon salaire avec Glucksmann »
+    # (monsalaire.glucks2027.fr, « © 2026 Campagne de Raphaël Glucksmann ») publie l'engagement SMIC
+    # à 1 700 € net et la CSG progressive, absents des pages suivies : ses deux pages sont collectées.
     programme:
       start:
         - "https://glucks2027.fr/revolution-ecologique/"
+        - "https://monsalaire.glucks2027.fr/"
       include:
         - "https://glucks2027.fr/revolution-ecologique/"
+        - "https://monsalaire.glucks2027.fr/"
       exclude:
         - "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible"
       render: true
@@ -151,15 +156,15 @@ candidates:
     programme:
       start:
         - "https://attalpresident.fr/programme"
+      # Site restructuré le 11 décembre 2026 : les six pages de chantier sont remplacées par quatre
+      # priorités (urgences, France puissante, vies meilleures, autre présidence) et leurs chapitres.
+      # Les pages « thématiques » et « par public » listent les mêmes mesures : non collectées.
       include:
         - "https://attalpresident.fr/programme/mesures/"
-        - "https://attalpresident.fr/programme/education"
-        - "https://attalpresident.fr/programme/travail-salaires"
-        - "https://attalpresident.fr/programme/frontieres"
-        - "https://attalpresident.fr/programme/intelligence-artificielle"
-        - "https://attalpresident.fr/programme/dette-de-letat"
-        - "https://attalpresident.fr/programme/dette-ecologique"
-        - "https://attalpresident.fr/programme/thematiques/"
+        - "https://attalpresident.fr/programme/urgences"
+        - "https://attalpresident.fr/programme/france-puissante"
+        - "https://attalpresident.fr/programme/vies-meilleures"
+        - "https://attalpresident.fr/programme/autre-presidence"
       render: true
       watch: weekly
       volatile:

@@ -1,0 +1,166 @@
+{
+  "corpus": "place-publique-2026-12-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-12) ; les 33 fiches reportées de place-publique-2026-12 ont le même texte (seuls les numéros de page du corpus changent) : verdicts du 10 décembre transposés, y compris les deux écarts dont le résumé a été corrigé depuis ; les 6 fiches nouvelles relues contre leurs citations ; même modèle que l'extraction",
+  "date": "2026-12-12",
+  "consigne": "Sens : la fiche (titre, résumés, phrases d'effet) dit ce que dit la citation, sans ajout, omission qui change le sens, ni engagement plus fort ou plus faible. Paramètres : taux, montants, durées, seuils et date d'effet conformes au programme ; « sans_parametre » si la fiche n'en porte aucun.",
+  "verdicts": {
+    "m-61aabe3f900f": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-3b17b3e7c663": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-3d3e9fd85023": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-b4f90a7cd3a7": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-b573252f5d58": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-ba0c9c54f2dc": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-e6e85b257251": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-cdc201cb33a8": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-b35e63c67c6f": {
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « La France proposerait à ses partenaires un grand emprunt » est plus faible que « nous lancerons avec nos partenaires européens un grand emprunt ». Verdict du 10 décembre conservé : le bilan mesure l'extraction ; le résumé a été corrigé depuis."
+    },
+    "m-d7ea698ed76a": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-ee84f7262f81": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-a45559731c6f": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-22ed2623c675": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-2ce3e9512081": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-1b897ec3ad31": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-7ef9570feab7": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-797c69c20f8d": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f79da04bff15": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-c3fc26470caf": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f34814915c9c": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-2d18563da7ad": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-1a45b788c604": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-b4c4397467e4": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f5d7115c639a": {
+      "sens": "incorrect",
+      "parametres": "sans_parametre",
+      "note": "Résumé simple : « la France sortirait du libre-échange » est plus fort que « en sortant des logiques de libre-échange ». Verdict du 10 décembre conservé : le bilan mesure l'extraction ; le résumé a été corrigé depuis."
+    },
+    "m-a8f80037a54e": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f1a2f1283e59": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-cb94fd8d674c": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-39a551bca2a8": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-75e1d90d9f38": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-0109321c9e01": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-3944e5dc782a": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-63e69e7238dc": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-1869c70372e2": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-0a47c6cb0cc0": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-78db3cbb0f57": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-af542832ff5c": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-2b6f53e98756": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-f2abb4d8b10d": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-f7472543944f": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    }
+  }
+}

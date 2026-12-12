@@ -1,0 +1,256 @@
+{
+  "measures": [
+    {
+      "theme": "travail",
+      "title": "Porter le SMIC à 1 700 € net par mois au 1er septembre 2027",
+      "summary": {
+        "simple": "Le SMIC passerait à 1 700 € net par mois à partir du 1er septembre 2027.",
+        "normal": "SMIC porté à 1 700 euros net par mois au 1er septembre 2027, en combinant une hausse du salaire brut et une baisse de la CSG."
+      },
+      "sources": [
+        {
+          "page": 34,
+          "quote": "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG."
+        },
+        {
+          "page": 2,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        },
+        {
+          "page": 34,
+          "quote": "Avec Raphaël Glucksmann, nous baisserons la CSG jusqu’à 4 000 euros par mois et porterons le SMIC à 1 700 € net par mois."
+        }
+      ],
+      "rationale": {
+        "page": 34,
+        "quote": "Nous voulons que le travail paie davantage."
+      },
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-09-01",
+        "dateOrigin": "annoncee",
+        "estimationRule": null
+      },
+      "effects": [
+        {
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "salarie_prive"
+          },
+          "computation": {
+            "kind": "estimation",
+            "formulaId": "smic_net_plancher",
+            "params": [
+              {
+                "name": "smicNetMensuel",
+                "value": 1700
+              }
+            ],
+            "hypothesisLabel": "Estimation : à temps plein, un salaire net inférieur à 1 700 € par mois passerait à 1 700 €, montant annoncé par le candidat ; un salaire déjà au-dessus ne change pas. Non calculé à temps partiel (heures non connues).",
+            "hypothesisSourceId": "programme"
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "page": 34,
+          "quote": "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG."
+        },
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "page": 2,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        }
+      }
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Instaurer une CSG progressive sur les salaires jusqu'à 4 000 € net par mois",
+      "summary": {
+        "simple": "La CSG baisserait sur les salaires jusqu'à 4 000 € net par mois, avec un taux qui dépend du salaire.",
+        "normal": "CSG progressive sur les salaires jusqu'à 4 000 euros net par mois avant impôt sur le revenu, à partir du 1er septembre 2027 ; les taux de ce barème ne sont pas publiés."
+      },
+      "sources": [
+        {
+          "page": 34,
+          "quote": "Nous instaurerons une CSG progressive jusqu’à 4 000 € net par mois avant impôt sur le revenu, pour soutenir le pouvoir d’achat des salariés."
+        },
+        {
+          "page": 34,
+          "quote": "Avec Raphaël Glucksmann, nous baisserons la CSG jusqu’à 4 000 euros par mois et porterons le SMIC à 1 700 € net par mois."
+        },
+        {
+          "page": 2,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2027-09-01",
+        "dateOrigin": "annoncee",
+        "estimationRule": null
+      },
+      "effects": [
+        {
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "salarie_prive"
+          },
+          "sentence": {
+            "simple": "Si tu gagnes moins de 4 000 € net par mois, la CSG prélevée sur ton salaire baisserait ; le candidat ne publie pas encore les taux, donc pas de calcul.",
+            "normal": "CSG progressive sur les salaires jusqu'à 4 000 € net par mois ; barème non publié, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "immediat",
+          "year": 2027,
+          "page": 2,
+          "quote": "Hausse du SMIC et baisse de la CSG dès le 1er septembre 2027 avec Raphaël Glucksmann : estimez votre gain de revenu disponible par mois, impôt sur le revenu et prime d’activité compris, jusqu’à 4 000 € net."
+        }
+      }
+    },
+    {
+      "theme": "prestations",
+      "title": "Recalibrer la prime d'activité à coût global constant après la hausse du SMIC",
+      "summary": {
+        "simple": "La prime d'activité serait recalculée, sans changer son budget total.",
+        "normal": "Prime d'activité recalibrée avec un objectif de coût global constant, pour neutraliser les effets négatifs de la hausse du SMIC et de la baisse de CSG sur ce dispositif ; son montant continue de dépendre du salaire et des ressources."
+      },
+      "sources": [
+        {
+          "page": 34,
+          "quote": "Nous recalibrerons la prime d’activité avec un objectif de coût global constant, afin de neutraliser les effets négatifs de la mesure sur ce dispositif."
+        },
+        {
+          "page": 34,
+          "quote": "Il ne s’agit pas d’une hausse uniforme de la prime : son montant dépend du salaire et des ressources."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu",
+      "effects": [
+        {
+          "ticketLine": "prime_activite",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "in",
+            "value": [
+              "salarie_prive",
+              "fonctionnaire",
+              "independant"
+            ]
+          },
+          "sentence": {
+            "simple": "Si tu touches la prime d'activité, son montant serait recalculé ; le nouveau barème n'est pas publié.",
+            "normal": "Prime d'activité recalibrée à coût global constant ; nouveau barème non publié, donc pas de calcul pour ton foyer."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Augmenter la taxation des héritages supérieurs à 2 millions d'euros",
+      "summary": {
+        "simple": "Les héritages de plus de 2 millions d'euros seraient davantage taxés.",
+        "normal": "Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés, pour financer la hausse du SMIC et la baisse de CSG ; les nouveaux taux ne sont pas publiés."
+      },
+      "sources": [
+        {
+          "page": 2,
+          "quote": "Hausse de la taxation des héritages supérieurs à 2 millions d'euros, notamment par des taux marginaux plus élevés."
+        },
+        {
+          "page": 2,
+          "quote": "La proposition sera financée par une taxation accrue des très gros patrimoines transmis."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "loi_de_finances",
+      "effects": [
+        {
+          "ticketLine": "succession",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "patrimoine",
+            "op": "eq",
+            "value": "plus_1m"
+          },
+          "sentence": {
+            "simple": "Un héritage de plus de 2 millions d'euros serait davantage taxé ; les nouveaux taux ne sont pas publiés.",
+            "normal": "Taxation accrue des héritages supérieurs à 2 millions d'euros (taux marginaux plus élevés) ; taux non publiés, donc pas de calcul."
+          }
+        }
+      ],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Réformer le pacte Dutreil pour le rendre dégressif",
+      "summary": {
+        "simple": "Le pacte Dutreil serait réformé pour ne plus servir à l'optimisation fiscale, et son avantage deviendrait dégressif.",
+        "normal": "Réforme du pacte Dutreil pour mettre fin à son usage comme instrument d'optimisation fiscale et le rendre dégressif ; le barème n'est pas publié."
+      },
+      "sources": [
+        {
+          "page": 2,
+          "quote": "Réforme du pacte Dutreil pour abolir son usage comme instrument d'optimisation fiscale et le rendre dégressif"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi_de_finances",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    },
+    {
+      "theme": "fiscalite",
+      "title": "Imposer les plus-values latentes transmises par héritage",
+      "summary": {
+        "simple": "Les plus-values pas encore imposées au moment d'un décès seraient taxées lors de l'héritage.",
+        "normal": "Imposition des plus-values latentes transmises par héritage, aujourd'hui effacées au décès ; taux et seuils non publiés."
+      },
+      "sources": [
+        {
+          "page": 2,
+          "quote": "Imposition des plus-values latentes transmises par héritage, aujourd'hui effacées au décès."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi_de_finances",
+      "effects": [],
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    }
+  ]
+}
