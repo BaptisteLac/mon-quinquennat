@@ -203,6 +203,7 @@ candidates:
         - "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite"
         - "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis"
         - "https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes"
-      render: true
+      # Pages servies complètes sans JavaScript ; avec Chromium, la page ne se stabilise jamais (« networkidle »).
+      render: false
       watch: weekly
       volatile: []
