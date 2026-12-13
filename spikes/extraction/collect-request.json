@@ -1,15 +1,29 @@
 {
-  "corpus": "france-humaniste-2026-12",
-  "candidate": "c-07",
+  "corpus": "pcf-2026-12",
+  "candidate": "c-08",
   "start": [
-    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+    "https://www.fabienroussel2027.fr/pages/3y5HsW7NY2yUhNpYEyb1xa/indexation-des-salaires-et-des-retraites-sur-l-inflation",
+    "https://www.fabienroussel2027.fr/pages/JgoLaLrCL6n086RbfUetD/nationalisation-de-totalenergies",
+    "https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant",
+    "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+    "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+    "https://www.fabienroussel2027.fr/pages/2pJe9u20jEyCrikWgeCwF9/abrogation-de-parcoursup-et-monmaster",
+    "https://www.fabienroussel2027.fr/pages/5IjXcQscIoaGp08b3hJgRF/creation-de-300-000-places-dans-l-enseignement-superieur",
+    "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+    "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+    "https://www.fabienroussel2027.fr/pages/4d34JHC5hVtVk7qm5rShwk/doublement-de-la-production-industrielle",
+    "https://www.fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics",
+    "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+    "https://www.fabienroussel2027.fr/pages/5QZdgWF4QsPVbUoUlYAAls/production-d-un-million-de-vehicules-electriques-en-france-accessibles-a-100-euros-par-mois",
+    "https://www.fabienroussel2027.fr/pages/4GXIWJ1tKQath0yOFZVBtj/recrutement-de-100-000-personnels-de-sante",
+    "https://www.fabienroussel2027.fr/pages/1zNkJbvz1Oj3QOxqkUzTkJ/recrutement-de-90-000-enseignantes-et-enseignants",
+    "https://www.fabienroussel2027.fr/pages/3JOQPnRQWyoq8pfnsMmX1h/remboursement-des-soins-a-100",
+    "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans",
+    "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite",
+    "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+    "https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes"
   ],
-  "include": [
-    "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
-  ],
-  "exclude": [
-    "https://lafrancehumaniste.fr/statuts.pdf",
-    "https://lafrancehumaniste.fr/reglement-interieur.pdf"
-  ],
+  "include": [],
   "render": true
 }
