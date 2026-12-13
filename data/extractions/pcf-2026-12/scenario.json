@@ -1,0 +1,126 @@
+{
+ "promptVersion": "extract-v2",
+ "measures": {
+  "7ff5c3ce6d4f": {
+   "legalRoute": null,
+   "indexation": {
+    "value": "indexe_prix",
+    "page": 2,
+    "quote": "Indexation des salaires et des retraites sur l'inflation"
+   },
+   "phasing": null
+  },
+  "e3d17634c566": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "50de23a334ac": {
+   "legalRoute": null,
+   "indexation": {
+    "value": "montant_en_euros",
+    "page": 4,
+    "quote": "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre."
+   },
+   "phasing": null
+  },
+  "4c2be06bdb9a": {
+   "legalRoute": null,
+   "indexation": {
+    "value": "montant_en_euros",
+    "page": 5,
+    "quote": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois."
+   },
+   "phasing": null
+  },
+  "1da420b82c97": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "86d01d732c5b": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "fe7ea880e5d7": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "9f05e9a869c5": {
+   "legalRoute": null,
+   "indexation": {
+    "value": "taux",
+    "page": 9,
+    "quote": "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie."
+   },
+   "phasing": null
+  },
+  "e07b846861ea": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": {
+    "value": "echeance",
+    "year": 2050,
+    "page": 10,
+    "quote": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire."
+   }
+  },
+  "bca9c38b067b": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "55c1cd2d0250": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "9d122be262a1": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "6cea5745afc1": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "a9491b35db6e": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "3809db46361d": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "79e1c193d349": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "c5a80188898e": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "fbdcc6d5ca89": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "e7e36bde8fdd": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  },
+  "fb4f239d5b81": {
+   "legalRoute": null,
+   "indexation": null,
+   "phasing": null
+  }
+ }
+}

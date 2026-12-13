@@ -1,0 +1,89 @@
+{
+  "corpus": "pcf-2026-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-13), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction",
+  "date": "2026-12-13",
+  "consigne": "Sens : la fiche (titre, résumés, phrases d'effet) dit ce que dit la citation, sans ajout, omission qui change le sens, ni engagement plus fort ou plus faible. Paramètres : taux, montants, durées, seuils et date d'effet conformes au programme ; « sans_parametre » si la fiche n'en porte aucun.",
+  "verdicts": {
+    "m-7ff5c3ce6d4f": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-e3d17634c566": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-50de23a334ac": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-4c2be06bdb9a": {
+      "sens": "correct",
+      "parametres": "justes",
+      "note": "Montant brut seul publié : la fiche ne calcule aucun gain net, conformément à la citation."
+    },
+    "m-1da420b82c97": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-86d01d732c5b": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-fe7ea880e5d7": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-9f05e9a869c5": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-e07b846861ea": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-bca9c38b067b": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-55c1cd2d0250": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-9d122be262a1": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-6cea5745afc1": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-a9491b35db6e": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-3809db46361d": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-79e1c193d349": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-c5a80188898e": {
+      "sens": "correct",
+      "parametres": "justes"
+    },
+    "m-fbdcc6d5ca89": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-e7e36bde8fdd": {
+      "sens": "correct",
+      "parametres": "sans_parametre"
+    },
+    "m-fb4f239d5b81": {
+      "sens": "correct",
+      "parametres": "justes"
+    }
+  }
+}
