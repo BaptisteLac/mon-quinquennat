@@ -1,0 +1,777 @@
+{
+  "measures": [
+    {
+      "theme": "justice",
+      "title": "Faire payer les casseurs et faire réparer les mineurs par des travaux d'intérêt général",
+      "summary": {
+        "simple": "Les auteurs de dégradations paieraient ce qu'ils ont détruit ; les mineurs répareraient par des travaux d'intérêt général.",
+        "normal": "Réponse systématique aux dégradations : les casseurs paient directement ce qu'ils ont détruit ; pour les mineurs, travaux d'intérêt général exécutés dans les 3 mois et sanctions éducatives ; les parents assument les dégradations commises par leurs enfants."
+      },
+      "sources": [
+        {
+          "page": 95,
+          "quote": "Punir systématiquement les dégradations, même réalisées par des mineurs"
+        },
+        {
+          "page": 95,
+          "quote": "Une réponse systématique aux dégradations : faire payer les casseurs et faire réparer les mineurs par des travaux d'intérêt général."
+        },
+        {
+          "page": 95,
+          "quote": "Pour les mineurs, il veut développer les travaux d'intérêt général et les sanctions éducatives : réparer ce qui a été arraché, nettoyer ce qui a été souillé, rendre au quartier ce qui lui a été pris. En cas d'incivilité ou de délit, les travaux d'intérêt général seront exécutés dans les 3 mois, contre 16 mois en moyenne aujourd'hui. Les parents doivent être responsabilisés et assumer les dégradations commises par leurs enfants."
+        },
+        {
+          "page": 95,
+          "quote": "les casseurs doivent payer directement ce qu'ils ont détruit et chacun assumer sa part de responsabilité, y compris financière."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Ouvrir la comparution immédiate aux mineurs",
+      "summary": {
+        "simple": "Les mineurs pourraient être jugés en comparution immédiate, comme les adultes.",
+        "normal": "Comparution immédiate possible pour les mineurs, en menant à son terme la loi sur la justice des mineurs interrompue par la dissolution de 2024 ; évolution de la Constitution si nécessaire."
+      },
+      "sources": [
+        {
+          "page": 96,
+          "quote": "Instaurer la comparution immédiate pour les mineurs"
+        },
+        {
+          "page": 96,
+          "quote": "Ouvrir la comparution immédiate aux mineurs, pour que la sanction suive l'acte."
+        },
+        {
+          "page": 96,
+          "quote": "Gabriel Attal veut que la comparution immédiate soit possible pour les mineurs, en menant à son terme la loi sur la justice des mineurs interrompue par la dissolution de 2024."
+        },
+        {
+          "page": 96,
+          "quote": "Gabriel Attal est prêt à faire évoluer la Constitution si nécessaire"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Déployer l'intelligence artificielle dans tout le traitement judiciaire",
+      "summary": {
+        "simple": "L'intelligence artificielle aiderait la justice à traiter les dossiers plus vite.",
+        "normal": "IA à tous les étages du traitement judiciaire : automatisation des tâches administratives, étude des dossiers accélérée, assistance à l'analyse des éléments à charge et à décharge ; outils des greffiers et magistrats modernisés."
+      },
+      "sources": [
+        {
+          "page": 97,
+          "quote": "Accélérer les délais de jugement grâce à l’IA"
+        },
+        {
+          "page": 97,
+          "quote": "L'intelligence artificielle à tous les étages du traitement judiciaire, pour rendre aux magistrats le temps de juger."
+        },
+        {
+          "page": 97,
+          "quote": "Elle doit automatiser les tâches administratives, accélérer l'étude des dossiers et assister l'analyse des éléments à charge et à décharge. Les outils de travail quotidiens des greffiers et des magistrats doivent aussi être modernisés."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "justice",
+      "title": "Rendre imprescriptibles les crimes sexuels commis sur des mineurs",
+      "summary": {
+        "simple": "Une victime de crime sexuel commis dans l'enfance pourrait porter plainte à tout âge.",
+        "normal": "Imprescriptibilité totale des crimes sexuels commis sur des mineurs."
+      },
+      "sources": [
+        {
+          "page": 98,
+          "quote": "Rendre imprescriptibles les crimes sexuels sur mineurs"
+        },
+        {
+          "page": 98,
+          "quote": "Rendre imprescriptibles les crimes sexuels commis sur des mineurs, pour que le temps ne protège plus les agresseurs."
+        },
+        {
+          "page": 98,
+          "quote": "Gabriel Attal veut rendre imprescriptibles les crimes sexuels commis sur les mineurs. L'imprescriptibilité est totale et vaut pour tous les crimes commis contre des enfants."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Interconnecter les fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale",
+      "summary": {
+        "simple": "Les fichiers de la police, de la justice et de l'Éducation nationale seraient reliés entre eux.",
+        "normal": "Interconnexion complète des fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale."
+      },
+      "sources": [
+        {
+          "page": 99,
+          "quote": "Interconnecter les fichiers police, justice et Éducation"
+        },
+        {
+          "page": 99,
+          "quote": "Interconnecter les fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale, pour qu'un signalement ne se perde plus entre deux administrations."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "justice",
+      "title": "Créer un parquet national de lutte contre la pédocriminalité",
+      "summary": {
+        "simple": "Un parquet national spécialisé traiterait les crimes pédocriminels les plus graves.",
+        "normal": "Parquet national de lutte contre la pédocriminalité, sur le modèle du Parquet national antiterroriste, centralisant les procédures les plus graves et complexes."
+      },
+      "sources": [
+        {
+          "page": 100,
+          "quote": "Créer un parquet national dédié à la lutte contre la pédocriminalité"
+        },
+        {
+          "page": 100,
+          "quote": "Un parquet national spécialisé dans les crimes pédocriminels, sur le modèle du parquet antiterroriste."
+        },
+        {
+          "page": 100,
+          "quote": "Gabriel Attal veut créer un parquet national de lutte contre la pédocriminalité, sur le modèle du Parquet national antiterroriste. Il centralisera les procédures les plus graves et les plus complexes"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Punir les viols sur mineurs comme les meurtres et instaurer la perpétuité réelle pour les prédateurs en série",
+      "summary": {
+        "simple": "Les viols sur mineurs seraient punis comme les meurtres, et les prédateurs sexuels en série condamnés à la perpétuité réelle.",
+        "normal": "Viols sur mineurs punis comme les meurtres, jusqu'à la perpétuité ; perpétuité réelle sans aménagement pour les auteurs de viols en série et les prédateurs sexuels les plus dangereux ; peines encourues alourdies pour les viols en série ; circulaire demandant de toujours requérir la prison ferme pour la pédocriminalité en série."
+      },
+      "sources": [
+        {
+          "page": 101,
+          "quote": "Punir les viols sur mineurs comme les meurtres et instaurer la perpétuité réelle pour les prédateurs en série"
+        },
+        {
+          "page": 101,
+          "quote": "Les viols sur mineurs punis comme les meurtres, jusqu'à la perpétuité, et la perpétuité réelle, sans aménagement possible, pour les auteurs de viols en série et les prédateurs sexuels les plus dangereux."
+        },
+        {
+          "page": 101,
+          "quote": "Les peines encourues pour les viols en série doivent être alourdies et une circulaire pénale doit demander aux procureurs de toujours requérir la prison ferme pour les actes de pédocriminalité en série, partout en France."
+        },
+        {
+          "page": 101,
+          "quote": "Gabriel Attal veut que les viols sur mineurs soient punis comme les meurtres, jusqu'à la perpétuité."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Réaliser un premier acte d'enquête sous 48 heures pour toute plainte pour viol ou agression sexuelle sur mineur",
+      "summary": {
+        "simple": "Toute plainte pour viol ou agression sexuelle sur un mineur donnerait lieu à un premier acte d'enquête dans les 48 heures.",
+        "normal": "Pour toute plainte pour viol ou agression sexuelle sur mineur, premier acte d'enquête dans les 48 heures après le dépôt, sans file d'attente ; victimes accompagnées et informées dès le premier signalement."
+      },
+      "sources": [
+        {
+          "page": 102,
+          "quote": "Garantir un premier acte d'enquête sous quarante-huit heures pour toute plainte pour viol ou agression sexuelle sur mineur"
+        },
+        {
+          "page": 102,
+          "quote": "Gabriel Attal veut imposer le traitement immédiat des plaintes pour viol ou agression sexuelle sur mineur : un premier acte d'enquête est réalisé dans les 48 heures après le dépôt de toute plainte, sans file d'attente."
+        },
+        {
+          "page": 102,
+          "quote": "Dès le premier signalement, les victimes doivent être accompagnées, protégées et informées de ce qui a été fait de leur parole."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "justice",
+      "title": "Boucler en trois mois les enquêtes pour viol ou agression sexuelle sur mineur",
+      "summary": {
+        "simple": "Les enquêtes pour viol ou agression sexuelle sur un mineur seraient bouclées en trois mois.",
+        "normal": "Pour toute plainte pour viol ou agression sexuelle sur mineur, enquête bouclée en trois mois, avec des délais limites aux enquêtes et aux premiers actes judiciaires, à chaque maillon de la chaîne pénale."
+      },
+      "sources": [
+        {
+          "page": 103,
+          "quote": "Boucler en trois mois les enquêtes pour viol ou agression sexuelle sur mineur"
+        },
+        {
+          "page": 103,
+          "quote": "Une enquête bouclée en trois mois pour les viols et agressions sexuelles sur mineurs, avec des délais imposés à chaque étape."
+        },
+        {
+          "page": 103,
+          "quote": "Des délais limites doivent s'appliquer aux enquêtes et aux premiers actes judiciaires, à chaque maillon de la chaîne pénale."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Créer un service de renseignement dédié aux réseaux pédocriminels, adossé à l'Office mineurs",
+      "summary": {
+        "simple": "Un service de renseignement chercherait à repérer les réseaux pédocriminels avant qu'ils passent à l'acte.",
+        "normal": "Service de renseignement spécialisé adossé à l'Office mineurs (OFMIN) : identifier les prédateurs, surveiller les réseaux, prévenir les passages à l'acte."
+      },
+      "sources": [
+        {
+          "page": 104,
+          "quote": "Créer un service de renseignement dédié pour détecter les réseaux pédocriminels"
+        },
+        {
+          "page": 104,
+          "quote": "Un service de renseignement spécialisé, adossé à l'Office mineurs, pour détecter les réseaux pédocriminels avant le passage à l'acte."
+        },
+        {
+          "page": 104,
+          "quote": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN). Sa mission : identifier les prédateurs, surveiller les réseaux criminels et prévenir les passages à l'acte."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "justice",
+      "title": "Recruter 3 000 magistrats et greffiers supplémentaires",
+      "summary": {
+        "simple": "La justice recruterait 3 000 magistrats et greffiers de plus pour juger plus vite.",
+        "normal": "3 000 magistrats et greffiers supplémentaires, affectés d'abord aux plaintes en attente, aux procédures impliquant des mineurs et aux juridictions les plus chargées."
+      },
+      "sources": [
+        {
+          "page": 105,
+          "quote": "Recruter 3 000 magistrats et greffiers pour raccourcir les délais de jugement"
+        },
+        {
+          "page": 105,
+          "quote": "3 000 magistrats et greffiers supplémentaires pour raccourcir les délais de jugement."
+        },
+        {
+          "page": 105,
+          "quote": "Gabriel Attal veut recruter 3 000 magistrats et greffiers supplémentaires."
+        },
+        {
+          "page": 105,
+          "quote": "doivent aller d'abord là où le manque est le plus criant : les plaintes qui attendent, les procédures impliquant des mineurs, les juridictions les plus chargées."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi_de_finances"
+    },
+    {
+      "theme": "justice",
+      "title": "Dématérialiser entièrement les procédures dans toutes les juridictions",
+      "summary": {
+        "simple": "Les tribunaux passeraient au zéro papier.",
+        "normal": "Objectif zéro papier dans l'ensemble des juridictions et remplacement des systèmes d'antécédents obsolètes."
+      },
+      "sources": [
+        {
+          "page": 106,
+          "quote": "Franchir le cap du 0 papier dans les juridictions"
+        },
+        {
+          "page": 106,
+          "quote": "La dématérialisation complète des procédures dans toutes les juridictions, aujourd'hui ralenties par la circulation physique des dossiers."
+        },
+        {
+          "page": 106,
+          "quote": "Gabriel Attal fixe un objectif simple : le zéro papier dans l'ensemble des juridictions. Les dossiers doivent circuler entre les services sans attendre un transport et les systèmes d'antécédents obsolètes doivent être remplacés."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "justice",
+      "title": "Construire prisons et centres de rétention par une loi d'urgence sur le modèle de Notre-Dame",
+      "summary": {
+        "simple": "Une loi d'urgence accélérerait la construction de prisons et de centres de rétention.",
+        "normal": "Loi d'urgence pour construire des prisons et des centres de rétention ; pour les prisons, loi d'exception inspirée de celle de Notre-Dame (délais contraints, procédures allégées), établissements classés en opération d'intérêt national, incitations renforcées pour les communes d'accueil ; nombre de places non précisé."
+      },
+      "sources": [
+        {
+          "page": 107,
+          "quote": "Construire prisons et centres de rétention par une loi d'urgence"
+        },
+        {
+          "page": 107,
+          "quote": "Voter une loi d'urgence pour construire des prisons et des centres de rétention et, pour les prisons, en finir avec les blocages qui retardent les chantiers de dix ans."
+        },
+        {
+          "page": 107,
+          "quote": "Gabriel Attal veut faire voter une loi d'urgence pour construire des prisons et des centres de rétention. Pour les nouvelles places de prison, il s'agit d'une loi d'exception, inspirée de celle qui a permis de reconstruire Notre-Dame : délais contraints, procédures allégées, calendrier tenu. Ces établissements seront classés en opération d'intérêt national et l'État pourra lever certains blocages locaux."
+        },
+        {
+          "page": 107,
+          "quote": "Elles bénéficieront d'incitations renforcées, contrepartie assumée d'un effort collectif."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Réécrire entièrement le Code de procédure pénale",
+      "summary": {
+        "simple": "Le Code de procédure pénale serait entièrement réécrit pour simplifier les procédures.",
+        "normal": "Réécriture complète du Code de procédure pénale pour simplifier les procédures et réduire les délais."
+      },
+      "sources": [
+        {
+          "page": 108,
+          "quote": "Réécrire le Code de procédure pénale"
+        },
+        {
+          "page": 108,
+          "quote": "Une réécriture complète du Code de procédure pénale, devenu illisible au point qu'il provoque lui-même des annulations de procédure."
+        },
+        {
+          "page": 108,
+          "quote": "Gabriel Attal veut réécrire entièrement le Code de procédure pénale, avec un double objectif : simplifier les procédures et réduire les délais."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Mettre fin au caractère automatique de l'excuse de minorité",
+      "summary": {
+        "simple": "L'atténuation de peine accordée aux mineurs ne serait plus automatique.",
+        "normal": "L'excuse de minorité, qui atténue la peine encourue par un mineur, ne s'applique plus automatiquement, en menant à terme les réformes interrompues par la dissolution de 2024."
+      },
+      "sources": [
+        {
+          "page": 109,
+          "quote": "L'excuse de minorité ne sera plus automatique"
+        },
+        {
+          "page": 109,
+          "quote": "Mettre fin au caractère automatique de l'excuse de minorité, qui atténue la peine encourue par un mineur."
+        },
+        {
+          "page": 109,
+          "quote": "Gabriel Attal veut que l'excuse de minorité ne soit plus automatique."
+        },
+        {
+          "page": 109,
+          "quote": "Il veut mener à leur terme les réformes interrompues par la dissolution de 2024."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Rendre les deux parents responsables des actes de leurs enfants mineurs",
+      "summary": {
+        "simple": "Les deux parents seraient responsables des actes de leurs enfants mineurs, dégradations comprises.",
+        "normal": "Responsabilité des deux parents pour les actes commis par leurs enfants mineurs, dégradations comprises, avec une évolution du cadre constitutionnel pour appliquer les dispositions censurées."
+      },
+      "sources": [
+        {
+          "page": 110,
+          "quote": "Engager la responsabilité des deux parents pour les actes commis par leurs enfants mineurs"
+        },
+        {
+          "page": 110,
+          "quote": "Tenir les deux parents responsables des actes commis par leurs enfants mineurs, dégradations comprises."
+        },
+        {
+          "page": 110,
+          "quote": "Le Conseil constitutionnel a censuré une partie de ces dispositions : Gabriel Attal veut faire évoluer le cadre constitutionnel pour qu'elles s'appliquent."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "revision_constitutionnelle"
+    },
+    {
+      "theme": "justice",
+      "title": "Supprimer les remises de peine et les aménagements de peine des multirécidivistes",
+      "summary": {
+        "simple": "Les remises de peine seraient supprimées, ainsi que les aménagements de peine pour les multirécidivistes.",
+        "normal": "Suppression des remises de peine, ainsi que des aménagements de peine pour les multirécidivistes, à commencer par la libération sous contrainte."
+      },
+      "sources": [
+        {
+          "page": 111,
+          "quote": "Supprimer les remises de peine et les aménagements des multirécidivistes"
+        },
+        {
+          "page": 111,
+          "quote": "Supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes, pour que la peine prononcée soit la peine exécutée."
+        },
+        {
+          "page": 111,
+          "quote": "Gabriel Attal veut supprimer les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes, à commencer par la libération sous contrainte"
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Supprimer le juge de l'application des peines",
+      "summary": {
+        "simple": "Le juge de l'application des peines serait supprimé : la décision du tribunal serait celle appliquée.",
+        "normal": "Suppression du juge de l'application des peines ; la décision de la juridiction de jugement devient la décision appliquée ; les 450 postes de magistrat libérés sont affectés aux plaintes, aux procédures impliquant des mineurs et aux juridictions engorgées."
+      },
+      "sources": [
+        {
+          "page": 112,
+          "quote": "Supprimer le juge de l'application des peines"
+        },
+        {
+          "page": 112,
+          "quote": "Supprimer le juge de l'application des peines pour libérer 450 postes de magistrat et les affecter là où la justice manque."
+        },
+        {
+          "page": 112,
+          "quote": "Gabriel Attal veut supprimer le juge de l'application des peines. La décision rendue par la juridiction de jugement deviendra la décision appliquée."
+        },
+        {
+          "page": 112,
+          "quote": "Les magistrats aujourd'hui mobilisés pour rejuger des affaires déjà jugées seront affectés là où la justice manque : le traitement des plaintes, les procédures impliquant des mineurs, les juridictions engorgées."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Ouvrir le Conseil supérieur de la magistrature aux associations de victimes",
+      "summary": {
+        "simple": "Des associations de victimes siégeraient au Conseil supérieur de la magistrature, dont le président serait auditionné chaque année par le Parlement.",
+        "normal": "Réforme des missions et de la composition du Conseil supérieur de la magistrature : représentants des associations de victimes et audition annuelle de son président par le Parlement."
+      },
+      "sources": [
+        {
+          "page": 113,
+          "quote": "Réformer le Conseil supérieur de la magistrature"
+        },
+        {
+          "page": 113,
+          "quote": "Ouvrir le Conseil supérieur de la magistrature aux associations de victimes et faire auditionner chaque année son président par le Parlement."
+        },
+        {
+          "page": 113,
+          "quote": "Il veut réformer les missions et la composition du Conseil supérieur de la magistrature."
+        },
+        {
+          "page": 113,
+          "quote": "Des représentants des associations de victimes y siégeront et son président sera auditionné chaque année par le Parlement."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "revision_constitutionnelle"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : amendes forfaitaires payées sur place et saisie des véhicules en cas d'occupation illégale",
+      "summary": {
+        "simple": "En cas d'occupation illégale de terrain, les amendes seraient payées sur place, sous peine de saisie des véhicules.",
+        "normal": "Amendes forfaitaires délictuelles multipliées et réglées sur place, pouvoirs de saisie renforcés notamment sur les véhicules, raccordements sauvages constatés en urgence, responsable civil et pénal désigné pour chaque convoi."
+      },
+      "sources": [
+        {
+          "page": 116,
+          "quote": "Gens du voyage : des amendes majorées et des saisies des véhicules en cas d’occupation illégale"
+        },
+        {
+          "page": 116,
+          "quote": "Des amendes forfaitaires réglées sur place et la saisie des véhicules en cas d'occupation illégale persistante."
+        },
+        {
+          "page": 116,
+          "quote": "Gabriel Attal veut multiplier les amendes forfaitaires délictuelles, pour qu'elles puissent être réglées immédiatement. En cas de non-paiement, les pouvoirs de saisie seront renforcés, notamment sur les véhicules. Les raccordements sauvages seront constatés en urgence par les forces de l'ordre et chaque convoi devra désigner un responsable civil et pénal, garant de l'état des lieux au départ."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : créer un délit de maintien illicite et permettre au préfet d'ordonner l'expulsion",
+      "summary": {
+        "simple": "Rester sur un terrain après mise en demeure deviendrait un délit, et le préfet pourrait ordonner l'expulsion.",
+        "normal": "Délit de maintien illicite sur un terrain après mise en demeure, compétences directes des préfets pour ordonner l'expulsion."
+      },
+      "sources": [
+        {
+          "page": 117,
+          "quote": "Gens du voyage : créer un délit de maintien illicite pour les occupations illégales"
+        },
+        {
+          "page": 117,
+          "quote": "Faire du maintien sur un terrain après mise en demeure un délit et permettre au préfet d'ordonner l'expulsion."
+        },
+        {
+          "page": 117,
+          "quote": "Gabriel Attal veut créer un délit de maintien illicite. Les préfets recevront des compétences directes pour ordonner l'expulsion, sans dépendre des lenteurs judiciaires habituelles."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : imposer un dossier administratif préalable à chaque convoi de caravanes",
+      "summary": {
+        "simple": "Chaque convoi de caravanes devrait déposer à l'avance un dossier avec son itinéraire, ses dates et son responsable.",
+        "normal": "Dossier administratif préalable obligatoire pour tout convoi (itinéraire, communes traversées, dates, nombre de véhicules, responsable légal, assurances, besoins en eau et électricité) ; sans dossier conforme, intervention des forces de l'ordre en amont."
+      },
+      "sources": [
+        {
+          "page": 118,
+          "quote": "Imposer un dossier administratif par convoi de caravanes"
+        },
+        {
+          "page": 118,
+          "quote": "Un dossier administratif préalable obligatoire pour tout convoi de caravanes : itinéraire, dates, responsable, assurances."
+        },
+        {
+          "page": 118,
+          "quote": "Gabriel Attal veut que chaque convoi dépose un dossier administratif strict : itinéraire exact, communes traversées, dates d'arrivée et de départ, nombre précis de véhicules, identité du responsable légal, garanties d'assurance, besoins d'accès à l'eau et à l'électricité."
+        },
+        {
+          "page": 118,
+          "quote": "Sans document conforme et validé, les forces de l'ordre pourront intervenir en amont : bloquer l'accès au territoire concerné ou évacuer sans délai."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : facturer toute occupation illégale de terrain au minimum au tarif d'un camping",
+      "summary": {
+        "simple": "Toute occupation de terrain serait facturée au moins au prix d'un camping, eau et électricité comprises.",
+        "normal": "Facturation systématique de tout terrain occupé, privé ou public, au minimum au tarif des campings environnants, eau et électricité comprises."
+      },
+      "sources": [
+        {
+          "page": 119,
+          "quote": "Facturer systématiquement toute occupation illégale de terrain par les gens du voyage au tarif minimum d'un camping"
+        },
+        {
+          "page": 119,
+          "quote": "Facturer toute occupation de terrain au minimum au tarif d'un camping, eau et électricité comprises."
+        },
+        {
+          "page": 119,
+          "quote": "Gabriel Attal veut que tout terrain occupé, privé ou public, donne lieu à une facturation systématique, au minimum au tarif des terrains de camping environnants."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "justice",
+      "title": "Gens du voyage : obliger le juge à statuer sous 48 heures sur une demande d'évacuation",
+      "summary": {
+        "simple": "Saisi d'une demande d'évacuation d'un terrain, le juge devrait statuer en 48 heures.",
+        "normal": "Procédure d'urgence : le juge administratif saisi d'une demande d'évacuation statue sous 48 heures maximum."
+      },
+      "sources": [
+        {
+          "page": 120,
+          "quote": "Gens du voyage : imposer que le juge statue sous quarante-huit heures pour une demande d’évacuation"
+        },
+        {
+          "page": 120,
+          "quote": "Une procédure d'urgence qui oblige le juge à statuer en 48 heures pour une demande d'évacuation."
+        },
+        {
+          "page": 120,
+          "quote": "Gabriel Attal veut que la loi impose une procédure d'urgence : saisi d'une demande d'évacuation, le juge administratif statue sous 48 heures maximum."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : créer un registre national des groupes de plus de vingt caravanes",
+      "summary": {
+        "simple": "Un registre national suivrait les groupes de plus de vingt caravanes d'un déplacement à l'autre.",
+        "normal": "Registre national obligatoire des groupes de plus de 20 caravanes, assurant leur suivi d'un déplacement à l'autre ; un convoi qui accumule les délits pourra se voir refuser un nouveau passage."
+      },
+      "sources": [
+        {
+          "page": 121,
+          "quote": "Gens du voyage : créer un registre national des groupes de plus de vingt caravanes"
+        },
+        {
+          "page": 121,
+          "quote": "Un registre national des groupes de plus de vingt caravanes, pour que les communes sachent qui se présente et que chacun soit responsable."
+        },
+        {
+          "page": 121,
+          "quote": "Gabriel Attal propose un registre national obligatoire qui répertorie les groupes de plus de 20 caravanes et assure leur suivi d'un déplacement à l'autre."
+        },
+        {
+          "page": 121,
+          "quote": "« Un convoi qui accumule les délits pourra se voir refuser un nouveau passage. »"
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "loi"
+    },
+    {
+      "theme": "securite",
+      "title": "Gens du voyage : renforcer police et gendarmerie dans les zones de grand passage",
+      "summary": {
+        "simple": "Des policiers et gendarmes supplémentaires seraient affectés aux zones de grand passage pendant l'été.",
+        "normal": "Renforts de police et de gendarmerie dans les zones de grand passage pendant l'été, pour faire appliquer les mesures sur les occupations illégales."
+      },
+      "sources": [
+        {
+          "page": 122,
+          "quote": "Renforcer police et gendarmerie dans les zones de grands passages de gens du voyage"
+        },
+        {
+          "page": 122,
+          "quote": "Des renforts de police et de gendarmerie dans les zones de grands passages de gens du voyage pendant l'été."
+        },
+        {
+          "page": 122,
+          "quote": "Gabriel Attal veut affecter des policiers et des gendarmes supplémentaires aux zones de grand passage, pour faire appliquer l'ensemble des mesures : dossier préalable, facturation des occupations, sanctions effectives, évacuation rapide."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "inconnu"
+    },
+    {
+      "theme": "securite",
+      "title": "Rendre l'attestation d'honorabilité obligatoire pour tout employeur au contact de mineurs",
+      "summary": {
+        "simple": "Tout employeur dont les salariés ou bénévoles côtoient des enfants devrait vérifier leur honorabilité ; les parents pourraient l'exiger d'une baby-sitter.",
+        "normal": "Attestation d'honorabilité, adossée au fichier des auteurs d'infractions sexuelles, obligatoire pour tous les employeurs publics et privés au contact de mineurs (périscolaire, transports scolaires…), vérifiée avant l'embauche ; les parents peuvent l'exiger d'une baby-sitter ; surveillance renforcée des prédateurs sexuels sur le modèle des fichés S."
+      },
+      "sources": [
+        {
+          "page": 114,
+          "quote": "Étendre l'attestation d'honorabilité à tout métier en contact avec des mineurs"
+        },
+        {
+          "page": 114,
+          "quote": "Rendre l'attestation d'honorabilité obligatoire pour tout employeur dont les salariés ou les bénévoles sont au contact de mineurs, au-delà des crèches et des foyers."
+        },
+        {
+          "page": 114,
+          "quote": "Gabriel Attal veut rendre l'attestation obligatoire pour tous les employeurs publics et privés au contact de mineurs : périscolaire, transports scolaires et au-delà. La vérification se fera avant l'embauche et non après un signalement. Les parents pourront eux aussi exiger l'attestation au moment de recruter une baby-sitter. Les prédateurs sexuels feront l'objet d'une surveillance renforcée, sur le modèle des fichés S."
+        },
+        {
+          "page": 114,
+          "quote": "Le décret de 2024, signé par le gouvernement de Gabriel Attal, impose l'attestation d'honorabilité, adossée au fichier des auteurs d'infractions sexuelles (FIJAIS)."
+        }
+      ],
+      "precision": "floue",
+      "legalPath": "loi",
+      "effects": [
+        {
+          "ticketLine": "ecole",
+          "section": "vie",
+          "appliesTo": {
+            "field": "enfantsAgeBand",
+            "op": "in",
+            "value": [
+              "0_2",
+              "3_10",
+              "11_17"
+            ]
+          },
+          "sentence": {
+            "simple": "Tu pourrais exiger une attestation d'honorabilité d'une baby-sitter ; tout adulte qui encadre tes enfants serait vérifié avant d'être embauché.",
+            "normal": "Attestation d'honorabilité obligatoire pour tout employeur au contact de mineurs (périscolaire, transports scolaires…) ; les parents peuvent l'exiger d'une baby-sitter."
+          }
+        }
+      ]
+    },
+    {
+      "theme": "numerique",
+      "title": "Interdire les réseaux sociaux aux moins de quinze ans par référendum et instaurer un couvre-feu numérique de 15 à 18 ans",
+      "summary": {
+        "simple": "L'interdiction des réseaux sociaux avant quinze ans serait soumise aux Français par référendum.",
+        "normal": "Référendum (article 11 de la Constitution) sur l'interdiction des réseaux sociaux avant 15 ans ; messageries privées non concernées ; âge vérifié par des opérateurs tiers (France Identité, Docaposte ou application européenne) sans accès aux données d'identité, pour tous les utilisateurs ; couvre-feu numérique pour les 15-18 ans (modalités non précisées)."
+      },
+      "sources": [
+        {
+          "page": 115,
+          "quote": "Interdire les réseaux sociaux aux moins de quinze ans"
+        },
+        {
+          "page": 115,
+          "quote": "Soumettre directement aux Français, par référendum, l'interdiction des réseaux sociaux avant quinze ans, et instaurer un couvre-feu numérique de 15 à 18 ans."
+        },
+        {
+          "page": 115,
+          "quote": "L'article 11 de la Constitution permet de soumettre à référendum un projet de loi sur la politique sociale de la Nation : Gabriel Attal veut soumettre l'interdiction aux Français."
+        },
+        {
+          "page": 115,
+          "quote": "L'âge sera vérifié auprès d'outils extérieurs sécurisés : France Identité, Docaposte ou une application européenne dédiée."
+        },
+        {
+          "page": 115,
+          "quote": "Le contrôle, simple et rapide, s'appliquera à tous les utilisateurs et pas seulement aux jeunes."
+        },
+        {
+          "page": 115,
+          "quote": "Les SMS, les appels, FaceTime et les discussions de groupe sur les messageries ne sont pas concernés."
+        },
+        {
+          "page": 115,
+          "quote": "Les moins de 15 ans sont protégés des mécanismes addictifs des réseaux sociaux."
+        },
+        {
+          "page": 115,
+          "quote": "La plateforme reçoit une réponse et rien d'autre : ni l'État ni les plateformes n'accèdent aux données personnelles d'identification."
+        },
+        {
+          "page": 115,
+          "quote": "Pour les 15-18 ans, Gabriel Attal veut instaurer un couvre-feu numérique."
+        }
+      ],
+      "precision": "precise",
+      "legalPath": "referendum",
+      "effects": [
+        {
+          "ticketLine": "ecole",
+          "section": "vie",
+          "appliesTo": {
+            "field": "enfantsAgeBand",
+            "op": "in",
+            "value": [
+              "3_10",
+              "11_17"
+            ]
+          },
+          "sentence": {
+            "simple": "Les réseaux sociaux seraient interdits à tes enfants avant 15 ans, si les Français l'approuvent par référendum ; les messageries resteraient accessibles.",
+            "normal": "Interdiction des réseaux sociaux avant 15 ans soumise à référendum, couvre-feu numérique de 15 à 18 ans ; SMS, appels et messageries non concernés."
+          }
+        }
+      ]
+    }
+  ]
+}

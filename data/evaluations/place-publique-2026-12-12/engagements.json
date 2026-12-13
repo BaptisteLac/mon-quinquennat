@@ -1,0 +1,342 @@
+{
+  "corpus": "place-publique-2026-12-12",
+  "lecteur": "Claude (session Claude Code, 2026-12-12) ; pages du livret PDF déjà lues pour le bilan de place-publique-2026-12 (texte identique, même empreinte) : engagements transposés et revérifiés mot pour mot ; pages 7, 9 et 15 du livret, page de méthodologie du simulateur et page d'accueil lues ; les parties en ligne du livret reprennent son texte : engagements des pages correspondantes, retrouvés mot pour mot",
+  "date": "2026-12-12",
+  "consigne": "Relever, page par page, chaque engagement de politique publique (ce que le candidat ferait ou ferait faire une fois élu), avec sa citation exacte. Exclus : constats, chiffres de diagnostic, rappels historiques, chiffrages de financement, slogans sans action identifiable, annonces de publications à venir, exemples illustratifs de la page 23 (personnages fictifs). Un engagement qui regroupe plusieurs actions séparables est découpé ; un engagement répété sur une autre page est relevé à chaque fois.",
+  "pages": [
+    {
+      "documentId": "place-publique-2026-12-12-revolution-ecologique",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 5,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 6,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 7,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 9,
+      "engagements": [
+        {
+          "quote": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines",
+          "description": "Contribution exceptionnelle sur les plus hauts patrimoines pour l'investissement climatique"
+        },
+        {
+          "quote": "nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen.",
+          "description": "Taxe européenne sur les superprofits pétroliers et gaziers"
+        },
+        {
+          "quote": "nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs",
+          "description": "Fin de l'exonération du carburant des vols intérieurs"
+        },
+        {
+          "quote": "nous augmenterons la taxe sur les billets d’avion.",
+          "description": "Hausse de la taxe sur les billets d'avion"
+        },
+        {
+          "quote": "les jets privés, comme les yachts, seront particulièrement ciblés.",
+          "description": "Cibler les jets privés et les yachts"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 13,
+      "engagements": [
+        {
+          "quote": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport",
+          "description": "Leasing social"
+        },
+        {
+          "quote": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour",
+          "description": "Pompes à chaleur à 1 € par jour"
+        },
+        {
+          "quote": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours",
+          "description": "5 000 lignes de covoiturage"
+        },
+        {
+          "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans",
+          "description": "Pass Mobilité Durable Jeunes"
+        },
+        {
+          "quote": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises.",
+          "description": "Report modal vers le ferroviaire et les mobilités douces"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 14,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 15,
+      "engagements": [
+        {
+          "quote": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires",
+          "description": "Contrats État-régions pour produire l'énergie localement"
+        },
+        {
+          "quote": "au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable.",
+          "description": "Au moins doubler les capacités renouvelables d'ici 2035"
+        },
+        {
+          "quote": "Nous favoriserons les opérations d’autoconsommation",
+          "description": "Favoriser l'autoconsommation"
+        },
+        {
+          "quote": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants.",
+          "description": "Prolonger et sécuriser les réacteurs existants"
+        },
+        {
+          "quote": "nous rendrons de nouveau indépendant le contrôle crucial de la sûreté et de la sécurité nucléaire.",
+          "description": "Contrôle de la sûreté nucléaire de nouveau indépendant"
+        },
+        {
+          "quote": "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom",
+          "description": "Retrait des partenariats avec Rosatom"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 16,
+      "engagements": [
+        {
+          "quote": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité",
+          "description": "Moratoire sur les hausses de taxes sur l'électricité"
+        },
+        {
+          "quote": "nous garantirons que son prix n’augmente pas plus vite que l’inflation.",
+          "description": "Prix de l'électricité limité à l'inflation"
+        },
+        {
+          "quote": "nous multiplierons les heures creuses en journée pour les consommateurs et les TPE bénéficiant du TRVE.",
+          "description": "Heures creuses en journée"
+        },
+        {
+          "quote": "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique",
+          "description": "Batteries et plan industriel"
+        },
+        {
+          "quote": "Data centers : nous maîtriserons les installations de centres de données en veillant à leur impact sur l’environnement, au partage local de la valeur et imposerons la récupération de la chaleur fatale produite",
+          "description": "Centres de données"
+        },
+        {
+          "quote": "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire",
+          "description": "Fin du dumping, MACF, mesures miroirs"
+        },
+        {
+          "quote": "Nous tiendrons nos engagements internationaux de solidarité financière à l’égard des pays du Sud",
+          "description": "Solidarité financière avec les pays du Sud"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 17,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 19,
+      "engagements": [
+        {
+          "quote": "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances",
+          "description": "Loi de programmation écologique (rappel)"
+        },
+        {
+          "quote": "L’écologie inscrite dans la Constitution : l’habitabilité de la planète devient une valeur juridique cardinale, comme l’égalité ou la liberté.",
+          "description": "Écologie dans la Constitution (rappel)"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 21,
+      "engagements": [
+        {
+          "quote": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe.",
+          "description": "Flottes de l'État électriques"
+        },
+        {
+          "quote": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels.",
+          "description": "Ministres en train"
+        },
+        {
+          "quote": "Des collectivités locales, avec lesquelles nous engagerons le dialogue et auxquelles nous redonnerons les moyens de leur action, y compris en matière d’ingénierie.",
+          "description": "Moyens des collectivités"
+        },
+        {
+          "quote": "Des salariés, en renforçant leur pouvoir dans les entreprises pour construire et accompagner les transformations nécessaires.",
+          "description": "Pouvoir des salariés"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 23,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-uploads-2026-11-livret-progr-revolution-ecologique-2027",
+      "page": 24,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-revolution-ecologique-edito",
+      "page": 1,
+      "engagements": []
+    },
+    {
+      "documentId": "place-publique-2026-12-12-revolution-ecologique-200-milliards",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution",
+          "description": "Déclarer l'état d'urgence écologique et l'inscrire dans la Constitution"
+        },
+        {
+          "quote": "adopter une loi de programmation écologique qui garantira visibilité et prévisibilité aux ménages, aux entreprises et aux collectivités",
+          "description": "Loi de programmation écologique"
+        },
+        {
+          "quote": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public.",
+          "description": "200 milliards d'euros d'investissement public sur le quinquennat"
+        },
+        {
+          "quote": "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032.",
+          "description": "Objectifs : neutralité carbone en 2050, dette stabilisée en 2032"
+        },
+        {
+          "quote": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines",
+          "description": "Contribution exceptionnelle sur les plus hauts patrimoines pour l'investissement climatique"
+        },
+        {
+          "quote": "nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen.",
+          "description": "Taxe européenne sur les superprofits pétroliers et gaziers"
+        },
+        {
+          "quote": "nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs",
+          "description": "Fin de l'exonération du carburant des vols intérieurs"
+        },
+        {
+          "quote": "nous augmenterons la taxe sur les billets d’avion.",
+          "description": "Hausse de la taxe sur les billets d'avion"
+        },
+        {
+          "quote": "les jets privés, comme les yachts, seront particulièrement ciblés.",
+          "description": "Cibler les jets privés et les yachts"
+        },
+        {
+          "quote": "le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %",
+          "description": "Livret A doublé et fusionné avec le LDDS, rémunéré à 2,5 %"
+        },
+        {
+          "quote": "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen.",
+          "description": "Grand emprunt européen pour la transition"
+        },
+        {
+          "quote": "Sans attendre un accord, nous mobiliserons l’ensemble des financements européens disponibles.",
+          "description": "Mobiliser les financements européens disponibles"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-revolution-ecologique-vie-chere",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes.",
+          "description": "Chèque énergie 500 € / 200 €"
+        },
+        {
+          "quote": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans",
+          "description": "Pass Mobilité Durable Jeunes"
+        },
+        {
+          "quote": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises.",
+          "description": "Report modal vers le ferroviaire et les mobilités douces"
+        },
+        {
+          "quote": "1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport",
+          "description": "Leasing social"
+        },
+        {
+          "quote": "1 million de pompes à chaleur à 1 € par jour",
+          "description": "Pompes à chaleur à 1 € par jour"
+        },
+        {
+          "quote": "5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours",
+          "description": "5 000 lignes de covoiturage"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-revolution-ecologique-revolution-equitable",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe.",
+          "description": "Flottes de l'État électriques"
+        },
+        {
+          "quote": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels.",
+          "description": "Ministres en train"
+        },
+        {
+          "quote": "Des collectivités locales, avec lesquelles nous engagerons le dialogue et auxquelles nous redonnerons les moyens de leur action, y compris en matière d’ingénierie.",
+          "description": "Moyens des collectivités"
+        },
+        {
+          "quote": "Des salariés, en renforçant leur pouvoir dans les entreprises pour construire et accompagner les transformations nécessaires.",
+          "description": "Pouvoir des salariés"
+        }
+      ]
+    },
+    {
+      "documentId": "place-publique-2026-12-12-methodologie",
+      "page": 1,
+      "engagements": [
+        {
+          "quote": "nous baisserons la CSG jusqu’à 4 000 euros par mois",
+          "description": "Baisser la CSG jusqu'à 4 000 € par mois"
+        },
+        {
+          "quote": "porterons le SMIC à 1 700 € net par mois",
+          "description": "SMIC à 1 700 € net"
+        },
+        {
+          "quote": "Notre engagement : un SMIC à 1 700 € net PAR MOIS, en combinant la hausse du salaire brut et la baisse de CSG.",
+          "description": "SMIC à 1 700 € net (rappel)"
+        },
+        {
+          "quote": "Nous instaurerons une CSG progressive jusqu’à 4 000 € net par mois avant impôt sur le revenu, pour soutenir le pouvoir d’achat des salariés.",
+          "description": "CSG progressive jusqu'à 4 000 € net"
+        },
+        {
+          "quote": "Nous recalibrerons la prime d’activité avec un objectif de coût global constant",
+          "description": "Prime d'activité recalibrée à coût constant"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "measures": [
+    {
+      "theme": "environnement",
+      "title": "Tripler le rythme annuel de baisse des émissions, de 1,8 % à 5 % par an",
+      "summary": {
+        "simple": "Les émissions de gaz à effet de serre baisseraient de 5 % par an, contre 1,8 % aujourd'hui.",
+        "normal": "Rythme annuel de baisse des émissions de gaz à effet de serre triplé, de 1,8 % à 5 % par an, pour respecter les engagements climatiques de la France."
+      },
+      "sources": [
+        {
+          "page": 148,
+          "quote": "Pour respecter ses engagements, la France doit tripler son rythme de baisse des émissions, en passant de - 1,8 % à - 5 % par an."
+        }
+      ],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "scenario": {
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      }
+    }
+  ]
+}

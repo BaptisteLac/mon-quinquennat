@@ -1,0 +1,149 @@
+{
+  "corpus": "renaissance-2026-12-12",
+  "manifestSha256": "4fbf8aa4c96aba642ed5b3a1c84abf4e5b52c76c622714b8308b25d9d2268e1c",
+  "seed": 2027,
+  "pages": [
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-vingt-millions-salaries-ia",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-reconversion-geoenergie",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/reconversion-geoenergie"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-prix-planchers-agricoles",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-aucune-hausse-impots",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-ia-traitement-judiciaire",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/ia-traitement-judiciaire"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-interconnecter-fichiers",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/interconnecter-fichiers"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-renseignement-ofmin",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/renseignement-ofmin"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-reformer-conseil-superieur-magistrature",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/reformer-conseil-superieur-magistrature"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-juge-statue-sous-quarante-huit-heures",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/juge-statue-sous-quarante-huit-heures"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-stabilite-prix-electricite",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-plan-messmer-2",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-fusion-nucleaire-europe",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-valoriser-dechets-nucleaires",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-plan-france-2040",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/plan-france-2040"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-mesures-retour-royaume-uni-union-europeenne",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-urgences-refonder-l-ecole",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/urgences/refonder-l-ecole"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-urgences-et-la-dette-climatique",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/urgences/et-la-dette-climatique"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-vies-meilleures-travailler-mieux",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/vies-meilleures/travailler-mieux"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-autre-presidence-partager-le-pouvoir",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/autre-presidence/partager-le-pouvoir"
+    },
+    {
+      "documentId": "renaissance-2026-12-12-programme-autre-presidence-simplifier",
+      "page": 1,
+      "url": "https://attalpresident.fr/programme/autre-presidence/simplifier"
+    }
+  ],
+  "mesures": [
+    "m-d5cf72c76688",
+    "m-fc359b1f5bd7",
+    "m-8ff74c5ed51c",
+    "m-5fa69f6a1d3a",
+    "m-26a0814a9fb8",
+    "m-d590643d757d",
+    "m-69aa29a88300",
+    "m-16bdd2c55db2",
+    "m-fbaa0efaad01",
+    "m-e90e4b68a895",
+    "m-0d52f0384e7f",
+    "m-87a31aba2ade",
+    "m-007ba77d0e25",
+    "m-fb866d223a49",
+    "m-10338c91545a",
+    "m-2a223c09e20f",
+    "m-1ce36f3487f1",
+    "m-98b01b6088fb",
+    "m-ec72a704e7bc",
+    "m-0bd82c68ab57",
+    "m-e65dd4a82c12",
+    "m-46ae9874bc31",
+    "m-c7e2b2bd095c",
+    "m-d97fb52e0580",
+    "m-6b3bfdf9ffe9",
+    "m-7401fe6d3aaf",
+    "m-372b4dec4d43",
+    "m-170316ef3001",
+    "m-4ec486bcfd43",
+    "m-56e010bef34e",
+    "m-6bcef3df63ae",
+    "m-8ba13fdd7371",
+    "m-78545aba1690",
+    "m-f9ac20c4ac3c",
+    "m-755ce1995a10",
+    "m-056f3bdabbc1",
+    "m-7307272f23a3",
+    "m-9c8a6319c66f",
+    "m-036eae674017",
+    "m-712a6ee32948"
+  ]
+}

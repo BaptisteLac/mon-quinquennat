@@ -1,0 +1,160 @@
+{
+ "61aabe3f900f": {
+  "verdict": "fidele",
+  "contentSha256": "efb99fc9314a3ff6c7f8723e499efcfd731a895042957a4e01c91025ac02cfee"
+ },
+ "3b17b3e7c663": {
+  "verdict": "fidele",
+  "contentSha256": "2a12da7eba53c454134593b3873a46a81ffd3b8c973129911dcea0d5c611052e"
+ },
+ "3d3e9fd85023": {
+  "verdict": "fidele",
+  "contentSha256": "5ecb806835bfba5ce77a46069410abacc856a1e2ce37e3fbd31b72974849bd8d"
+ },
+ "b4f90a7cd3a7": {
+  "verdict": "fidele",
+  "contentSha256": "d0cd5f6f46f6f0912dfe9e9beac2fefeadd1d5c65f0d6f6a38eec88b8ca5af0c"
+ },
+ "b573252f5d58": {
+  "verdict": "fidele",
+  "contentSha256": "e5847acc6f14bdc516f2a343bc0ac3a9a6e57e621ba32782e7eaddf00e4d9e84"
+ },
+ "ba0c9c54f2dc": {
+  "verdict": "fidele",
+  "contentSha256": "9e5f05c43c83c18aa3a18333431d4516ba18c66d2844700e1ba88ddce0645a0b"
+ },
+ "e6e85b257251": {
+  "verdict": "fidele",
+  "contentSha256": "98dfae094f9eef0a9f444d1910142c1e4207e0ec83147141183234598c827478"
+ },
+ "cdc201cb33a8": {
+  "verdict": "fidele",
+  "contentSha256": "7a72b63026a9f514a14d615c4a211727f8817486e129e62dc49e77b87b9b7919"
+ },
+ "b35e63c67c6f": {
+  "verdict": "fidele",
+  "contentSha256": "56254352d6a0d6743deca4e39cfa2a9508a82edbd8d609943ced7866d7ab88b4",
+  "note": "Résumé simple corrigé après le bilan : « lancerait avec ses partenaires » (citation : « nous lancerons avec nos partenaires européens »)."
+ },
+ "d7ea698ed76a": {
+  "verdict": "fidele",
+  "contentSha256": "2b311250049ea837af0f29acd57c1acd01a7b2c3869942826ec6a6854169b8a1"
+ },
+ "ee84f7262f81": {
+  "verdict": "fidele",
+  "contentSha256": "9bb581dfd0a6c8ab5d214105ecd05fcd0dd5608c4bf3132fdbc5826baea80725"
+ },
+ "a45559731c6f": {
+  "verdict": "fidele",
+  "contentSha256": "df2d496e8d5113a592c077e78ef596ea2c01aa9466ee45b5d45f39f694c678ef"
+ },
+ "22ed2623c675": {
+  "verdict": "fidele",
+  "contentSha256": "0dfccafce9b0c46ee42e91311452955e722378ed94a6caa3d5ea10847c4a75b2"
+ },
+ "2ce3e9512081": {
+  "verdict": "fidele",
+  "contentSha256": "a4c7d3583e425f915e8738b63c0bade273b574ab56907068f01cb7dc91fa4393"
+ },
+ "1b897ec3ad31": {
+  "verdict": "fidele",
+  "contentSha256": "3d6e2e0492691219a886c7dc6dcb8be684980d80d007c1e03483e08e84633cc5"
+ },
+ "7ef9570feab7": {
+  "verdict": "fidele",
+  "contentSha256": "a21481a599c9d7a851c6c4fea6484593a7fdc52c7800a9a3385735de2b2b26d0"
+ },
+ "797c69c20f8d": {
+  "verdict": "fidele",
+  "contentSha256": "9a37f41e1028001d957d3df75349d3287b7c0aaf440b4c5761c66614b3a9dc5f"
+ },
+ "f79da04bff15": {
+  "verdict": "fidele",
+  "contentSha256": "6dab32194b1f35a8ab9ec942d6917f4b8c3b9b2379208b0ec78f80452867758c"
+ },
+ "c3fc26470caf": {
+  "verdict": "fidele",
+  "contentSha256": "ce45d880b8dc6149980c9570f49efa5b8b1b1a102374d4d9996917c8f7dec57a"
+ },
+ "f34814915c9c": {
+  "verdict": "fidele",
+  "contentSha256": "fad6ed41376c82a19a9ab34295614eaf950f7c565e00756aa5d754af00237e0b"
+ },
+ "2d18563da7ad": {
+  "verdict": "fidele",
+  "contentSha256": "00f84c9dfa68d4c7931bcbf7c4c3fbd1d41cd9a59fff3c6b0c96a0cb96ec4bbf"
+ },
+ "1a45b788c604": {
+  "verdict": "fidele",
+  "contentSha256": "f4055349fdb92580e69d9fb3dcafbc5352f84dd23890c2a52c107062175b4aea"
+ },
+ "b4c4397467e4": {
+  "verdict": "fidele",
+  "contentSha256": "24dbf030c76005fbe4bb169dc076086965f0ee582dbdbdd1b606f1e35b4c3ea4"
+ },
+ "f5d7115c639a": {
+  "verdict": "fidele",
+  "contentSha256": "a3cb73720519fd43dd1cc236953c4536364d2ff1477b6a4501be0edc79575d37",
+  "note": "Résumé simple corrigé après le bilan : « sortirait des logiques de libre-échange », comme la citation."
+ },
+ "a8f80037a54e": {
+  "verdict": "fidele",
+  "contentSha256": "e8bdc9d8971fd20c698fe72b754e068dca679e1c9c4107d81815861924b1478a"
+ },
+ "f1a2f1283e59": {
+  "verdict": "fidele",
+  "contentSha256": "1c6c350334f12d540d49c2914fdfec6b6f4e2d73bde48611a280c414e1111ed3"
+ },
+ "cb94fd8d674c": {
+  "verdict": "fidele",
+  "contentSha256": "1fdb56c1fab15249a1a3fa834d9aa2d97fa01640ef4302af7a7157c6a8d3ad98"
+ },
+ "39a551bca2a8": {
+  "verdict": "fidele",
+  "contentSha256": "9784073148605ceac95b7d425d6357f267cd34a9c0b073e923605181f4d82a67"
+ },
+ "75e1d90d9f38": {
+  "verdict": "fidele",
+  "contentSha256": "ed8d2111d0403c94e148c4de0f190c2652f12b66b5c9ab84ba40b12f954a77e0"
+ },
+ "0109321c9e01": {
+  "verdict": "fidele",
+  "contentSha256": "e05f7a47e1308de32ed40a5842ab82325f710d2a6176c5208388a98208fddbbd"
+ },
+ "3944e5dc782a": {
+  "verdict": "fidele",
+  "contentSha256": "23d8f758ee533e2ab9b064d6dd205b32eb40ef46b33d4e78005c11ff3b82fcdf"
+ },
+ "63e69e7238dc": {
+  "verdict": "fidele",
+  "contentSha256": "6dfe4bc6eedf9d445bbbc106fb5120cc31bc4cc346705e6576471b005bf533cd"
+ },
+ "1869c70372e2": {
+  "verdict": "fidele",
+  "contentSha256": "67b047a2f03fe31629e38c3dc6a14cc34d174e7d1de17faaad05d24b8ee1cafe"
+ },
+ "0a47c6cb0cc0": {
+  "verdict": "fidele",
+  "contentSha256": "ddc356c317db05a3c5a66bcc78deb49a0d5c280f579f63b3c0b92aa90602dc1b"
+ },
+ "78db3cbb0f57": {
+  "verdict": "fidele",
+  "contentSha256": "ef90b488a3df089b0f9067c7bbc5bb99b2ab01f0d7097d517cb564e049fedb38"
+ },
+ "af542832ff5c": {
+  "verdict": "fidele",
+  "contentSha256": "04d08e13725662d010c4155761cd425ef94553130e12781505a4adc055af2bb7"
+ },
+ "2b6f53e98756": {
+  "verdict": "fidele",
+  "contentSha256": "19a12650ca2358205c98b07d45e8b401de80cafea7205e29f20f7ae08c582f02"
+ },
+ "f2abb4d8b10d": {
+  "verdict": "fidele",
+  "contentSha256": "9f0a58fca0f73e537fad63ebd26a7f6ffe9a98c76de1d350f11fd67d2e660a04"
+ },
+ "f7472543944f": {
+  "verdict": "fidele",
+  "contentSha256": "86a06969f266967228e0afd614bade999a11589c5c18a9f3228f7c7ad94c7a7b"
+ }
+}
