@@ -1,0 +1,51 @@
+{
+  "corpusId": "pcf-2026-12",
+  "candidateId": "c-08",
+  "manifestSha256": "6c381951793d3d1d61c66705aaf705a5ca09999c86cdcd53942c2c64a47a1fb1",
+  "seed": 2027,
+  "readOn": "2026-12-13",
+  "readers": {
+    "rappel": "Claude (session Claude Code, 2026-12-13), lecture des vingt pages tirées pour relever chaque engagement ; même modèle que l'extraction, lecture faite après l'extraction",
+    "precision": "Claude (session Claude Code, 2026-12-13), relecture de chaque fiche tirée contre ses citations et la page source ; même modèle que l'extraction"
+  },
+  "checks": {
+    "citations": {
+      "k": 20,
+      "n": 20
+    },
+    "figures": {
+      "k": 20,
+      "n": 20
+    },
+    "autoValidated": {
+      "k": 20,
+      "n": 20
+    }
+  },
+  "recall": {
+    "k": 43,
+    "n": 45,
+    "low": 0.8517222081611939,
+    "high": 0.9877261309595557,
+    "pages": 20
+  },
+  "precision": {
+    "k": 20,
+    "n": 20,
+    "low": 0.8388698745050667,
+    "high": 1
+  },
+  "parameters": {
+    "k": 13,
+    "n": 13,
+    "low": 0.7718981569447083,
+    "high": 1
+  },
+  "errorFree": {
+    "k": 20,
+    "n": 20,
+    "low": 0.8388698745050667,
+    "high": 1
+  },
+  "discrepancies": []
+}

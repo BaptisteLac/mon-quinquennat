@@ -1,0 +1,1747 @@
+{
+  "corpusId": "pcf-2026-12",
+  "candidateId": "c-08",
+  "manifestSha256": "6c381951793d3d1d61c66705aaf705a5ca09999c86cdcd53942c2c64a47a1fb1",
+  "threshold": 1,
+  "measures": [
+    {
+      "id": "m-7ff5c3ce6d4f",
+      "candidateId": "c-08",
+      "theme": "travail",
+      "title": "Indexer automatiquement les salaires sur les prix (échelle mobile) et les pensions sur l'inflation",
+      "summary": {
+        "simple": "Les salaires augmenteraient automatiquement avec les prix, et les pensions suivraient elles aussi l'inflation.",
+        "normal": "Rétablissement de l'échelle mobile des salaires : les salaires augmenteraient automatiquement au rythme de la hausse des prix. Les pensions augmenteraient au même rythme que les prix, sans gel."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-indexation-des-salaires-et-des-retraites-sur-l-inflation",
+          "page": 1,
+          "quote": "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix."
+        },
+        {
+          "documentId": "pcf-2026-12-indexation-des-salaires-et-des-retraites-sur-l-inflation",
+          "page": 1,
+          "quote": "Fabien Roussel refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "indexe_prix",
+          "source": {
+            "documentId": "pcf-2026-12-indexation-des-salaires-et-des-retraites-sur-l-inflation",
+            "page": 1,
+            "quote": "Indexation des salaires et des retraites sur l'inflation"
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-7ff5c3ce6d4f-e1",
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "in",
+            "value": [
+              "salarie_prive",
+              "fonctionnaire"
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Ton salaire augmenterait automatiquement au rythme des prix ; le gain dépend de l'inflation, il n'est pas chiffré ici.",
+            "normal": "Échelle mobile des salaires : hausse automatique au rythme des prix ; montant lié à l'inflation future, non calculé."
+          }
+        },
+        {
+          "id": "m-7ff5c3ce6d4f-e2",
+          "ticketLine": "pension",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "retraite"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Ta pension augmenterait au même rythme que les prix, sans gel.",
+            "normal": "Pensions revalorisées au rythme des prix, refus de tout gel ; montant lié à l'inflation future, non calculé."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-e3d17634c566",
+      "candidateId": "c-08",
+      "theme": "energie",
+      "title": "Nationaliser TotalEnergies pour former un pôle public de l'énergie avec EDF et Engie",
+      "summary": {
+        "simple": "TotalEnergies serait nationalisée et réunie avec EDF et Engie dans un pôle public de l'énergie.",
+        "normal": "Nationalisation de TotalEnergies ; avec EDF et Engie, elle aussi nationalisée, elle formerait un pôle public de l'énergie chargé de produire et fournir l'énergie selon les besoins, présenté comme le moyen de contrôler les prix des carburants et du gaz."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-pages-jgolalrcl6n086rbfuetd-nationalisation-de-totalenergies",
+          "page": 1,
+          "quote": "Fabien Roussel défend la nationalisation de TotalEnergies, qui profite de la guerre au Moyen-Orient pour enrichir ses actionnaires."
+        },
+        {
+          "documentId": "pcf-2026-12-pages-jgolalrcl6n086rbfuetd-nationalisation-de-totalenergies",
+          "page": 1,
+          "quote": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie, qui produirait et fournirait l'énergie selon les besoins des Français et du pays, et non pour faire des profits."
+        },
+        {
+          "documentId": "pcf-2026-12-pages-jgolalrcl6n086rbfuetd-nationalisation-de-totalenergies",
+          "page": 1,
+          "quote": "Pour lui, c'est le moyen de contrôler les prix des carburants et du gaz, de garantir l'approvisionnement du pays et d'organiser la transition énergétique."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-50de23a334ac",
+      "candidateId": "c-08",
+      "theme": "transport",
+      "title": "Plafonner le prix du gazole et du sans-plomb à 1,60 € le litre",
+      "summary": {
+        "simple": "Le gazole et le sans-plomb ne pourraient pas dépasser 1,60 € le litre.",
+        "normal": "Prix du gazole et du sans-plomb plafonné à 1,60 € le litre, par le blocage des prix et la limitation des marges des raffineurs, à commencer par TotalEnergies."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-plafonnement-a-1-60-eur-du-litre-de-carburant",
+          "page": 1,
+          "quote": "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre."
+        },
+        {
+          "documentId": "pcf-2026-12-plafonnement-a-1-60-eur-du-litre-de-carburant",
+          "page": 1,
+          "quote": "Pour y parvenir, il veut bloquer les prix et limiter les marges des raffineurs, à commencer par TotalEnergies."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "pcf-2026-12-plafonnement-a-1-60-eur-du-litre-de-carburant",
+            "page": 1,
+            "quote": "Fabien Roussel a proposé de plafonner le prix du gazole et du sans-plomb à 1,60€ le litre."
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-50de23a334ac-e1",
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "field": "mobilite",
+            "op": "eq",
+            "value": "voiture_thermique"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Le litre de gazole ou de sans-plomb ne dépasserait pas 1,60 € ; l'effet sur ton budget dépend du prix à la pompe, il n'est pas chiffré.",
+            "normal": "Carburant plafonné à 1,60 € le litre (gazole et sans-plomb) ; le gain dépend du prix du marché et de ta consommation, non calculés."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-4c2be06bdb9a",
+      "candidateId": "c-08",
+      "theme": "travail",
+      "title": "Porter le SMIC à 2 200 € brut par mois",
+      "summary": {
+        "simple": "Le SMIC passerait à 2 200 € brut par mois, soit environ 333 € brut de plus que le SMIC du 1er juin 2026.",
+        "normal": "SMIC porté à 2 200 € brut par mois, contre 1 867 € depuis le 1er juin 2026 selon le site : une hausse d'environ 333 € brut par mois."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-pages-7hzjytpl7f7qxpxnhwl7xl-smic-a-2-200-eur-brut-par-mois",
+          "page": 1,
+          "quote": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "montant_en_euros",
+          "source": {
+            "documentId": "pcf-2026-12-pages-7hzjytpl7f7qxpxnhwl7xl-smic-a-2-200-eur-brut-par-mois",
+            "page": 1,
+            "quote": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois."
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-4c2be06bdb9a-e1",
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "eq",
+            "value": "salarie_prive"
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Si tu es payé au SMIC, il passerait à 2 200 € brut par mois ; le montant net n'est pas publié, il n'est pas calculé ici.",
+            "normal": "SMIC à 2 200 € brut par mois (environ +333 € brut) ; le programme ne donne pas de montant net, aucun gain net n'est calculé."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-1da420b82c97",
+      "candidateId": "c-08",
+      "theme": "retraite",
+      "title": "Abroger la réforme de 2023 et revenir à la retraite à 60 ans à taux plein",
+      "summary": {
+        "simple": "La réforme de 2023 serait abrogée et l'âge de la retraite reviendrait à 60 ans, à taux plein.",
+        "normal": "Abrogation totale de la réforme de 2023 qui a reporté l'âge légal à 64 ans, retour de la retraite à 60 ans à taux plein, financée par plus d'emplois et de salaires, une contribution des revenus financiers des entreprises égale à celle des salaires et la fin des exonérations de cotisations."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-pages-6pvrvil8flp14wf1fpjgli-retraite-a-60-ans",
+          "page": 1,
+          "quote": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Financer les retraites par une contribution des revenus financiers des entreprises égale à celle des salaires et par la fin des exonérations de cotisations",
+          "source": {
+            "documentId": "pcf-2026-12-pages-6pvrvil8flp14wf1fpjgli-retraite-a-60-ans",
+            "page": 1,
+            "quote": "Pour la financer, il compte sur plus d'emplois et de meilleurs salaires pour toutes et tous, donc plus de cotisations, sur une contribution des revenus financiers des entreprises égale à celle des salaires et sur la fin des exonérations de cotisations"
+          }
+        }
+      ],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-1da420b82c97-e1",
+          "ticketLine": "age_depart_retraite",
+          "section": "temps",
+          "appliesTo": {
+            "field": "situationPro",
+            "op": "in",
+            "value": [
+              "salarie_prive",
+              "fonctionnaire",
+              "independant",
+              "chef_entreprise",
+              "demandeur_emploi",
+              "sans_activite"
+            ]
+          },
+          "computation": {
+            "kind": "formule",
+            "formulaId": "retraite_age_depart",
+            "params": {
+              "ageLegal": 60
+            }
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "chiffre_ticket",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-86d01d732c5b",
+      "candidateId": "c-08",
+      "theme": "education",
+      "title": "Abroger Parcoursup et MonMaster et garantir le droit de poursuivre ses études",
+      "summary": {
+        "simple": "Parcoursup et MonMaster seraient supprimés : tout bachelier pourrait s'inscrire dans la filière de son choix, tout licencié en master.",
+        "normal": "Abrogation de Parcoursup et MonMaster ; droit de poursuivre ses études : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence accéder à un master."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-abrogation-de-parcoursup-et-monmaster",
+          "page": 1,
+          "quote": "Il propose de les abroger et de garantir à chacun le droit de poursuivre ses études : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence pourrait accéder à un master."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-86d01d732c5b-e1",
+          "ticketLine": "ecole",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Après le bac, toi ou tes enfants pourriez vous inscrire dans la filière de votre choix, sans Parcoursup ; après la licence, en master.",
+            "normal": "Fin de Parcoursup et MonMaster : inscription libre dans la filière choisie après le bac, accès au master après la licence."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-fe7ea880e5d7",
+      "candidateId": "c-08",
+      "theme": "education",
+      "title": "Ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public",
+      "summary": {
+        "simple": "300 000 places de plus seraient ouvertes dans les universités et l'enseignement supérieur public.",
+        "normal": "Ouverture de 300 000 places supplémentaires dans l'enseignement supérieur public, pour que chaque bachelier puisse suivre les études de son choix ; calendrier non précisé."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-creation-de-300-000-places-dans-l-enseignement-superieur",
+          "page": 1,
+          "quote": "Fabien Roussel propose d'ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public, afin que chaque bachelier puisse suivre les études de son choix, quels que soient son origine sociale et les moyens de sa famille."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-9f05e9a869c5",
+      "candidateId": "c-08",
+      "theme": "energie",
+      "title": "Baisser de 30 % les prix du gaz et de l'électricité en sortant du marché européen de l'électricité",
+      "summary": {
+        "simple": "Les prix du gaz et de l'électricité baisseraient de 30 %, grâce à la sortie du marché européen de l'électricité et à une TVA plus basse.",
+        "normal": "Baisse de 30 % des prix du gaz et de l'électricité : sortie du marché européen de l'électricité pour fixer les prix selon les coûts de production français, et baisse de la TVA sur l'énergie (taux non précisé)."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+          "page": 1,
+          "quote": "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": {
+          "value": "taux",
+          "source": {
+            "documentId": "pcf-2026-12-diminution-de-30-des-prix-du-gaz-et-de-l-electricite",
+            "page": 1,
+            "quote": "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production, et de baisser la TVA sur l'énergie."
+          }
+        },
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-9f05e9a869c5-e1",
+          "ticketLine": "energie",
+          "section": "portefeuille",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "estimation",
+            "formulaId": "energie_facture",
+            "params": {
+              "baissePourcentBas": 30
+            },
+            "hypothesis": {
+              "label": "Estimation : baisse de 30 % annoncée par le candidat, appliquée à la facture moyenne d'électricité d'un foyer consommant 4,5 MWh par an. Le gaz n'est pas compté.",
+              "dataSourceId": "cre-facture-electricite-moyenne-2026"
+            }
+          },
+          "sentence": {
+            "simple": "Ta facture d'électricité baisserait de 30 % (estimation sur la facture moyenne d'un foyer) ; la baisse du gaz n'est pas chiffrée ici.",
+            "normal": "Baisse de 30 % des prix de l'électricité, appliquée à la facture moyenne d'un foyer ; la baisse de 30 % du gaz n'est pas calculée (consommation de gaz non connue du profil)."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "chiffre_ticket",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-e07b846861ea",
+      "candidateId": "c-08",
+      "theme": "energie",
+      "title": "Doubler la production d'électricité décarbonée d'ici 2050, dont 20 EPR2 et 12 petits réacteurs",
+      "summary": {
+        "simple": "La production d'électricité décarbonée doublerait d'ici 2050, avec 20 grands réacteurs EPR2 et 12 petits réacteurs nucléaires.",
+        "normal": "Doublement de la production d'électricité stable et décarbonée d'ici 2050, autant par les renouvelables que par le nucléaire, dont la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-de-la-production-d-electricite-decarbonee-d-ici-2050",
+          "page": 1,
+          "quote": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire."
+        },
+        {
+          "documentId": "pcf-2026-12-de-la-production-d-electricite-decarbonee-d-ici-2050",
+          "page": 1,
+          "quote": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Transition organisée et financée par l'État, dans un pôle public de l'énergie qui échapperait aux règles du marché",
+          "source": {
+            "documentId": "pcf-2026-12-de-la-production-d-electricite-decarbonee-d-ici-2050",
+            "page": 1,
+            "quote": "Cette transition serait organisée et financée par l'État, dans le cadre d'un pôle public de l'énergie qui échapperait aux règles du marché."
+          }
+        }
+      ],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": {
+          "value": "echeance",
+          "year": 2050,
+          "source": {
+            "documentId": "pcf-2026-12-de-la-production-d-electricite-decarbonee-d-ici-2050",
+            "page": 1,
+            "quote": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire."
+          }
+        }
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-bca9c38b067b",
+      "candidateId": "c-08",
+      "theme": "entreprise",
+      "title": "Doubler la production industrielle avec un fonds public de 500 milliards d'euros sur cinq ans",
+      "summary": {
+        "simple": "Un fonds public de 500 milliards d'euros sur cinq ans financerait le retour de l'industrie ; les entreprises aidées ne pourraient plus délocaliser.",
+        "normal": "Nouvelle ère industrielle : stratégie de l'État à long terme, nouveaux pouvoirs d'intervention des salariés, relocalisation des productions essentielles, interdiction de délocaliser pour les entreprises qui reçoivent de l'argent public ; fonds public de 500 milliards d'euros sur cinq ans (prêts à taux zéro) et nationalisation des banques et des industries stratégiques."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-doublement-de-la-production-industrielle",
+          "page": 1,
+          "quote": "Il propose une nouvelle ère industrielle fondée sur une stratégie de l'État à long terme et de nouveaux pouvoirs d’intervention des salariés, le retour en France des productions essentielles et l'interdiction de délocaliser pour les entreprises qui reçoivent de l'argent public."
+        },
+        {
+          "documentId": "pcf-2026-12-doublement-de-la-production-industrielle",
+          "page": 1,
+          "quote": "Ce redressement serait financé par un fonds public de 500 milliards d'euros sur cinq ans, alimenté par des prêts à taux zéro, et par la nationalisation des banques et des industries stratégiques, pour que l'argent serve à produire plutôt qu'à spéculer."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-55c1cd2d0250",
+      "candidateId": "c-08",
+      "theme": "autre",
+      "title": "Garantir dans la durée le financement de France Télévisions et Radio France et l'indépendance des journalistes",
+      "summary": {
+        "simple": "France Télévisions et Radio France auraient un budget plus élevé et garanti sur plusieurs années.",
+        "normal": "Financement plus important et garanti dans la durée pour France Télévisions et Radio France, indépendant des choix budgétaires annuels ; liberté des journalistes face au pouvoir politique et aux intérêts privés ; montant non précisé."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-les-budgets-et-l-independance-des-medias-publics",
+          "page": 1,
+          "quote": "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année, et veut garantir la liberté des journalistes face au pouvoir politique comme aux intérêts privés."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Une télévision et une radio publiques qui investissent dans des programmes accessibles à tous, avec moins de publicité",
+          "source": {
+            "documentId": "pcf-2026-12-les-budgets-et-l-independance-des-medias-publics",
+            "page": 1,
+            "quote": "Fabien Roussel, qui s'était opposé à la suppression de cette contribution, défend une télévision et une radio publiques qui investissent dans des programmes accessibles à tous, avec moins de publicité."
+          }
+        }
+      ],
+      "context": [],
+      "precision": "floue",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-9d122be262a1",
+      "candidateId": "c-08",
+      "theme": "international",
+      "title": "Geler les budgets militaires",
+      "summary": {
+        "simple": "Le budget des armées n'augmenterait plus : il serait gelé.",
+        "normal": "Gel des budgets militaires ; niveau et durée du gel non précisés."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-pages-1ni5oujyvbwkmrktrjsrvv-gel-des-budgets-militaires",
+          "page": 1,
+          "quote": "Fabien Roussel propose de geler les budgets militaires."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-6cea5745afc1",
+      "candidateId": "c-08",
+      "theme": "transport",
+      "title": "Vendre un million de voitures électriques produites en France à moins de 10 000 € ou 100 € par mois",
+      "summary": {
+        "simple": "Un million de voitures électriques fabriquées en France seraient vendues moins de 10 000 € ou moins de 100 € par mois ; les aides de l'État iraient aux seules voitures produites en France.",
+        "normal": "Vente d'un million de véhicules électriques populaires produits en France, à moins de 10 000 € à l'achat ou moins de 100 € par mois, pour les catégories populaires et moyennes ; 100 % des aides publiques de l'État réservées aux véhicules produits en France."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-electriques-en-france-accessibles-a-100-euros-par-mois",
+          "page": 1,
+          "quote": "Fabien Roussel propose la vente d'un million de véhicules électriques populaires produits en France, à moins de 10 000€ à l'achat ou moins de 100€ par mois, destinés aux catégories populaires et moyennes."
+        },
+        {
+          "documentId": "pcf-2026-12-electriques-en-france-accessibles-a-100-euros-par-mois",
+          "page": 1,
+          "quote": "Pour y parvenir, il demande que 100% des aides publiques de l'État soient réservées aux véhicules produits en France et qu'aucune n'aille à ceux fabriqués à l'étranger."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-6cea5745afc1-e1",
+          "ticketLine": "transport",
+          "section": "vie",
+          "appliesTo": {
+            "field": "mobilite",
+            "op": "in",
+            "value": [
+              "voiture_thermique",
+              "voiture_electrique"
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Tu pourrais acheter une voiture électrique fabriquée en France à moins de 10 000 € ou moins de 100 € par mois.",
+            "normal": "Un million de voitures électriques produites en France à moins de 10 000 € ou 100 € par mois ; aides publiques réservées aux véhicules produits en France."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-a9491b35db6e",
+      "candidateId": "c-08",
+      "theme": "sante",
+      "title": "Ouvrir 100 000 emplois à l'hôpital public",
+      "summary": {
+        "simple": "100 000 emplois seraient créés à l'hôpital public.",
+        "normal": "Plan de développement de l'hôpital public avec l'ouverture de 100 000 emplois ; calendrier non précisé."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-recrutement-de-100-000-personnels-de-sante",
+          "page": 1,
+          "quote": "Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-a9491b35db6e-e1",
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "100 000 emplois seraient ouverts à l'hôpital public.",
+            "normal": "Ouverture de 100 000 emplois à l'hôpital public ; effet sur les délais d'accès aux soins non chiffré."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-3809db46361d",
+      "candidateId": "c-08",
+      "theme": "education",
+      "title": "Recruter 90 000 enseignantes et enseignants",
+      "summary": {
+        "simple": "90 000 enseignants seraient recrutés pour avoir moins d'élèves par classe et remplacer les absences.",
+        "normal": "Recrutement de 90 000 enseignantes et enseignants pour réduire les effectifs par classe, garantir le remplacement des absences et renforcer l'accompagnement des élèves en difficulté ; calendrier non précisé."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-recrutement-de-90-000-enseignantes-et-enseignants",
+          "page": 1,
+          "quote": "Il propose de recruter 90 000 enseignantes et enseignants pour réduire les effectifs par classe, garantir le remplacement des absences et renforcer l'accompagnement des élèves en difficulté."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-3809db46361d-e1",
+          "ticketLine": "ecole",
+          "section": "vie",
+          "appliesTo": {
+            "field": "nbEnfants",
+            "op": "gte",
+            "value": 1
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Tes enfants auraient moins d'élèves dans leur classe et leurs professeurs absents seraient remplacés.",
+            "normal": "Recrutement de 90 000 enseignants : classes moins chargées, remplacement des absences, accompagnement des élèves en difficulté."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-79e1c193d349",
+      "candidateId": "c-08",
+      "theme": "sante",
+      "title": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale",
+      "summary": {
+        "simple": "La Sécurité sociale rembourserait 100 % des soins prescrits.",
+        "normal": "Réforme de la Sécurité sociale pour qu'elle prenne en charge 100 % des soins prescrits ; Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-pages-3joqpnrqwyoq8pfnsmmx1h-remboursement-des-soins-a-100",
+          "page": 1,
+          "quote": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits."
+        }
+      ],
+      "subMeasures": [
+        {
+          "text": "Une Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux",
+          "source": {
+            "documentId": "pcf-2026-12-pages-3joqpnrqwyoq8pfnsmmx1h-remboursement-des-soins-a-100",
+            "page": 1,
+            "quote": "il défend une Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux."
+          }
+        }
+      ],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-79e1c193d349-e1",
+          "ticketLine": "sante",
+          "section": "vie",
+          "appliesTo": {
+            "all": []
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Tes soins prescrits seraient remboursés à 100 % par la Sécurité sociale.",
+            "normal": "Prise en charge à 100 % des soins prescrits par la Sécurité sociale ; l'effet sur le prix des mutuelles n'est pas précisé."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-c5a80188898e",
+      "candidateId": "c-08",
+      "theme": "logement",
+      "title": "Remettre un million de logements vides sur le marché et produire deux millions de logements en cinq ans",
+      "summary": {
+        "simple": "Un million de logements vides seraient remis sur le marché et deux millions de logements produits en cinq ans, dont 200 000 logements sociaux par an.",
+        "normal": "Un million de logements inoccupés remis sur le marché (réquisition des logements vides, encadrement des locations touristiques type Airbnb avec compensation en surface) ; deux millions de logements produits en cinq ans, dont 200 000 logements sociaux par an, avec 15 milliards d'euros par an d'aides de l'État à la construction et une « loi SRU 2 »."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-principales-et-produire-2-millions-de-logements-en-5-ans",
+          "page": 1,
+          "quote": "Il propose de remettre sur le marché un million de logements inoccupés, notamment en appliquant la loi qui permet de réquisitionner les logements vides et en encadrant les locations touristiques de type Airbnb : dans les villes concernées, il faudrait créer autant de surface de logement que celle louée aux touristes."
+        },
+        {
+          "documentId": "pcf-2026-12-principales-et-produire-2-millions-de-logements-en-5-ans",
+          "page": 1,
+          "quote": "Parallèlement, deux millions de logements seraient produits en cinq ans, dont 200 000 logements sociaux par an, grâce au retour de 15 milliards d'euros par an d'aides de l'État à la construction et à une « loi SRU 2 » pour mieux répartir les logements sociaux sur le territoire."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "precise",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-c5a80188898e-e1",
+          "ticketLine": "logement",
+          "section": "vie",
+          "appliesTo": {
+            "field": "logement",
+            "op": "in",
+            "value": [
+              "locataire_prive",
+              "locataire_hlm",
+              "heberge"
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Plus de logements seraient disponibles, dont 200 000 logements sociaux produits chaque année.",
+            "normal": "Un million de logements vides remis sur le marché, deux millions de logements produits en cinq ans dont 200 000 sociaux par an ; effet sur les loyers non chiffré."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-fbdcc6d5ca89",
+      "candidateId": "c-08",
+      "theme": "securite",
+      "title": "Rétablir la police de proximité",
+      "summary": {
+        "simple": "La police de proximité reviendrait, avec des policiers, gendarmes et douaniers recrutés pour elle.",
+        "normal": "Rétablissement de la police de proximité : recrutements de policiers, gendarmes et douaniers de proximité, direction dédiée, effectifs équilibrés entre jeunes recrues et agents expérimentés ; nombre de recrutements non précisé sur le site."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-retablissement-de-la-police-de-proximite",
+          "page": 1,
+          "quote": "Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité, une direction dédiée et des effectifs équilibrés entre jeunes recrues et agents expérimentés."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-e7e36bde8fdd",
+      "candidateId": "c-08",
+      "theme": "international",
+      "title": "Sortir la France de l'OTAN",
+      "summary": {
+        "simple": "La France quitterait l'OTAN.",
+        "normal": "Sortie de l'OTAN, dont la France avait rejoint de nouveau le commandement militaire en 2009, et sécurité européenne indépendante fondée sur la coopération et la sécurité collective."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+          "page": 1,
+          "quote": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009."
+        },
+        {
+          "documentId": "pcf-2026-12-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+          "page": 1,
+          "quote": "Il plaide pour une sécurité européenne indépendante, fondée sur la coopération et la sécurité collective plutôt que sur l'affrontement entre grandes puissances et la course aux armements."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "inconnu",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    },
+    {
+      "id": "m-fb4f239d5b81",
+      "candidateId": "c-08",
+      "theme": "travail",
+      "title": "Contraindre les entreprises à payer les femmes autant que les hommes en un an",
+      "summary": {
+        "simple": "Les entreprises auraient un an pour payer les femmes autant que les hommes ; l'État montrerait l'exemple.",
+        "normal": "Obligation pour les entreprises de payer les femmes autant que les hommes en un an ; l'État devra montrer l'exemple dans la fonction publique. Sanctions non précisées."
+      },
+      "sources": [
+        {
+          "documentId": "pcf-2026-12-egalite-professionnelle-femmes-hommes",
+          "page": 1,
+          "quote": "Fabien Roussel veut contraindre les entreprises à payer les femmes autant que les hommes en un an. L'État devra montrer l'exemple dans la fonction publique."
+        }
+      ],
+      "subMeasures": [],
+      "context": [],
+      "precision": "partielle",
+      "legalPath": "loi",
+      "schedule": {
+        "effectiveDate": "2028-01-01",
+        "dateOrigin": "estimee",
+        "estimationRule": "Date non annoncée : 1er janvier suivant la première loi de finances du quinquennat (règle par défaut)"
+      },
+      "scenario": {
+        "promptVersion": "extract-v2",
+        "legalRoute": null,
+        "indexation": null,
+        "phasing": null
+      },
+      "effects": [
+        {
+          "id": "m-fb4f239d5b81-e1",
+          "ticketLine": "salaire_net",
+          "section": "portefeuille",
+          "appliesTo": {
+            "all": [
+              {
+                "field": "genre",
+                "op": "eq",
+                "value": "femme"
+              },
+              {
+                "field": "situationPro",
+                "op": "in",
+                "value": [
+                  "salarie_prive",
+                  "fonctionnaire"
+                ]
+              }
+            ]
+          },
+          "computation": {
+            "kind": "qualitatif"
+          },
+          "sentence": {
+            "simple": "Si tu es une femme salariée, ton employeur devrait te payer autant qu'un homme dans un délai d'un an ; le gain n'est pas chiffré.",
+            "normal": "Égalité de salaire femmes-hommes imposée aux entreprises en un an ; écart individuel inconnu, gain non calculé."
+          }
+        }
+      ],
+      "financesMeasureIds": [],
+      "costEstimates": [],
+      "review": {
+        "status": "auto_validee",
+        "riskLevel": "qualitatif",
+        "score": 1,
+        "checks": [
+          {
+            "id": "format",
+            "passed": true
+          },
+          {
+            "id": "citation_exacte",
+            "passed": true
+          },
+          {
+            "id": "chiffres_fideles",
+            "passed": true
+          },
+          {
+            "id": "relecture_sens",
+            "passed": true
+          },
+          {
+            "id": "attributs_cites",
+            "passed": true
+          }
+        ],
+        "extractedBy": {
+          "model": "session Claude Code",
+          "promptVersion": "extract-v2",
+          "at": "2026-12-13T09:39:14.521Z"
+        }
+      },
+      "version": 1
+    }
+  ]
+}

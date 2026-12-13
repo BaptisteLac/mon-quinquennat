@@ -75,3 +75,13 @@ Une adresse n'est retenue que si la page visitée est le site du candidat ou de 
 | Éric Zemmour | parti-reconquete.fr : pas de programme 2027 ; leprogrammepourlafrance.fr est une consultation ouverte ; budget2027.fr est signé Sarah Knafo | Non intégré |
 | Fabien Roussel | Pas de programme 2027 trouvé ; les sites tiers citent le livre de 2022 (« La France des jours heureux ») | Non intégré |
 
+
+## Mise à jour du 13 décembre 2026, centre et gauche (lecture des sites officiels ; la presse et les sites tiers ne servent qu'à repérer)
+
+| Candidat | Constat | Suite |
+|---|---|---|
+| Fabien Roussel | fabienroussel2027.fr (éditeur : Parti communiste français) : « Nos propositions », 20 mesures, une page chacune ; le site se lit désormais sans blocage anti-robot | Intégré (`pcf-2026-12`) |
+| Les Écologistes | Accord de coalition avec La France insoumise approuvé par les adhérents le 13 décembre : soutien à Jean-Luc Mélenchon, pas de candidature propre | Pas de programme à suivre |
+| Bernard Cazeneuve | Retiré le 2 décembre, soutient Raphaël Glucksmann (selon votons-2027) ; aucun programme officiel publié | Non intégré |
+| Nathalie Arthaud | lutte-ouvriere.org : un dépliant de campagne (novembre 2026), pas de programme | Non intégrée |
+| François Hollande, Élisabeth Borne | Non déclarés (Hollande annonce sa décision pour janvier) | À revoir |
